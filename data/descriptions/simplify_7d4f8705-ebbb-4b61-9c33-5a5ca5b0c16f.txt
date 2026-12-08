@@ -1,0 +1,52 @@
+Software Engineer Intern — T.D. Williamson
+Tulsa, OK
+https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014
+Posted: 2026-11-17
+
+At TDW we put people first - that means working everyday to ensure the pipelines that run through our communities are operating safely and reliably. What sets us apart is our expertise, experience and commitment.
+
+Each day we dedicate ourselves to treating each other, our customers and our community with care and respect.
+
+Overview
+
+Assist in the design, implementation, and modification of applications and graphical user interfaces for pipeline inspection data and results. 
+
+Key Responsibilities
+
+Primary duties may include, but are not limited to:
+
+- Applies knowledge of engineering principles to design software applications and graphical user interfaces.
+
+- Applies creative problem-solving skills to a variety of software project
+
+- Enjoys working with scientists and engineers to create innovative solutions
+
+- Designs software applications based on interactions with users, written specifications, and supervisor direction
+
+- Provides technical support to internal program users.
+
+- Maintains and debugs existing software applications.
+
+- Estimates durations for application development and meets deadlines.
+
+- Frequent contact with internal customers, including data analysts and production and field service employees
+
+- Reports to Engineering Manager or a senior engineer. 
+
+Experience
+
+- Course work in Computer Science or related field and 1 - 5 years work experience.
+
+- Has a working knowledge of object oriented programming and test driven development.
+
+- Desires experience with the C++ programming language, Qt, OpenGL, and Boost.
+
+- Experience with any programming language and development.
+
+Knowledge, Skills, and Abilities
+
+- Familiarity with software development cycles.
+
+- Desire to work with embedded programming concepts.
+
+- Good communication skills, both verbal and written

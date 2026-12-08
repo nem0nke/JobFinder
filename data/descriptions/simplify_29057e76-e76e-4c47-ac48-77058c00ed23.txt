@@ -1,0 +1,84 @@
+Data Science Intern — RaceTrac
+Atlanta, GA
+https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1
+Posted: 2026-12-01
+
+Job Description:
+
+Five Brands. One Unforgettable Summer.
+
+What do convenience stores, fuel, transportation, and toasted sandwiches have in common? Great people working together to keep our businesses moving.
+
+From RaceTrac and RaceWay to Gulf, Energy Dispatch, and Potbelly, our family of brands brings together different businesses, talented people, and big ideas. As an intern, you’ll get a behind-the-scenes look at how it all comes together while making an impact on your own team.
+
+Throughout our 10-week program, you’ll gain hands-on experience, connect with leaders and fellow interns, and team up on a project that tackles a real business challenge. Add in professional development, community involvement, and a little fun along the way, and you’ve got a summer built to help you learn, grow, and make your mark.
+
+Bring your ideas, your curiosity, and your appetite for learning - we’ll bring the opportunity.
+
+Job Description
+
+The Data Science Intern supports the AI, Data, and Analytics team by contributing to the development of predictive and prescriptive analytics used across the organization. This intern assists with real-world analytical problems, including exploratory data analysis, data preparation, modeling, optimization, simulation, and insight generation. The intern will partner closely with Strategic Analytics Partners (SAPs) and the Data Science team to deliver actionable analytical outputs.
+
+During the internship, the Data Science Intern will also own a scoped project from start to finish, including defining the problem, executing analysis or modeling work, and presenting final results to AI, Data, and Analytics leadership and relevant business stakeholders.
+
+What You'll Do
+
+- Support the day-to-day work of the Data Science team, including data preparation, exploratory analysis, visualization, and analytical modeling
+
+- Contribute to a diverse range of modeling and advanced analytics efforts, which may include predictive modeling, anomaly detection, time series analysis and forecasting, simulation, agent-based modeling, linear programming, convex optimization, matrix completion, natural language processing, generative AI, empirical analysis, and other statistical, machine learning, and optimization approaches
+
+- Contribute to insights, reports, and dashboards that identify trends and support business decisions
+
+- Assist with feature engineering, data transformations, and quality checks to enable analytical and modeling work
+
+- Collaborate with SAPs and the Data Science team to understand business needs and translate them into analytical tasks
+
+- Prepare presentations and communicate findings to stakeholders and cross-functional partners in a clear and structured manner
+
+- Own and manage a dedicated workstream within a summer-long project, executing the scope from start to finish and presenting outcomes to AI, Data, and Analytics leadership and relevant business partners
+
+- Support additional special projects, research, or analytical requests as needed
+
+What We're Looking For
+
+- Current enrollment in a college or university, majoring in Data Science, Computer Science, Statistics, Applied Mathematics, Operations Research, Economics, Engineering, or a related analytical discipline
+
+- Familiarity with Python and SQL required
+
+- Exposure to analytical or data visualization tools (e.g., Databricks, Power BI, Tableau) preferred
+
+- Understanding of foundational statistical concepts and analytical problem-solving
+
+- Exposure to statistical modeling, machine learning, optimization, simulation, generative AI, or related quantitative methods preferred
+
+- Prior internship or project experience in analytics or data science preferred but not required.
+
+Work Experience / Skills 
+
+- Current enrollment in a college or university with a major that aligns with the department
+
+- Knowledge of Microsoft Office applications, including Excel and Word
+
+- Previous internship experience preferred
+
+Responsibilities:
+
+- Support the designated departments’ specific project needs.
+
+- Actively contribute to day-to-day functions within the department role.
+
+- Identifies and executes individual projects as requested by department leadership.
+
+- Provides support with special projects as needed.
+
+Qualifications:
+
+- Current enrollment in a college or university with a major that aligns with the department
+
+- Knowledge of Microsoft suite (Excel, Word, Office)
+
+- Preferred GPA 3.0 or higher
+
+- Previous internship experience preferred
+
+All qualified applicants will receive consideration for employment with RaceTrac without regard to their race, national origin, religion, age, color, sex, sexual orientation, gender identity, disability, or protected veteran status, or any other characteristic protected by local, state, or federal laws, rules, or regulations.

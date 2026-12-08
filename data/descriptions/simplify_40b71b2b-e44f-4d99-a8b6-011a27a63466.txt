@@ -1,0 +1,95 @@
+Application Developer Intern — Hunt Oil Company
+Dallas, TX
+https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1104
+Posted: 2026-11-10
+
+Job Description: 
+
+We are currently seeking a Application Developer Intern for IT Digital Solutions department located in our Dallas, TX office. This is a paid summer internship opportunity with housing provided if needed.
+
+We’re looking for a motivated Application Developer Intern to help design, build, and maintain backend applications and services. You’ll work mainly on backend development in Python and Java and help support our new AI-driven development initiatives.
+
+The ideal candidate is currently pursuing a degree in Computer Science, Software Engineering, or a related field and has a foundation in programming through coursework, personal projects, or prior internships. Familiarity with AI-assisted coding tools such as Claude Code, OpenAI Codex, or GitHub Copilot is a plus. Experience isn’t required, but we’re looking for curiosity about using these tools in real development workflows. You’ll work with experienced developers, get hands-on exposure to production systems, and build skills in modern, AI-enabled software engineering.
+
+Responsibilities: 
+
+- Design, develop, test, and deploy scalable backend applications and APIs.
+
+- Build and maintain enterprise-grade solutions using Python and Java.
+
+- Develop and optimize integrations between applications, services, and databases.
+
+- Collaborate with cross-functional teams to gather requirements and deliver technical solutions.
+
+- Leverage AI-powered development tools to improve development efficiency and code quality.
+
+- Participate in architecture discussions and contribute to technical design decisions.
+
+- Troubleshoot and resolve complex technical issues across the application stack.
+
+- Support the exploration and implementation of AI-related development frameworks and tools.
+
+- Document technical designs, processes, and development standards.
+
+Required Degree Background: 
+
+- Rising junior or senior pursuing an undergraduate degree or master’s in Computer Science
+
+- Minimum of 3.0 grade point average
+
+Required Skills/Knowledge:
+
+- Knowledge of Python, Java, Claude Code / Codex experience 
+
+- Experience with Azure DevOps and Git for source control, CI/CD pipelines, and release management.
+
+- Experience building and consuming RESTful APIs and microservices. 
+
+- Experience with relational and/or NoSQL databases. 
+
+- Strong understanding of software architecture, design patterns, and development best practices. 
+
+- Experience working in Agile development environments. 
+
+- Excellent problem-solving and analytical skills. 
+
+- Strong communication and collaboration abilities.
+
+Abilities/Behaviors:
+
+- Self-starter and excellent work ethic.
+
+- Exceptional creativity and the ability to think outside the box.
+
+- Ability to work in a team environment.
+
+- Ability to manage multiple tasks and areas of responsibility concurrently.
+
+- Bring innovative ideas and a fresh perspective to
+
+- Ability to provide academic transcripts.
+
+Company Highlights:
+
+- For 90 years, we have nurtured creative ideas and turned them into successful realities using three core strategic pillars – creativity, excellence, and people. 
+
+- Free covered employee parking for Dallas HQ-based employees.
+
+- Free specialty coffee bar in the Dallas HQ.
+
+- Onsite breakfast and lunch area in the Dallas HQ.
+
+- Commitment to the following ideals:
+
+- Work/Life Balance.
+
+- Ongoing professional development opportunities.
+
+- An exceptional employee experience.
+
+Hunt is committed to a diverse and inclusive workplace. Hunt is an equal opportunity employer and does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status.
+
+#LI-ONSITE
+
+
+

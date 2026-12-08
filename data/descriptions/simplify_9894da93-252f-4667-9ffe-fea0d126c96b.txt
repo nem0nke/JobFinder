@@ -1,0 +1,133 @@
+Software Engineer Intern - Platform — First Resonance
+LA
+https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7/application?embed=true
+Posted: 2026-11-23
+
+Location: you must be Los Angeles based to be considered for this role.
+
+Export control requirement: This position requires access to technical data subject to the International Traffic in Arms Regulations (ITAR). To comply with ITAR, applicants must be U.S. persons: U.S. citizens, U.S. lawful permanent residents (green card holders), or individuals granted asylum or refugee status in the United States.
+
+
+
+We're looking for a Software Engineering Intern to join our Platform team for summer 2027 and help build the ION Factory OS: the platform next-generation hardware builders use to run their factory floors. Our customers build satellites, rockets, aircraft and reactors, and the software you work on helps them do it.
+
+You'll spend 10–12 weeks in person at our Los Angeles HQ in El Segundo, working directly with our Principal Platform Engineer and the Platform team. This is a real engineering seat: you'll own one scoped project from plan to demo and ship it to production.
+
+
+
+
+WHY THIS INTERNSHIP?
+
+ - Real work, not a side project. Your project comes off the Platform roadmap, is sized to finish in one summer, and ends with a demo to the whole company.
+
+ - A small team, close to the work. You'll work next to senior engineers every day, get code reviews from them, and see how a production SaaS platform is designed and run.
+
+ - Hard tech. You'll learn how modern manufacturing works, and how software changes it, from the people building rockets and satellites.
+
+ - AI-native engineering. Our engineers use Claude and other coding assistants every day. You will too.
+
+
+
+
+WHAT YOU MIGHT WORK ON
+
+Final projects are set with your host manager before you start. Examples:
+
+ - A connector or integration that brings customer data into ION
+
+ - An internal tool or dashboard that helps our team run the platform
+
+ - A prototype feature for ION Intelligence, our AI layer for the factory floor
+
+ - Performance, reliability or observability improvements to a production service
+
+
+
+
+OUR STACK
+
+ - Application: Python backend (SQLAlchemy, asynchronous background jobs), GraphQL API, and a Next.js / React / TypeScript frontend
+
+ - Data: PostgreSQL; Airflow-orchestrated data pipelines
+
+ - Infrastructure: AWS, Kubernetes, infrastructure as code
+
+ - Delivery: CI/CD with automated testing (Pytest, Jest)
+
+You don't need to know all of this on day one. You'll learn it here.
+
+
+
+
+RESPONSIBILITIES
+
+ - Own one project end to end: write the plan, build it, test it, ship it and demo it
+
+ - Write clean, tested code in Python and/or TypeScript and take part in code review
+
+ - Work with Platform engineers on design decisions and trade-offs
+
+ - Write clear documentation so the team can keep running what you built after you leave
+
+ - Share progress in weekly 1:1s with your host manager and a midpoint review
+
+
+
+
+QUALIFICATIONS
+
+ - Currently pursuing a bachelor's or master's degree in Computer Science, Computer Engineering or a related field, and returning to school after summer 2027
+
+ - Able to work full time (40 hours/week) in person in El Segundo, CA for 10–12 weeks in summer 2027
+
+ - Solid programming skills in Python, TypeScript or a similar language, shown through coursework, projects or a previous internship
+
+ - Comfortable with Git and basic software engineering practices (testing, code review)
+
+ - Curious, takes ownership, and asks for help when stuck
+
+
+
+
+NICE TO HAVE
+
+ - Experience with web backends, APIs or databases (SQL)
+
+ - Exposure to AWS, Docker or Kubernetes
+
+ - Hands-on hardware or manufacturing experience: rocketry, CubeSat, Formula SAE, robotics or similar student teams
+
+ - Experience using AI coding assistants in your own projects
+
+
+
+
+WHAT YOU GET
+
+ - Paid hourly internship, with paid sick leave
+
+ - A host manager and a dedicated onboarding buddy for the whole summer
+
+ - Weekly 1:1s, a written midpoint review and an end-of-summer demo to the company
+
+ - Lunch-and-learns with our leadership team
+
+ - Team outings and group lunches
+
+ - A chance to be considered for a return or full-time offer
+
+
+
+Export control requirement: This position requires access to technical data subject to the International Traffic in Arms Regulations (ITAR). To comply with ITAR, applicants must be U.S. persons: U.S. citizens, U.S. lawful permanent residents (green card holders), or individuals granted asylum or refugee status in the United States.
+
+First Resonance is an equal opportunity employer dedicated to building an inclusive and diverse workforce.
+
+First Resonance participates in E-Verify. As part of our onboarding process, a new hire's Form I-9 information will be shared with the federal government to confirm they are authorized to work in the U.S.
+
+The pay range for this internship is $30–$35 per hour.
+
+Pay is based on factors such as (but not limited to) scope and responsibilities of the position, candidate's education and skillset, and location.
+
+First Resonance accelerates the speed and reliability of hardware development for companies manufacturing the next generation of hardware products. This includes space exploration, electric airplanes, autonomous vehicles, nuclear reactors, robotics, and more. We are a group of software, hardware, and manufacturing engineers that are bringing the best of modern UX and data science to an industry that has been overly rigid in its innovation. We are removing the barriers preventing radical advancement by providing tools to manufacturing engineers and operators to move information more freely, collaborate with their teams more easily, and use the power of data to predict problems and provide insights that result in better hardware quality and delivery.
+
+ 

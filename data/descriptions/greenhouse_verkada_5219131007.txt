@@ -1,0 +1,84 @@
+Mobile Software Engineering Intern 2027 — Verkada
+San Mateo, CA United States
+https://job-boards.greenhouse.io/verkada/jobs/5219131007
+Posted: 2026-08-25
+
+Who We Are
+
+Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. 
+
+We’ve got serious momentum in the market: more than 30,000 customers (including 100+ of the Fortune 500), a $5.8B valuation, more than $1 billion in annualized bookings, and backing from CapitalG, Sequoia Capital, General Catalyst, Felicis Ventures, Next47 and more. Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it.
+
+You can look at all kinds of communities to see our platform’s impact in the world. It's the retailer that uses our agentic AI to deter theft before it happens. The warehouse that uses AI-powered alerts to make sure its team is protected on the floor with proper PPE. The school that’s alerted to a threat in real-time and triggers a lockdown in seconds, not minutes. We’re rapidly scaling this impact: today, more than 2 million Verkada devices are deployed across 170+ countries. 
+
+About the Role
+
+Verkada is looking for a Mobile Software Engineering intern to join our team for an exciting and challenging internship. Verkada is looking for an Mobile Engineering intern to join our team for an exciting and challenging internship. As part of the Mobile Engineering team, you will collaborate cross functionally to enable a native mobile experience in both our existing and new iOS and Android applications, enabling our best-in-class security systems.
+
+What You'll Do
+
+- Support the entire mobile application lifecycle (concept, design, test, and release) in a fast paced environment for both existing and new mobile applications
+
+- Work in partnership with cross-functional teams to grow, design, and implement new features
+
+- Develop in Swift or Kotlin in conjunction with backend work
+
+- Work in iterative sprints to design, develop, and test solutions
+
+- Build automation and tests to streamline development
+
+What You Bring
+
+- Ability to work at Verkada HQ during Summer 2027
+
+- Actively pursuing a Bachelors degree in Computer Science (or similar degree plan) with a graduate date in early to mid 2028
+
+- Proficient understanding of Swift and iOS SDK OR Kotlin and Android SDK, and a willingness to learn about both
+
+- Experience writing multi-threaded, asynchronous code
+
+- Experience working with backend server APIs
+
+- Solid UI development and unit testing skills
+
+- Thorough understanding of fundamental Computer Science concepts
+
+- Excellent interpersonal skills and ability to work well alongside engineers of all levels
+
+US Intern Benefits
+
+At Verkada, we believe that internships should be as rewarding, supportive, and fun as they are impactful! That’s why we’re committed to providing a world-class experience that supports both your personal well-being and professional growth. Here are just a few of the perks and benefits you can expect as a Verkada Software Engineering intern:
+
+- Monthly housing stipend in addition to a competitive hourly wage
+
+- Wellness/fitness benefits
+
+- Commuter benefits
+
+- Daily lunch catered onsite, complimentary barista-made drinks, and fully stocked snacks to keep you fueled 
+
+- Intern-exclusive events and mixers, including opportunities to connect with other interns across different teams
+
+- Cross-functional collaboration opportunities, giving you real exposure to how teams work together at Verkada
+
+- Lunch & Learns with company executives — hear directly from leaders and gain insight into building a successful career
+
+- And more! From team-building activities to mentorship opportunities, we’re here to support your growth every step of the way
+
+Additional Information
+
+- We do sponsor and take over sponsorship of employment visas for this role. If we make you an offer, we will make every reasonable effort to get you a visa.
+
+Pay Disclosure
+
+At Verkada, we want to attract and retain the best employees, and compensate them in a way that appropriately and fairly values their individual contribution to the company. With that in mind, we carefully consider a number of factors to determine the appropriate starting pay for an employee, including their primary work location and an assessment of a candidate’s skills and experience, as well as market demands and internal parity. This estimate can vary based on the factors described above, so the actual starting base pay may be above or below this range. Base pay is also just one component of Verkada’s total rewards package. A Verkada employee may be eligible for additional forms of compensation, depending on their role, including sales incentives, discretionary bonuses, and/or equity in the company in the form of Restricted Stock Units (RSUs).
+
+Estimated Hourly Pay Range
+
+$55—$65 USD
+
+Verkada Is An Equal Opportunity Employer
+
+As an equal opportunity employer, Verkada is committed to providing employment opportunities to all individuals. All applicants for positions at Verkada will be treated without regard to race, color, ethnicity, religion, sex, gender, gender identity and expression, sexual orientation, national origin, disability, age, marital status, veteran status, pregnancy, or any other basis prohibited by applicable law.
+
+Your application will be handled in accordance with our Candidate Privacy Policy.

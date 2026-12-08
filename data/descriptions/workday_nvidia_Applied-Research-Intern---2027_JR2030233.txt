@@ -1,0 +1,36 @@
+Applied Research Intern - 2027 — NVIDIA
+Armenia, Yerevan
+https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233
+Posted: 2026-11-24
+
+Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can make a lasting impact on the world. 
+
+NVIDIA's technology is at the heart of AI revolution, touching people across the planet by powering everything from self-driving cars, robotics, and voice-powered intelligent assistants! Join a diverse applied research team that is building a next generation of AI systems! We work on new reasoning models for code, science and math . Our team crafted the math reasoning model which won IMO and IOI competition. . We also develop algorithms to accelerate training large models on our GPU cloud. We develop new models using NeMo - PyTorch based open-source AI toolkit . We collaborate with research and product teams, as well as researchers from top academic AI labs.
+
+We are looking for PhD students in Computer Science or Electrical Engineering.
+
+What you'll be doing:
+
+- Develop new AI systems for code , science and mathematics, 
+
+- Design new language models and training algorithms
+
+- Develop new benchmarks and datasets 
+
+- Open-source developed models on HuggingFace 
+
+What we need to see:
+
+- Pursuing a PhD in Computer Science or Electrical Engineering with specialization in AI or equivalent program area
+
+- Excellent Python programming skills
+
+- Experience with PyTorch
+
+Ways to stand out from the crowd:
+
+- Contribution to open-source projects
+
+- Publications record for one of the top AI conferences
+
+NVIDIA is at the forefront of breakthroughs in Artificial Intelligence, High-Performance Computing, and Visualization. Our teams are composed of driven, innovative professionals dedicated to pushing the boundaries of technology. We offer highly competitive salaries, an extensive benefits package, and a work environment that promotes diversity, inclusion, and flexibility. As an equal opportunity employer, we are committed to fostering a supportive and empowering workplace for all

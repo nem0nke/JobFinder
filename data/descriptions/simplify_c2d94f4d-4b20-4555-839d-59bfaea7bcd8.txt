@@ -1,0 +1,82 @@
+Software Engineer Intern — Chatham Financial
+Kennett Square, PA
+https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348
+Posted: 2026-10-29
+
+Job Description:
+
+Overview:
+
+We don’t simply hire employees. We invest in them. When you work at Chatham, we empower you — offering professional development opportunities to help you grow in your career, no matter if you've been here for five months or 15 years. Chatham has worked hard to create a distinct work environment that values people, teamwork, integrity, and client service. You will have immediate opportunities to partner with talented subject matter experts, work on complex projects, and contribute to the value Chatham delivers every day. 
+
+Chatham Financials' Summer Internship Program offers a dynamic and immersive experience for aspiring technology professionals. This is your opportunity to gain hands-on software engineering experience in a leading finance and technology firm while contributing to projects that drive our business forward.
+
+As a Software Engineering Intern at Chatham, you will be immersed in a collaborative team environment where you'll work alongside experienced engineers on cutting-edge products. Whether you're developing new features, optimizing systems, or solving complex problems, you'll play a key role in shaping the future of finance through technology.
+
+Our technology team is made up of a team of Software Engineers, Testers, DevOps Engineers, Security Engineers, UX Designers, Quantitative Analysts and Data Base Analysts. We build software for our clients that range across multiple sectors and industries as well as tools for our internal users to help them better serve our clients. Our team is a global team located in four different countries and multiple time zones. We interact daily with each other as well as our key business stakeholders to ensure quality and speedy delivery of our product offerings.  
+
+What You’ll do:
+
+- "Use AI workflows and AI coding assistants as peers and collaborators to help you deliver the best technology solutions for Chatham"
+
+- Assist with developing cutting-edge financial applications; develop innovative, high-quality, and robust web applications and micro services as part of our growing application development team. 
+
+- Be a member of an agile scrum team that owns development of a specific product or platform. 
+
+- Collaborate with other software engineering teams, design team, quant team, product owners and managers, and business stakeholders, while working on intern project. 
+
+- Develop software in our technology stack which is constantly evolving but currently includes .NET,  ASP.NET, React, Angular, TypeScript, SQL Server, RabbitMQ and Redis. 
+
+- Build automated unit, integration and front-end tests using xUnit, Moq, NSubstitute and Cypress among other technologies. 
+
+- Implement the build, test, deploy development cycle in CI/CD pipelines using Docker, YAML, Gitlab CI, and Hashicorp Nomad
+
+- Use AI workflows and AI coding assistants as peers and collaborators to help you deliver the best technology solutions for Chatham
+
+What You’ll Need:  
+
+- Working towards Bachelor’s Degree in Computer Science, Mathematics, Physics, Engineering, or equivalent practical experience. 
+
+- 2 years of experience preferred 
+
+- Experience with object-oriented languages such as C#, C++ or Java 
+
+- Experience with JavaScript and JavaScript frameworks (e.g. React) 
+
+- Experience with relational databases such as Microsoft SQL Server, Oracle or MySQL 
+
+- Understanding of Unit testing, Test-Driven Development and mocking frameworks 
+
+- Understanding of continuous delivery principles and processes 
+
+- Understanding of REST principles, Service-oriented architecture, and API development 
+
+- Understanding of continuous delivery principles and processes 
+
+- Proclivity towards refactoring and continuously improving OO code through agile development methods. 
+
+- Open-source development projects. 
+
+- Contributions to the local developer community. 
+
+- Quantitative and modeling skills with an ability to learn techniques in numerical optimization, data mining, simulation, or model calibration. 
+
+This role offers flexibility and is eligible for a hybrid work arrangement.
+
+Chatham Financial offers an entrepreneurial culture that rewards teamwork and innovation. We seek individuals who are natural leaders, quick learners, and fit our collaborative culture. Join us to develop your fullest potential, impact our clients and community, and kickstart your career in finance. 
+
+Apply now and become a part of Chatham Financial's legacy of excellence and innovation! 
+
+Applicants must be enrolled in an undergraduate or graduate academic program at the junior or senior level. 
+
+The internship program will begin on June 1, 2027, and runs through August 6, 2027. Applicants must be available for the duration of the program, Monday – Friday from 8:30am-5:30pm, onsite in your designated office. 
+
+About Chatham Financial:
+
+Chatham Financial is the leading independent capital markets advisor, delivering an integrated blend of expert advice and powerful technology to help you reduce risk and seize opportunity. With decades of capital markets strategy, execution, monitoring, and performance expertise, we serve as an unwavering advocate for your best interests and your innovation partner. Our technology platform unifies data across assets, debt, and derivatives, giving you unmatched agility, transparency, and insight.
+
+It’s clear ahead.
+
+Our commitment is to carry that light forward in every partnership, every solution, and every market we serve.
+
+We help guide the way—giving clients the insight and momentum to move forward with confidence, no matter what lies ahead.

@@ -1,0 +1,289 @@
+Software Engineering Intern — General Matter
+LA
+https://job-boards.greenhouse.io/generalmatter/jobs/5377118008
+Posted: 2026-08-20
+
+Job Application for Summer 2027 Internship - Software Engineering at General Matter
+
+Back to jobs
+
+Summer 2027 Internship - Software Engineering
+
+Los Angeles, CA
+
+Apply
+
+About the company 
+
+General Matter enriches uranium.
+
+We are designing, building, and operating the world’s lowest-cost enrichment services, here in the US. 
+
+In the process, we are restoring America’s ability to produce nuclear fuel to power AI, advanced manufacturing and critical industries our country relies on to remain competitive. 
+
+Fuel drives the cost of advanced reactor electricity production, and enrichment drives the cost of the fuel that advanced reactors consume. Reliable, low-cost enrichment is the catalyst for the nuclear Renaissance now under way.
+
+Our mission is to make nuclear not only the cleanest and safest source of baseload power, but also the most affordable. We believe abundant nuclear energy will lead to a post-scarcity society. 
+
+We were incubated inside Founders Fund, like Anduril and Palantir before us, and are backed by over a dozen of the world's top venture capital firms. 
+
+Our lean, world-class team of engineers and operators is applying a first-principles approach to solving the problem of nuclear fuel production.  
+
+We are a mission-driven company with a culture of urgency, accountability, and transparency. 
+
+Help us build a high-energy society by making the cleanest, safest form of baseload energy the most affordable. 
+
+About This Role
+
+As a General Matter Software Engineering Intern, you will help develop performant, safe, and high-quality software. Your work will support code where reliability, performance, and safety are of utmost importance. You will work closely with cross-functional teams, including electrical engineers, software engineers, chemical engineers, manufacturing engineers, nuclear engineers, materials scientists, and physicists. If you seek high-impact work and are excited by fast-paced, intense, Skunkworks-style projects, we encourage you to reach out to join our team.
+
+We're hiring interns across three focus areas:
+
+- Backend interns will help build high-performance services and APIs that coordinate control systems, manage state across distributed hardware, and expose interfaces for monitoring and operations.
+
+- Distributed systems interns will support the development of fault-tolerant coordination systems, real-time data pipelines processing high-throughput sensor telemetry, and the infrastructure that keeps critical systems running reliably at scale.
+
+- Tooling interns will help build the developer platforms, CI/CD systems, observability tools, and deployment infrastructure that let our team iterate rapidly and safely in a production environment where mistakes have physical consequences.
+
+Responsibilities
+
+- Assist in designing and implementing high-performance software systems in C++ and Python, with a focus on reliability and maintainability.
+
+- Support the architecture of solutions, contributing to decisions around system design, performance trade-offs, and technology selection.
+
+- Participate in technical design reviews and code reviews, learning and helping uphold engineering best practices across the team.
+
+- Help build and maintain automated testing and CI/CD pipelines to support software quality at scale.
+
+- Work closely with senior engineers, contributing to progress on complex, ambiguous technical problems.
+
+Basic Qualifications
+
+- Current undergraduate or graduate student pursuing a degree in Computer Science, Engineering, or a related discipline.
+
+- Proficiency in C++ and/or Python.
+
+- Strong CS fundamentals, such as algorithms, data structures, concurrency, and system design.
+
+- Collaborative team member who thrives in fast-paced, multidisciplinary environments and is eager to learn.
+
+Preferred Skills and Experience
+
+- Exposure to distributed systems, observability tooling, or infrastructure as code.
+
+- Experience with Python ecosystems for data pipelines, automation, or backend services.
+
+- Coursework or project experience with C++ performance optimization, profiling, or low-level systems programming.
+
+- Familiarity with Linux system programming, including threading models, IPC, or low-level kernel interfaces.
+
+- Evidence of exceptional ability (prior projects, portfolio of work, completed products, etc).
+
+Additional Requirements
+
+- Ability to work extended hours and weekends as necessary.
+
+Equal Opportunity Employer
+
+General Matter is an Equal Opportunity Employer; employment with General Matter is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+Compensation and Benefits
+
+The hourly pay range for this internship is $32–$46 per hour, depending on the candidate's current standing in school (i.e. sophomore, senior).
+
+Interns will receive a monthly housing stipend and are eligible for overtime pay. Please note that the stated hourly range is an estimate and may be adjusted based on market conditions, business needs, or other factors.
+
+Create a Job Alert
+
+Interested in building your career at General Matter? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV*
+
+AttachAttach
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline*
+
+Select...
+
+Start date month*
+
+Select...
+
+Start date year*
+
+End date month
+
+Select...
+
+End date year
+
+Add another
+
+LinkedIn Profile
+
+Website
+
+Clearance Eligibility*
+
+Select...
+
+This position may require eligibility to obtain and maintain a U.S. security clearance.
+
+For more information about U.S. Security Clearances: click here. 
+
+Active Security Clearance(s)*
+
+Select...
+
+Are you legally authorized to work in the United States?*
+
+Select...
+
+Do you have, or are you currently pursuing, a college degree? 
+*
+
+Select...
+
+What year do you intend to complete your degree?*
+
+Select...
+
+GPA*
+
+Academic Transcript*
+
+AttachAttach
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Transcripts are required for all applicants. We are particularly interested in seeing strong performance in relevant coursework and upward trends in grades, as these can be valuable indicators of academic potential, especially if your GPA may not fully reflect your abilities. Unofficial transcripts are acceptable.
+
+When are you available for a 12 week internship? Check all that apply *
+
+Fall 2026
+
+Spring 2027
+
+Summer 2027
+
+Please note that you must be available for the full 12 weeks 
+
+Confirm that you will be able to commute to and from our HQ in the South Bay Area of Los Angeles through your full internship duration.*
+
+Select...
+
+Please use this space if you would like to clarify any answers above
+
+Tell us about your proudest accomplishment*
+
+Clearance Eligibility: This job may require a security clearance. To help us assess your clearance eligibility, are you a US citizen?*
+
+Select...
+
+This position requires eligibility to obtain and maintain a U.S. Q security clearance. This includes, but is not limited to, the following requirements:
+
+- U.S. Citizenship
+
+- Successful completion of an extensive background investigation
+
+- Fingerprinting
+
+- Drug testing
+
+- Security interview
+
+- Favorable adjudication of trustworthiness and reliability
+
+For more information about U.S. Security Clearances: click here. 
+
+This role is an in-person role at the stated office(s) on the job description. Are you willing to relocate and commute to our facilities on a daily basis? *
+
+Select...
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in General Matter’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+Submit application

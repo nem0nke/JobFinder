@@ -1,0 +1,138 @@
+Software Engineer Intern — Taktile
+Iasi Office • Berlin Office  • Remote
+https://jobs.ashbyhq.com/taktile/bce11078-1da2-4826-a70e-7eccfd702dd1
+Posted: 2026-10-07
+
+ABOUT THE ROLE
+
+Taktile empowers financial institutions to transform into truly AI-native organizations. We’re growing rapidly with enterprise customers across banks and insurance companies, and we’re looking for students with a passion for distributed systems who want to turbocharge their career. If you’re ambitious, have strong engineering fundamentals, and want to grow as a software engineer, then this role is for you!
+
+
+
+
+WHAT YOU'LL DO
+
+ - Depending on your final team, either work on backend components written in Python / FastAPI, hosted on an AWS serverless architecture, or work on React/Typescript front-end components, or a combination of both!
+
+ - Engage actively in team rituals such as daily syncs, planning sessions, demos, and technical deep-dive discussions.
+
+ - Grow as an individual and accelerate your career by learning from our experienced team, contributing to a foundational layer of the product, and joining cross-team learning groups.
+
+
+
+
+REQUIREMENTS:
+
+ - Taktile is a hybrid company that requires working 3 days/week from our Berlin HQ in Germany or our Engineering Hub in Iasi, Romania.
+
+ - Fluency in English, both written and spoken, is essential as we operate in a hybrid environment requiring clear and effective communication.
+
+ - Strong engineering fundamentals with a passion for simplicity and precision
+
+
+
+
+REQUIRED EXPERIENCE
+
+ - Fantastic Computer Science fundamentals. Data structures, algorithms, networking, distributed systems, databases, and everything in between!
+
+
+
+
+IDEAL, BUT NOT REQUIRED
+
+ - Exposure to AWS, especially Lambda.
+
+ - Experience with frontend development - React or similar frameworks.
+   
+   
+
+
+OUR OFFER
+
+ - Work with colleagues who lift you up, challenge you, celebrate you, and help you grow. We come from many different backgrounds, but what we have in common is the desire to operate at the very top of our fields. If you are similarly capable, caring, and driven, you'll find yourself at home here.
+
+ - Experience a truly flat hierarchy and communicate directly with founding team members. Having an opinion and voicing your ideas is not only welcome but encouraged, especially when they challenge the status quo.
+
+ - Learn from experienced mentors and achieve tremendous personal and professional growth. Get to know and leverage our network of leading tech investors and advisors around the globe.
+
+ - Receive a new Apple MacBook Pro as well as cutting-edge hardware.
+
+
+
+
+OUR STANCE
+
+ - We're eager to meet talented and driven candidates regardless of whether they tick all the boxes. We're looking for someone who will add to our culture, not just fit within it. We strongly encourage individuals from groups traditionally underestimated and underrepresented in tech to apply.
+
+ - We seek to actively recognize and combat racism, sexism, ableism and ageism. We embrace and support all gender identities and expressions, and celebrate love in its many forms. We won't inquire about how you identify or if you've experienced discrimination, but if you want to tell your story, we are all ears.
+
+
+
+
+ABOUT TAKTILE
+
+Taktile is the Agentic Decision Platform for banking and insurance. Our platform combines data, rules, AI agents, and human expertise to enable banks and insurers to constantly improve business and consumer underwriting, customer onboarding, and claims management. Over 200 banks and insurers use Taktile to onboard more qualified customers, lend to the right businesses, and settle claims faster. Our team of forward-deployed engineers enables risk, operations, and technical teams to implement, test, and refine every decision while staying in control.
+
+
+Taktile is backed by leading investors including Goldman Sachs, Index Ventures, Tiger Global, Balderton Capital, and Y Combinator. Learn more at taktile.com http://taktile.com.
+
+
+
+
+ABOUT YOUR EMPLOYMENT. 
+
+Taktile operates through regional entities worldwide. Depending on the location of this role, your employment or engagement will be with Taktile LLC (US), Taktile GmbH (Germany), Taktile Ltd (UK), or Taktile SRL (Romania). The applicable entity will be confirmed during the offer process.
+
+
+
+
+YOUR PRIVACY 
+
+Taktile (“we” or “us”) is the controller of the personal data you provide during this application process. We collect and process your name, contact details, resume/CV, work history, education, and any other information you submit or that we obtain from publicly available sources or references.
+
+
+
+
+HOW WE USE YOUR DATA
+
+We process your personal data to evaluate your candidacy, communicate with you about the recruitment process, comply with legal obligations (such as right-to-work verification), and, with your consent, to consider you for future opportunities.
+
+
+
+
+LEGAL BASIS (EU/UK APPLICANTS)
+
+We rely on (i) pre-contractual steps at your request (GDPR/UK GDPR Art. 6(1)(b)), (ii) legal obligations (Art. 6(1)(c)), and (iii) our legitimate interest in evaluating candidates (Art. 6(1)(f)).
+
+
+
+
+RETENTION
+
+If your application is unsuccessful, we retain your data for 12 months after the recruitment process concludes, unless you consent to longer retention. Successful candidates’ data becomes part of their employment records.
+
+
+
+
+YOUR RIGHTS
+
+Depending on your location, you may have the right to access, correct, delete, or restrict the processing of your personal data, to data portability, and to withdraw consent.
+
+
+
+
+AUTOMATED DECISION-MAKING
+
+We use automated tools to assist in screening applications. No hiring decision is made solely by automated means without human review.
+
+
+
+
+INTERNATIONAL TRANSFERS
+
+Your data may be transferred to and processed in the United States, Germany, the United Kingdom, or Romania. Where required, transfers are protected by Standard Contractual Clauses or other approved mechanisms.
+
+
+
+By submitting your application, you acknowledge that you have read and understood Taktile’s Applicant Privacy Policy https://taktile.com/applicant-privacy-policy. To exercise your rights or ask questions, contact privacy@taktile.com http://taktile.com

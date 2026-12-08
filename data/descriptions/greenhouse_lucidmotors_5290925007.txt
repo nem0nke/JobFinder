@@ -1,0 +1,96 @@
+Intern, Software QA Engineer, Infotainment, Summer 2027 — Lucid Motors
+Newark, CA
+https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007
+Posted: 2026-11-19
+
+About Lucid
+
+At Lucid, we are creating exceptional mobility experiences through innovation to drive the world forward. Built on Lucid’s proprietary technology and software-defined vehicle architecture, our award-winning vehicles bring our “Compromise Nothing™” approach to the global automotive market. That means refusing to choose between performance and sustainability, design and engineering, ambition and integrity. In Lucid Air and Lucid Gravity, we have designed and built vehicles that have redefined their segments, combining exceptional range, performance, design, and expansive space in a single experience. 
+
+We achieve this through deep vertical integration, with design, engineering, and production happening in-house across our global offices and manufacturing facilities. Our teams come from industries around the world, united by a shared commitment to excellence. By refusing to settle, you can help redefine what’s possible and shape the future of mobility.
+
+The Infotainment Quality Assurance team is responsible for ensuring the quality, reliability, and customer experience of vehicle infotainment software across multiple vehicle platforms. The intern will work alongside experienced QA engineers to perform functional, integration, regression, and system-level validation of infotainment features. The role will include hands-on testing on vehicles and test benches, defect identification and root-cause investigation, log analysis, test-case development, and verification of software fixes. The ideal candidate should have a strong interest in software quality and embedded/automotive systems, along with basic knowledge of Python or other test automation technologies. The intern will also help identify repetitive manual tests that can be automated to improve test efficiency and coverage. 
+
+Role and Responsibilities 
+
+- Execute functional, integration, regression, and system-level testing of infotainment features. 
+
+- Develop, review, and maintain test cases based on software requirements and customer use cases. 
+
+- Perform hands-on validation using vehicles, test benches, and embedded hardware. 
+
+- Identify, document, reproduce, and track software defects. 
+
+- Verify software fixes and perform targeted regression testing. 
+
+- Work closely with developers, engineers, and cross-functional teams during defect triage and release validation. 
+
+- Identify gaps in test coverage and recommend additional validation scenarios. 
+
+- Support release-readiness activities and communicate quality risks clearly. 
+
+- Assist with automating repetitive validation scenarios using Python or an existing test automation framework. 
+
+- Contribute to improving overall QA processes, test coverage, and validation efficiency. 
+
+Must Have Skills
+
+- Strong understanding of software QA and testing fundamentals. 
+
+- Experience or coursework involving functional, regression, integration, or system testing. 
+
+- Strong troubleshooting and analytical skills. 
+
+- Understanding of software defect lifecycle and defect tracking. 
+
+- Familiarity with Jira, Confluence, or similar tools. 
+
+- Basic programming/scripting knowledge, preferably Python. 
+
+- Familiarity with Linux and command-line tools. 
+
+- Good written and verbal communication skills. 
+
+- Ability to work effectively with software development and cross-functional engineering teams. 
+
+Education
+
+- Field(s) of study: Automotive Engineering, Computer Engineering, Computer Science or related fields
+
+- Currently enrolled in a Bachelor’s or Master’s Degree program at an accredited university
+
+- Proof of enrollment in current or into next program (MS, PhD)
+
+Program Information: 
+
+- Timing: May- August, or June-September pending class schedules. 
+
+- Duration of Internship: Our internship program is 12 weeks; the end date is flexible based on individual needs. 
+
+- Work Location & Environment: This position will be in Newark, CA, and is fully in-person. You must be prepared to start onsite for your first day of employment. The working environment will be a mix of lab & office work. 
+
+- Compensation: Student compensation is based on location and current degree level, non-negotiable ranging from $53 to $72 (subject to changes). 
+
+- Relocation: May be provided on a case-to-case basis. 
+
+- Housing/Transportation: You must provide your own living arrangements and transportation in the local area. 
+
+- Background Check: All offers of employment are contingent on clearing a background check. 
+
+- Drug Screening: All offers of employment are contingent on passing a drug screen. 
+
+- Medical benefits: Dental, vision, and medical on day 1 for all interns working full-time. 
+
+- Visa Sponsorship: Lucid may but is not obligated to sponsor foreign national employees requiring company sponsorship for U.S employment authorization. 
+
+At Lucid, we don’t just welcome diversity - we celebrate it! Lucid Motors is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, national or ethnic origin, age, religion, disability, sexual orientation, gender, gender identity and expression, marital status, and any other characteristic protected under applicable State or Federal laws and regulations.
+
+Compensation & Benefits: Lucid offers a comprehensive and competitive benefits package including medical, dental, and vision insurance; life and disability coverage; paid time off; paid holidays, paid sick leave; and a 401(k) retirement plan. Hourly/non-exempt employees accrue up to 120 hours paid time off, and salaried/exempt employee accrue up to 160 hours paid time off. Eligible employees may also participate in Lucid’s equity program and/or a discretionary annual cash incentive program. Incentive and equity awards, if applicable, are determined based on individual performance, role scope, market considerations, and overall company results, in accordance with the terms of the applicable plans. 
+
+Equal Opportunity: At Lucid, we believe diversity strengthens everything we build. Lucid Motors is proud to be an equal opportunity employer and is committed to providing an inclusive workplace for all. We consider all qualified applicants without regard to race, color, national or ethnic origin, age, religion, disability, sexual orientation, gender, gender identity or expression, marital status, or any other characteristic protected by applicable state or federal laws and regulations. 
+
+Accessibility: Lucid Motors is committed to providing reasonable accommodations for qualified individuals with disabilities. If you need any accommodation to participate in the application process, please contact us at TA-Operations <@> lucidmotors.com. This email address is designated solely for accommodation requests and is not monitored for job applications or resume submissions. To be considered for employment, all applications must be submitted through the Lucid Motors Careers website.
+
+Candidate Data Privacy: By submitting your application, you understand and agree that your personal data will be processed in accordance with our Candidate Privacy Notice. 
+
+To all recruitment agencies: Lucid Motors does not accept agency resumes. Please do not forward resumes to Lucid Motors. Lucid Motors is not responsible for any fees related to unsolicited resumes.

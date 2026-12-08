@@ -1,0 +1,58 @@
+Software Engineer Intern - Simulation Technology — NVIDIA
+Canada • Santa Clara, CA • United States
+https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531
+Posted: 2026-11-25
+
+Our work at NVIDIA is dedicated towards a computing model focused on visual and AI computing. For two decades, NVIDIA has pioneered visual computing, the art and science of computer graphics, with our invention of the GPU. The GPU has also shown to be spectacularly effective at solving some of the most complex problems in computer science. Today, NVIDIA’s GPU simulates human intelligence, running deep learning algorithms and acting as the brain of computers, robots and self-driving cars that can perceive and understand the world. We are looking to grow our company and teams with the smartest people in the world and there has never been a more exciting time to join our team!
+
+NVIDIA’s Simulation Technology team is seeking a Software Engineering intern to develop physics simulation software and tools for robotics and industrial applications. You will work with engineers and researchers to improve the accuracy, robustness, and performance of technologies such as Warp and Newton, helping connect simulation with real-world physical systems.
+
+What you’ll be doing:
+
+- Develop and implement physical models, numerical algorithms, and software tools for simulation and robotics.
+
+- Improve simulation accuracy and performance through testing, profiling, and optimization.
+
+- Build workflows for simulation calibration, parameter estimation, and robot learning and control.
+
+- Develop tests and benchmarks to validate simulation behavior against reference solutions and real-world measurements.
+
+- Contribute maintainable, documented code and collaborate with teams adopting our simulation technologies.
+
+What we need to see:
+
+- Currently pursuing a BS, MS, or PhD in Computer Science, Robotics, Applied Mathematics, Physics, Mechanical or Electrical Engineering, or equivalent program area.
+
+- A strong foundation in mechanics, physical modeling, or robot dynamics, demonstrated through coursework or projects.
+
+- Knowledge of numerical methods, linear algebra, and optimization.
+
+- Strong Python and C++ programming skills, with experience implementing simulation or robotics algorithms.
+
+- Ability to debug complex problems, evaluate results carefully, and communicate technical ideas clearly.
+
+Ways to stand out from the crowd:
+
+- Experience developing physics simulation software, including dynamics, contact, deformable materials, or numerical solvers.
+
+- Experience with differentiable simulation, system identification, robot learning, or control.
+
+- Experience with CUDA, GPU programming, profiling, and parallel algorithm development.
+
+- Experience validating simulations against physical systems or working with robot hardware.
+
+- Familiarity with Warp, Newton, Isaac Lab, PyTorch, or JAX, and contributions to open-source software or substantial engineering projects.
+
+NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you!
+
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this position is 20 USD – 86 USD.
+
+You will also be eligible for Intern benefits. ​
+
+Applications for this job will be accepted at least until November 29, 2026.
+
+This posting is for an existing vacancy. 
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.

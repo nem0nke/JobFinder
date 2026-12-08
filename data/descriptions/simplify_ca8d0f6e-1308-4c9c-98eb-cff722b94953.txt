@@ -1,0 +1,60 @@
+Software Engineer Intern — Netic
+SF
+https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true
+Posted: 2026-11-30
+
+Netic is the AI revenue engine for essential services who are the backbone of the American economy.  With $43M in funding from Founders Fund, Greylock, Hanabi, and Dylan Field who led our Series B, we helped our customers book hundreds of thousands of jobs across services industries in North America. There are now companies operating entirely AI-first on Netic.
+
+ 
+
+You’ll join our team with relentless builders from Scale, Databricks, HRT, Meta, MIT, Stanford, and Harvard in bringing frontier AI to the physical economy, where the problems are hard, the data is complex, and the impact is immediate and tangible.
+
+
+
+Netic's engineering interns work as full members of our team, shipping production code that puts AI in the hands of real businesses. Depending on your interests and our needs, you'll join one of our engineering teams: Product (full-stack features customers use every day), Forward Deployed Engineering (building and deploying AI agents directly with customers), or Agent Platform (the orchestration, harnesses, and evals that let our agents build, test, and improve themselves). You'll have a dedicated mentor guiding you end-to-end.
+
+We need to hire multiple engineers for 12-week internships that are available to start between winter of 2026 and summer of 2027. If you can start earlier - even better.
+
+What You'll Do:
+
+ - Ship real features: Design, code, and ship full-stack features for Netic's AI platform, from data models to APIs to front-end tooling.
+
+ - Build and deploy AI agents: Build multi-modal voice and text agents and help roll them out with real customers.
+
+ - Work on agent infrastructure: Contribute to the orchestration layer, execution harnesses, and eval loops agents use to test and validate their own outputs before changes reach production.
+
+ - Co-create with customers: Work with real customer workflows to surface pain points and edge cases, and turn them into features and safeguards.
+
+ - Own a project end-to-end: Take a project from spec to production, iterate after launch, and present your work to the team.
+
+What You'll Learn / Bring:
+
+ - Strong fundamentals: Comfort with Python (asyncio, FastAPI) and/or TypeScript (Node, React); solid CS fundamentals.
+
+ - Builder track record: You've shipped full projects end-to-end, whether through school, internships, hackathons, or on your own.
+
+ - AI curiosity: Coursework, internship, or personal-project experience with LLM APIs, RAG, eval frameworks, or agent frameworks (LangChain, MCP, or similar) — production experience not required, curiosity is.
+
+ - Founder-level ownership: You run toward ambiguity, write clean code quickly, and see failures as data for the next iteration.
+
+ - Customer empathy: You care about the people who use what you build and can explain technical trade-offs clearly.
+
+Our values
+
+ 1. Obsess over the customer
+
+ 2. Every second counts
+
+ 3. Sweat the details
+
+ 4. There are no blockers
+
+ 5. Be self-directed
+
+ 6. Seek and speak the truth
+
+ 7. Enjoy the ride
+    
+    
+
+We are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or any other legally protected status. 

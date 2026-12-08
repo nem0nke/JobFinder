@@ -1,0 +1,112 @@
+Technical Program Manager Intern — Illumio
+Sunnyvale, California - HQ
+https://jobs.ashbyhq.com/illumio/c7efc869-b5da-48ca-a6ce-defc15525a34
+Posted: 2026-11-23
+
+ONWARDS TOGETHER!
+
+Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud environments – stopping the spread of attacks before they become disasters.
+
+Recognized as a Leader in the Forrester Wave™ for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the infrastructure, systems, and organizations that keep the world running.
+
+
+THIS IS A 12 WEEK INTERNSHIP PROGRAM BEGINNING ON MAY 24TH 2027 OR JUNE 21ST 2027. 
+
+
+
+LOCATION: ONSITE AT HEADQUARTERS IN SUNNYVALE, CA
+
+
+
+OUR TEAM'S VISION:
+
+lllumio is seeking a curious and analytical intern to join our Program Management team with a focus on automation, data analysis, and AI-driven efficiency. This internship offers a unique opportunity to explore how intelligent systems and automation can improve program operations at scale. You’ll work closely with program managers, data analysts, and engineering teams to identify inefficiencies, build prototypes, and surface insights that drive smarter decision-making. If you’re excited about solving operational challenges with data and emerging technologies, we’d love you to join us.
+
+
+
+YOUR IMPACT:
+
+ - Gather and analyze program data to create automated metrics dashboards and flag anomalies or threshold breaches.
+
+ - Identify manual processes and assist in designing automated workflows using tools like Jira, Slack, and other collaboration platforms.
+
+ - Develop automation solutions for anomaly detection and cleanup (e.g., identifying inefficiencies in Jira workflows or dependency mismatches).
+
+ - Research and propose AI use cases to improve program management efficiency, such as intelligent dashboards, automated summaries, and action tracking.
+
+ - Collaborate with engineering and data teams to build and test small-scale AI/automation prototypes or proof-of-concepts.
+
+ - Support automated tracking of program activities, including action items and milestone progress.
+
+
+
+
+YOUR TOOLKIT:
+
+ - Currently pursuing a Bachelor’s degree program in Engineering, Information Technology, Business, or a related field.
+
+ - Comfortable working with data to identify trends, measure impact, and provide actionable insights.
+
+ - Familiarity or hands-on experience in data, analytics, or AI, with a curiosity to apply these skills to real-world business challenges.
+
+ - Strong organizational skills and the ability to structure complex information clearly.
+
+ - Excellent written and verbal communication skills, with the ability to simplify technical topics for diverse audiences.
+
+ - A collaborative mindset and the ability to thrive in a team-oriented environment.
+
+
+
+
+WHAT YOU’LL GAIN:
+
+ - Hands-on experience applying data analysis and automation to real-world program management challenges.
+
+ - Exposure to AI/ML use cases in operational efficiency, including intelligent dashboards and automated workflows.
+
+ - Opportunities to build and test prototypes that improve visibility, tracking, and decision-making.
+
+ - Collaboration with cross-functional teams across program management, engineering, and data science.
+
+ - Mentorship from experienced program managers and technical leaders.
+
+ - A deeper understanding of how automation and AI are transforming enterprise operations.
+
+
+
+
+EXTRA PERKS!
+
+To support you throughout your internship, Illumio interns can look forward to:
+
+ - Stipend: A stipend to help support you during your internship.
+
+ - Events & Experiences: Fun and meaningful events providing opportunities to connect with fellow Illumineers to build new skills and experience our culture.
+
+ - Giving Back: Opportunities to volunteer and make an impact in our community.
+
+ - Meals & Snacks: Stay fueled with a fully stocked office, snacks and beverages, plus catered lunch from local restaurants every day!
+   
+    
+
+#LI-PO1 #LI-ONSITE
+
+ 
+
+Candidates selected for an internship must have valid U.S. work authorization for the full duration of the internship. Illumio does not provide immigration sponsorship for internship positions; however, candidates who are independently eligible for employment authorization, including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered.
+
+ 
+
+Any required employment authorization must be in place before employment begins. If an intern is later considered for a full-time position, any need for future immigration sponsorship will be evaluated separately under Illumio’s immigration policy and the requirements of the position.
+
+Our Commitment
+
+
+
+Illumio believes that an environment of unique backgrounds, experiences, viewpoints, and individual contributions creates a culture of belonging, drives our future, and makes us stronger together in support of our customers and their success.
+
+
+
+All official job offers from our company are extended directly by our recruitment team and will be sent through an official E-Signature document for your review and signature. Please be aware that we do not ask for any personal information in the process of extending offers of employment, such as financial details or social security numbers. Upon acceptance of any offer, we will request such information as part of the onboarding process prior to or on your first day of employment, and only after completing a background check through an authorized third-party vendor. If you receive any communication asking for personal details outside of these processes, please contact us immediately to verify the authenticity of the request. Your security is important to us, and we are committed to a safe and transparent hiring experience.
+
+For roles in San Francisco and Los Angeles: Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Illumio will consider for employment qualified applicants with arrest and conviction records.

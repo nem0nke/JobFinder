@@ -1,0 +1,99 @@
+Data Science Intern — Parsons
+Huntsville, AL
+https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304
+Posted: 2026-12-04
+
+In a world of possibilities, pursue one with endless opportunities. Imagine Next!
+ 
+At Parsons, you can imagine a career where you thrive, work with exceptional people, and be yourself. Guided by our leadership vision of valuing people, embracing agility, and fostering growth, we cultivate an innovative culture that empowers you to achieve your full potential. Unleash your talent and redefine what’s possible.
+
+Job Description:
+
+Ready to advance your education and apply Artificial intelligence and Machine Learning to complex, real-world challenges? Parsons is now accepting applications for interns interested in AI/ML, Data Science, and applied computational research.
+
+This internship provides an opportunity to explore the mathematical, statistical, and computational foundations of AI/ML while contributing to the research, design, implementation, and evaluation of innovative computational solutions. Parsons’ technical expertise, combined with your curiosity and willingness to learn, will provide opportunities to develop your analytical, research, programming, and problem-solving skills. We are seeking enthusiastic, versatile, and intellectually curious individuals who enjoy investigating challenging technical problems and working in collaborative, multidisciplinary environments.
+
+In this role, you will work under the close supervision of experienced technical professionals and contribute to research and development activities involving statistical modeling, machine learning, deep learning, data analysis, algorithm development, and scientific computing. This is a development position designed to strengthen both the theoretical understanding and practical application of AI/ML methodologies. 
+
+RESPONSIBILITIES:
+
+- Assist in researching, identifying, and evaluating mathematical, statistical, and AI/ML methods applicable to real-world technical challenges.
+
+- Assist in the acquisition, generation, cleaning, preprocessing, transformation, and analysis of structured and unstructured data.
+
+- Support the design, implementation, training, testing, and evaluation of statistical and machine learning models.
+
+- Investigate and compare algorithms, model architectures, and computational approaches,
+
+- Assist in feature extraction, feature engineering, dimensionality reduction, and exploratory data analysis.
+
+- Support the design and execution of controlled experiments to assess model performance, reliability, robustness, and limitations.
+
+- Assist in developing computational prototypes and proof-of-concept solutions using Python and relevant scientific computing and AI/ML libraries.
+
+- Conduct technical literature reviews and investigative emerging research, methodologies, algorithms, and technologies.
+
+- Analyze, visualize, interpret, and document experimental results and technical findings.
+
+- Support the development of reproducible experiments, reusable software components, and technical documentation.
+
+- Collaborate with technical professionals and domain experts to understand problem requirements and identify potential computational solutions.
+
+- Perform other responsibilities associated with this position as appropriate.
+
+QUALIFICATIONS:
+
+Required Qualifications:
+
+- Enrolled in a technical curriculum at an accredited college or university.
+
+- Foundational knowledge of linear algebra, probability, and statistics.
+
+- Familiarity with Python programming.
+
+- Basic understanding of data science and machine learning principles.
+
+- Strong analytical, problem-solving, and communication skills.
+
+- Have the ability to obtain a Secret security clearance.
+
+- Must be a U.S. citizen.
+
+Preferred Qualifications:
+
+Coursework, academic research, personal projects, or practical experience demonstrating familiarity with one more of the following areas is desirable:
+
+Mathematics and Statistics: Calculus, numerical optimization, statistical inference, regression analysis, experimental design, multivariate, Bayesian methods, or time-series analysis.
+
+Statistical and Machine Learning: Supervised and unsupervised learning, classification, regression, clustering, decision trees, ensemble methods, support vector machines, regularization, model selection, or dimensionality reduction.
+
+Deep Learning and Artificial Intelligence: Neural networks, deep learning architectures, computer vision, natural language processing, transformers, or reinforcement learning.
+
+Data Science: Data acquisition, data preprocessing, feature extraction, feature engineering, exploratory data analysis, databases, or data visualization.
+
+Scientific Computing: Python-based libraries and frameworks such as NumPy, pandas, SciPy, scikit-learn, PyTorch, or TensorFlow.
+
+Model Evaluation and Reliability: Cross-validation, performance metrics, statistical validation, model interpretability, sensitivity analysis, uncertainty analysis, or model robustness.
+
+Software Development: Data structure, algorithms, object-oriented programming, debugging, software testing, version control, or modular software development.
+
+Research and Experiment: Technical literature review, scientific experimentation, comparative algorithm analysis, reproducible research, or technical documentation.
+
+Candidates are not expected to possess expertise in all preferred technical areas. A strong foundational background, demonstrated intellectual curiosity, and willingness to develop new technical competencies are highly valued.
+
+Security Clearance Requirement:
+None
+
+This position is part of our Federal Solutions team.
+
+The Federal Solutions segment delivers resources to our US government customers that ensure the success of missions around the globe. Our intelligent employees drive the state of the art as they provide services and solutions in the areas of defense, security, intelligence, infrastructure, and environmental. We promote a culture of excellence and close-knit teams that take pride in delivering, protecting, and sustaining our nation's most critical assets, from Earth to cyberspace. Throughout the company, our people are anticipating what’s next to deliver the solutions our customers need now.
+
+Salary Range: $22.93 - $40.14
+
+We value our employees and want our employees to take care of their overall wellbeing, which is why we offer best-in-class benefits such as 401K!
+
+Parsons is an equal opportunity employer, and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, veteran status or any other protected status.
+
+We truly invest and care about our employee’s wellbeing and provide endless growth opportunities as the sky is the limit, so aim for the stars! Imagine next and join the Parsons quest—APPLY TODAY!
+
+Parsons is aware of fraudulent recruitment practices. To learn more about recruitment fraud and how to report it, please refer to https://www.parsons.com/fraudulent-recruitment/.

@@ -1,0 +1,70 @@
+Software Engineer Intern — The Voleon Group
+Berkeley, CA • NYC
+https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6/application?embed=true
+Posted: 2026-08-25
+
+The Voleon Group is a quantitative hedge fund headquartered in Berkeley, CA. We apply statistical machine learning to get an edge in highly competitive, fast-moving financial markets. We employ world-class engineering and research talent to solve financial prediction problems.
+
+
+
+We are seeking passionate software engineers who can tackle hard problems in a high-stakes environment. You should be a highly motivated individual who can push a project through to completion, as well as demonstrate excellence in designing clean, robust software.  
+
+ 
+
+At Voleon, software engineers design and build complex, high-performance systems such as:
+
+   - Real-time trading systems
+
+   - Large-scale distributed data processing
+
+   - Research infrastructure to develop the next generation of machine learning models
+
+   - and much more
+
+ 
+
+You will have the opportunity to work closely with machine learning researchers, trading staff, and engineers.  You will gain exposure to the full “finance stack," learning about a broad range of areas including machine learning, the mechanics of institutional trading, market execution dynamics, and more.
+
+ 
+
+We are open to accepting interns who can start in summer 2027. 
+
+ 
+
+
+RESPONSIBILITIES
+
+ - Designing complex systems.
+
+ - Take on a lot of responsibility very quickly.  You will “own” your work (passionately).
+
+
+
+
+REQUIREMENTS
+
+ - Expected to graduate in 2028
+
+ - Hands-on experience writing code: You have built something significant. You understand how to write modular, maintainable, well-organized, and thoughtfully structured code.
+
+ - Mastery of Computer Science fundamentals.
+
+ - Modern software practices: You are comfortable using Linux, git, and mainstream databases.  
+
+ - You are familiar with cloud infrastructure.
+
+ - You are incredibly good at at least one thing.
+
+ - You are eager to work in diverse teams.
+
+ - You are available to work a full-time internship during the summer, fall, or winter of 2027.
+   
+   
+
+
+EQUAL OPPORTUNITY EMPLOYER
+
+The Voleon Group is an Equal Opportunity employer. Applicants are considered without regard to race, color, religion, creed, national origin, age, sex, gender, marital status, sexual orientation and identity, genetic information, veteran status, citizenship, or any other factors prohibited by local, state, or federal law.
+
+ 
+ 

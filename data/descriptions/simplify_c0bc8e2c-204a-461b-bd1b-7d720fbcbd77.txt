@@ -1,0 +1,142 @@
+Quantitative Developer Intern — Quantbot Technologies
+NYC
+https://www.quantbot.com/careers/4341038009?gh_jid=4341038009
+Posted: 2026-08-11
+
+Job Application for Quantitative Developer Internship - 2027 [New York] at Quantbot Technologies
+
+Back to jobs
+
+Quantitative Developer Internship - 2027 [New York] 
+
+New York
+
+Apply
+
+Quantbot is a leading global quantitative investment firm known for deploying systematic strategies across various asset classes. We operate at the intersection of technology and finance, managing over a petabyte of comprehensive market and historical data to drive our research and trading strategies.
+
+As a Quantitative Developer Intern, you will be embedded within a PM team, working with their experienced developer and researcher to make direct improvements to their trading strategies. This position is ideal for candidates who love building and optimizing system architecture, streamlining research/trading pipelines, and implementing research ideas. 
+
+Responsibilities
+
+- Collaborate with quantitative researchers to understand and implement their technical needs.
+
+- Develop, test, and deploy software applications that facilitate quantitative models and trading strategies.
+
+- Enhance the performance and efficiency of existing code and systems.
+
+- Integrate new data feeds into data processing pipelines and ensure accurate delivery.
+
+- Assist in maintaining and upgrading the computing infrastructure used for the team’s research and trading.
+
+Requirements
+
+- Enrollment in a Bachelor’s or Master’s program in a STEM field (e.g., computer science, mathematics, electrical engineering). Graduates and students in their penultimate year are encouraged to apply.
+
+- Proficiency in at least one compiled language such as C++ (preferred), Rust (a plus)
+
+- Proficiency in Python or another scripting language. 
+
+- Understanding of algorithms and data structures. 
+
+- Interest in low-level performance optimization, networking, and Linux internals.
+
+- Finance knowledge is beneficial but not essential.
+
+Program Details
+This 10 to 12-week program runs from June to August, offering training and support with a dedicated mentor. Successful interns may receive full-time job offers.
+
+Our Culture
+Join a global team that values a relaxed, collaborative environment. Enjoy company outings, traditional Friday lunches, and a focus on work-life balance. Quantbot is committed to fostering an inclusive workplace where all employees can thrive. Join us for a dynamic opportunity to grow with a pioneering quant firm and acquire skills for your future career.
+
+Quantbot is an Equal Opportunity Employer and we do not discriminate based on race, color, religion, national origin, sex or sexual orientation, physical or mental disability, or age.
+
+Apply for this job
+
+*
+
+indicates a required field
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+LinkedIn Profile
+
+Website
+
+When is your expected graduation year? *
+
+Select...
+
+Will you now or in the future require work authorization to work in the U.S.?*
+
+Select...
+
+How did you hear about Quantbot?*
+
+Select...
+
+U.S. Standard Demographic Questions
+
+We invite applicants to share their demographic background. If you choose to complete this survey, your responses may be used to identify areas of improvement in our hiring process.
+
+How would you describe your gender identity?
+
+Select...
+
+How would you describe your racial/ethnic background?
+
+Select...
+
+How would you describe your sexual orientation?
+
+Select...
+
+Do you identify as transgender?
+
+Select...
+
+Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning?
+
+Select...
+
+Are you a veteran or active member of the United States Armed Forces?
+
+Select...
+
+Submit application

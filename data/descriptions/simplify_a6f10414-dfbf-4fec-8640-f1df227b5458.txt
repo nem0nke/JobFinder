@@ -1,0 +1,58 @@
+Machine Learning Engineer Intern — Seven Research
+NYC
+https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008
+Posted: 2026-12-05
+
+Why Work With Us
+
+Solve impactful problems. At Seven Research, our close-knit team unites brilliant minds passionate about pushing technological and scientific boundaries in the global markets. We provide state-of-the-art resources and cultivate intellectual freedom, enabling our people to develop groundbreaking solutions to the most complex challenges of our field. Our collaborative approach celebrates excellence from everyone, regardless of tenure.
+
+Your Role 
+
+Machine Learning Engineers design, build, and optimize the computational infrastructure and platforms that power our machine learning research. From distributed training infrastructure and model optimization to resource orchestration and large-scale data processing, you will tackle complex engineering challenges that push the boundaries of training performance, throughput, and scalability. You will work closely with researchers to identify computational bottlenecks, accelerate experimentation, and build robust systems that enable increasingly ambitious research. 
+
+What We’re Looking For
+
+We seek talented engineers who are passionate about building high-performance systems that advance the capabilities of machine learning research. No financial knowledge is expected. You should have strong software engineering fundamentals, a deep interest in computational infrastructure, and an appreciation for the technical challenges of machine learning at scale. We value engineers who approach problems with intellectual curiosity, think critically about system design and performance trade-offs, and take ownership over delivering meaningful improvements to our research environment.
+
+The ideal candidate will possess most of the following:
+
+- PhD, master's, or bachelor's degree in computer science, engineering, or a related quantitative field
+
+- Strong understanding of distributed systems, parallel computing, and scalable system design
+
+- Experience developing machine learning platforms, cloud-native systems, or large-scale computational infrastructure
+
+- Familiarity with modern machine learning frameworks, distributed training, and hardware acceleration
+
+- 
+
+Knowledge of DevOps and MLOps design patterns, including automation, observability, and reproducibility
+
+- 
+
+Experience producing efficient, maintainable, and well-tested software with agentic workflows
+
+- 
+
+Strong analytical and problem-solving skills, particularly in identifying system bottlenecks and optimizing computational performance
+
+- 
+
+Strong communication skills and the ability to collaborate effectively with researchers and engineers
+
+Job Compensation Range
+
+The base salary range for this role is prorated based on the full-time salary range of $200,000 - $300,000. This does not include other forms of compensation and benefits that are part of Seven Research’s comprehensive package. We will provide additional detail about compensation and benefits during our hiring process.
+
+Applicant Privacy
+
+Please review our Applicant Privacy Notice for information about how we handle candidate information.
+
+Accommodations
+
+If you need a reasonable accommodation to participate in any part of our application or interview process, please contact careers@sevenresearch.com. We’ll work with you to support your participation.
+
+We are an equal opportunity employer and prohibit discrimination and harassment without regard to race, religion, age, sex, or any other characteristic protected by law.
+
+If you have any questions, please contact us at careers@sevenresearch.com.

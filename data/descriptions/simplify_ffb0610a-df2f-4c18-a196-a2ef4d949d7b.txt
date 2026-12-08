@@ -1,0 +1,208 @@
+Backend Software Engineer Intern - Summer 2027 — Astranis
+SF
+https://job-boards.greenhouse.io/astranis/jobs/4705214006
+Posted: 2026-09-23
+
+Job Application for Software Engineer Backend Intern (Summer 2027) at Astranis
+
+Software Engineer Backend Intern (Summer 2027)
+
+San Francisco, CA
+
+Apply
+
+Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe – large enterprises, sovereign governments, and the US military. 
+
+With five satellites on orbit and many more set to launch soon, the company is servicing a backlog of more than $1 billion of commercial contracts. Astranis is the preferred satellite communications partner for buyers with stringent requirements for uptime, data security, network visibility, and customization.
+
+Astranis has raised over $1.2 billion from some of the world’s best investors, including Andreessen Horowitz, Baillie Gifford, Blackrock, Fidelity, Franklin Templeton, and Snowpoint, and employs a team of 500 engineers and entrepreneurs. Astranis designs, builds, and operates its satellites out of its 153,000 sq. ft. headquarters in Northern California, USA.
+
+Software Engineer Backend Intern (Summer 2027)
+
+As a Software Engineer Intern on the Platform team, you'll design and build services that autonomously control satellites, monitor telemetry for anomalies, and provide real-time situational awareness to keep our fleet safe and online. You'll also be building the core components and services that power the rest of our software organization, enabling every team to move faster and more reliably.
+
+You will be shaping the foundation of software that has to work flawlessly – because our satellites depend on it.
+
+This role will contribute to both our commercial and US government programs.
+
+Internships at Astranis typically last for twelve weeks, and are hourly roles designed for students who are currently enrolled at a four-year university. If you have already graduated from a four-year university, please apply to be an Associate Engineer.
+
+Role
+
+- Design and build high-performance, reliable, mission-critical software that is used to send commands to space
+
+- Take full ownership of features, working across backend and infrastructure
+
+- Collaborate with multidisciplinary teams to define software requirements, architectures, and designs
+
+Requirements
+
+- Currently pursuing a B.S. or M.S. in Computer Science, or equivalent degree
+
+- Strong proficiency in Python
+
+- Experience and understanding of databases (Postgres, etc)
+
+- Experience and understanding of pub/sub and streaming systems (RabbitMQ, Flink, etc)
+
+Bonus
+
+- Experience with Kubernetes
+
+- Experience building fleet management systems
+
+The base pay for this position is $29.00 per hour.
+
+Base Hourly Pay
+
+$29 - $29 USD
+
+U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required
+
+(To comply with U.S. Government space technology export regulations, applicant must be a U.S. citizen, lawful permanent resident of the United States, or other protected individual as defined by 8 U.S.C. 1324b(a)(3))
+
+Our mission and products are built for everyone, regardless of gender, race, creed, or background. We believe in a diverse and inclusive workplace, and we invite all people to join our team and bring their unique perspectives to make us stronger.
+
+Astranis SMS Terms of Service
+
+- 
+
+Recruiting Updates: By opting in, you agree to receive SMS updates, interview coordination, and recruiting communications from Astranis Space Technologies Corp.
+
+- 
+
+Opt-Out: You can cancel this service at any time by replying STOP. We will send one final text confirming your unsubscription.
+
+- 
+
+Opt-In Again: To resume receiving messages, reply START or YES.
+
+- 
+
+Support & Rates: For assistance, reply HELP or contact us at +16504498097. Message and data rates may apply. Message frequency varies; carriers are not liable for delayed or undelivered messages.
+
+- 
+
+Privacy: For details on how we protect your data, view our Privacy Policy.
+
+Create a Job Alert
+
+Interested in building your career at Astranis? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+LinkedIn Profile
+
+Website
+
+Astranis complies with U.S. Government space technology export regulations, therefore will you state which of the following applies to you:*
+
+Select...
+
+What is the most impressive thing you have ever accomplished?*
+
+Please confirm the season you are applying for. *
+
+Select...
+
+When are you able to join Astranis as an intern? (12 week minimum)*
+
+When do you plan on ending your internship?*
+
+At Astranis, we value in-person collaboration and a strong work ethic. Are you comfortable with working onsite at our San Francisco HQ 5 days a week and commit to 55 hours per week?*
+
+Select...
+
+How did you hear about Astranis?*
+
+By selecting YES, I consent to receive recruiting SMS messages from Astranis at the phone number provided on my job application.*
+
+Select...
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in Astranis’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+We use Greenhouse’s AI-powered Talent Matching tool to compare your application against our job requirements.
+
+Learn more
+
+Submit application

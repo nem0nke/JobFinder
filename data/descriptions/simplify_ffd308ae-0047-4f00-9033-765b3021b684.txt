@@ -1,0 +1,72 @@
+Software Engineer Intern — Ralliant
+Beaverton, OR
+https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11153
+Posted: 2026-11-19
+
+We are looking for a Software Engineer Intern to join our Operating Systems team. In this role, you will work alongside experienced software engineers on projects that support the Linux and Windows platforms used in Tektronix products.
+
+You will have the opportunity to learn about operating systems, software development tools, build environments, and the interaction between software and hardware. Your work will contribute to real engineering projects while giving you hands-on experience developing, testing, debugging, and improving software used by our development teams and products.
+
+Responsibilities may include:
+
+- 
+* Design, develop, test, and debug software for Linux and/or Windows environments.
+
+- 
+* Work on a defined project that improves our operating system, development tools, build environment, or software installation and recovery capabilities.
+
+- 
+* Investigate technical problems and develop and test potential solutions.
+
+- 
+* Create scripts or tools to automate development, build, or test activities.
+
+- 
+* Work with engineers across the OS and product development teams.
+
+- 
+* Document your work and share results with the team.
+
+Qualifications
+
+Minimum Requirements:
+
+- 
+* Currently pursuing a bachelor’s degree in Computer Science, Software Engineering, Computer Engineering, or a related field.
+
+- 
+* Coursework or project experience using C, C++, Python, or another programming language.
+
+- 
+* Basic understanding of software development concepts and debugging.
+
+- 
+* Strong problem-solving skills and willingness to learn new technologies.
+
+- 
+* Good communication skills and ability to work collaboratively on a team.
+
+Preferred Skills:
+
+- 
+* Familiarity with Linux and/or Windows development environments.
+
+- 
+* Experience with C/C++, Python, scripting, or command-line tools.
+
+- 
+* Exposure to operating systems, embedded systems, computer architecture, or software that interacts with hardware.
+
+- 
+* Experience with Git or other source-control tools.
+
+- 
+* Personal, class, or team software development projects.
+
+- 
+* Familiarity with AI tools.
+
+#LI-JW2
+
+
+

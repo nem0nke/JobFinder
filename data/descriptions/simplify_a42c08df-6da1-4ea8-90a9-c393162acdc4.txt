@@ -1,0 +1,102 @@
+Machine Learning Engineer Intern — Moloco
+Seattle, WA • Menlo Park, CA
+https://job-boards.greenhouse.io/moloco/jobs/8220103003
+Posted: 2026-12-01
+
+About Moloco:
+
+Moloco is an AI-native performance advertising company, bringing the power of AI advertising to the open internet. Founded in 2013 by machine learning engineers who had built AI advertising systems inside the world's largest technology companies, Moloco began from a shared mission: to build that same engine for the open internet.
+
+Today, Moloco is one company with two businesses, built on the same compound AI system. Moloco Ads is our AI-native performance advertising platform, helping mobile app marketers acquire, retain, and re-engage high-value users across the open internet. Moloco Commerce Media is our AI-native retail media platform, enabling retailers and marketplaces to turn their platforms into thriving ad businesses. Both are powered by CARA (Compound Ad Recommendation Architecture), the AI system behind every Moloco product.
+
+At Moloco, we bring together those who've already solved hard problems and those with the drive to. Here, we work on some of the complex problems in AI advertising, at a scale and level of sophistication very few companies can offer. Come build what's next.
+
+The Impact You’ll Be Contributing to Moloco:
+
+We are an engineering company founded by engineers. We understand the value of a strong engineering team and strive to hire only the best engineering interns.
+
+We are seeking exceptional Machine Learning interns to join us in building a state-of-the-art machine learning system. Moloco’s programmatic advertising engine is powered by custom deep neural network models that handle 1M+ QPS at 7 ms prediction latencies. As an intern, you can expect to be a full member of the team you join and will be treated as a junior engineer, with the same expectations, project opportunities and responsibilities. Some examples of past intern projects are:
+
+- Conducting experiments on state-of-the-art machine learning models using Tensorflow for real world, large scale problems.
+
+- Constructing and enhancing data pipelines for model training and serving using Google cloud products such as Apache Beam/Dataflow, BigQuery, and BigTable.
+
+- Building machine learning productivity tools (e.g. model quality measurement), deploy them in Kubernetes, and help model engineers adopt them.
+
+Minimum Qualifications:
+
+- Able and willing to work from our Menlo Park, CA office.
+
+- Must be able to work full-time (40-hours per week) for 12-weeks during the summer of 2027 (May - September).
+
+- Actively enrolled in a Bachelor's, Master’s or PhD program in Computer Science, or a related technical field during the internship.
+
+- Candidates pursuing a Bachelor's or Master's degree must be graduating and obtaining the degree by June of 2028.
+
+Preferred Qualifications:
+
+- Strong background in data structures and algorithms.
+
+- Strong coding and problem solving skills.
+
+- Familiar with distributed systems and/or databases
+
+- Fluent with at least one programming language
+
+For more information about our internship program, visit our website: Moloco Internship Program.
+
+Compensation & Benefits
+
+U.S.-based interns are eligible for scheduled paid company holidays and any Thrive Days that occur during the duration of their internship.
+
+The location for this role is listed above. For base pay range purposes, location-based compensation is grouped into the following regions. Your region is determined by your assigned work location.
+
+- Region A: Menlo Park Office, New York Office, SF Bay Area, New York Metro Area
+
+- Region B: Seattle Office, Seattle, Los Angeles/Orange County, San Diego, Austin, Boston, Washington DC Metro Area, Miami
+
+- Region C: All other U.S. locations
+
+Monthly Ranges:
+
+Region A:
+
+$124,000—$171,120 USD
+
+Region B:
+
+$111,600—$154,008 USD
+
+Region C:
+
+$10,400—$145,452 USD
+
+Supporting Your Best Work and Your Best Life:
+
+Our benefits are designed to support our people in doing their best work and living well, at work and beyond. Benefits vary by country, employment type, and eligibility. Connect with a recruiter to learn more about benefits in your region.
+
+Moloco Values: 
+
+- Lead with Humility: Everyone’s voice is respected, valued, and heard. We win, lose, and learn together. Accountability and feedback are essential to our success. 
+
+- Uncapped Growth Mindset: We see all situations as opportunities to learn, grow, and improve as individuals and as an organization. We seek diverse perspectives, encourage curiosity, and promote experimentation to push the boundaries of what’s possible. 
+
+- Create Real Value: We pursue the most impactful opportunities with intensity and rigor. We take intelligent risks and make disciplined trade-offs to maintain deep focus. We help our customers win by delivering durable value. 
+
+- Go Further Together: We’re one team working towards one vision. We collaborate proactively and inclusively, involving the right people at the right time and in the right way. We strive to create a more equitable workplace. We won’t let each other fail. 
+
+Additional Resources: 
+
+- Moloco Company Blog 
+
+- Moloco Leadership
+
+- Moloco Newsroom 
+
+AI Use in Interviews
+
+Our interview process is designed to get to know the real you. Unless a round specifically includes AI as part of what's being assessed, we ask that candidates engage without AI assistance. Please review our AI Use in Interviews Policy before your interview to understand what to expect. Failure to comply with this policy may impact your candidacy.
+
+Candidate Privacy Notice:
+
+Your privacy matters to us. By applying, you acknowledge that you’ve reviewed our Candidate Privacy Notice.

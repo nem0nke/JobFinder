@@ -1,0 +1,76 @@
+Software Engineer Intern - Summer 2027 — Uber Freight
+Chicago, IL
+https://job-boards.greenhouse.io/uberfreight/jobs/5476043008
+Posted: 2026-12-01
+
+Schedule: Full-Time Internship (10 Weeks)
+
+Job Type: Hybrid
+
+Salary Type: Hourly
+
+Dates: June 14, 2027 – August 20, 2027
+
+No immigration sponsorship or transfer available for this role.
+
+About the Team
+
+The Uber Freight team is building a better future for shipping. We believe that when shippers and carriers have the freedom to move together, the entire industry moves ahead. Our teams design and build innovative applications, distributed systems, and real-time models to power our global logistics marketplace—spanning the Carrier experience, high-throughput Shipper enterprise portals, internal operations tooling, and core pricing, matching, and forecasting engines.
+
+About the Role
+
+As a Software Engineering Intern at Uber Freight, you will spend 10 weeks working alongside experienced engineers to design, build, and ship end-to-end features that power our logistics platform. Working across both backend services/APIs and React-based web interfaces, you will sit at the intersection of user experience and core business logic—partnering with Product, Design, and Engineering to deliver real-world, scalable solutions.
+
+What You Will Do
+
+- Work with your manager and mentor to drive exciting, ambiguous, previously unsolved projects from end to end.
+
+- Design, develop, and/or test software applications using company technology stack.
+
+- Apply technical knowledge to evaluate complex data, development, or projects in order to resolve technical issues.
+
+- Build software components to be integrated into a fully functional software system.
+
+- Be motivated to own projects and push them forward with independence. 
+
+Basic Qualifications
+
+- Actively pursuing a Bachelor’s, or Master’s in Computer Science, Engineering or a related technical field, and graduating between December 2027 and September 2028. 
+
+Preferred Qualifications
+
+- Demonstrated software engineering experience through previous internships, work experience, coding competitions, and/or publications
+
+- Programming experience in one or more application or systems languages (Go, Python, Ruby, Java, C/C++, etc)
+
+- Experience building tools/infrastructure
+
+- A desire to be part of a team that delivers impactful results every day
+
+- A commitment to writing understandable, maintainable, and reusable software
+
+- An innate desire to deliver and a strong sense of accountability for your work
+
+- Ability to learn new languages and methodologies
+
+Internship Details & Compensation
+
+- 
+
+Program Dates: June 14, 2027 – August 20, 2027
+
+Benefits & Compensation for U.S. Employees
+
+Employees working more than 30 hours in the US at Uber Freight are eligible for benefits like a company sponsored health plan, dental and vision benefits, 401k match, financial and mental wellness benefits, parental leave, short- and long-term disability coverage, life insurance and more. US based employees may also be eligible for a performance or sales incentive bonus program, participation in Uber Freight equity awards, and other types of compensation depending upon the role.
+
+About Uber Freight 
+
+Uber Freight helps companies move goods more reliably and efficiently. We bring together the technology, people, and transportation capacity they need, using real‑time data from millions of shipments to guide smarter decisions. That helps customers spot issues early, avoid costly surprises, and deliver on time. Uber Freight works with 1 in 3 Fortune 500 shippers across North America and manages over $17B in freight. Learn more at www.uberfreight.com.
+
+Candidate Privacy Notice
+
+Uber Freight is committed to protecting the privacy of our candidates. We collect and process personal data in accordance with applicable data protection laws. For detailed information on how we handle candidate data, please review our Candidate Privacy Notice.
+
+EEOC
+
+Uber Freight is proud to be an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regards to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements.

@@ -1,0 +1,18 @@
+# --- Private: never commit ---
+profile.toml
+secrets.toml
+# Fill prompts embed profile.toml's contact details
+applications/**/chrome_prompt.txt
+
+# --- Clutter ---
+__pycache__/
+*.py[cod]
+.venv/
+*.tmp
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store

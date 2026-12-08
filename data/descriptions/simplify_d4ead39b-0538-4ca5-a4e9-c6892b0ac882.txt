@@ -1,0 +1,124 @@
+Applied Science Software Engineer Intern — Stand Insurance
+SF
+https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true
+Posted: 2026-11-30
+
+Why Join Stand https://www.standinsurance.com/careers/why-stand/: At Stand, you’ll help build a new class of global property protection. We use advanced physics and AI to model catastrophic risk at the asset level, then automate underwriting and mitigation before loss occurs. Insurance is simply the current delivery mechanism. 
+
+We stay when traditional insurers exit. We model what others approximate. And we build systems that change outcomes, not just prices.
+
+Our leadership team https://www.standinsurance.com/vision has built category-defining companies (Metromile, Policygenius, WePay, HotelTonight) and brings decades of expertise in underwriting, capital management, and reinsurance.
+
+Background: The property insurance industry is built to price loss after it happens. It relies on coarse proxies, backward-looking data, and manual processes, then accepts damage as unavoidable.
+
+Stand takes a different approach. We simulate how real-world catastrophes affect individual properties, translate that into actionable decisions, and automate the business around it. The result is a platform that can underwrite what others can’t and operate with far less friction.
+
+Role Summary:
+
+Stand prices wildfire, wind and water risk one home at a time. We build a 3D digital twin of each property from LiDAR and imagery, then simulate how a fire or storm would actually hit it, so a homeowner sees not just that they're at risk, but why, and what would make them safer and cheaper to insure. The Applied Science team builds the simulation and 3D platform underneath all of that.
+
+This summer we're handing an intern one real project on that team. Not a toy or busywork, but a piece of work that needs doing and hasn't been staffed. You'll write the design doc, ship the thing, measure it honestly, and present what you learned. The reason it's worth doing as an internship: it's a genuine project with a result we care about, and it's how we get to know people we'd want to hire full-time.
+
+We'll match the project to your strengths. One option is an input quality gate: catch misaligned building outlines, outdated LiDAR scans, imagery gaps and missing weather before we ever spend compute simulating a home. Another is making quotes faster: trace every step from an address to a price, find where the time goes, and cut the biggest costs. If you're strong in 3D graphics, you might instead extend our what-if editor, where you toggle a change to a home (clear brush, swap a roof, add ember-resistant vents) and watch its risk and premium update.
+
+You'll have a dedicated mentor with weekly 1:1s, code review on every change, and written feedback through the summer. Day to day you'll work alongside our simulation, ML and mitigation engineers.
+
+Location: On-site in San Francisco, most days of the week, for the full summer.
+
+What You'll Do:
+
+ - Own one Applied Science project end to end: scope it, write the design doc, pick the metric you'll be judged on, and defend that plan in writing to your mentor.
+
+ - Reproduce the current baseline before you touch anything, so you know what you're actually improving on.
+
+ - Build the thing and ship it somewhere safe, then run the numbers on it and tell us what actually happened, good or bad.
+
+ - Work in a real codebase you didn't write: read it, debug it, extend it, with AI coding tools in hand and a clear account of every line you commit.
+
+ - Keep your mentor and the team current with short written updates, and raise blockers early instead of grinding on them alone.
+
+ - Document your work so anyone on the team can rerun it, then present what shipped and what you learned.
+
+First 30 days: your dev environment is running, your first change is merged, and your one-page plan, with the metric you'll be judged on, is approved.
+
+First 3 months: a first working version, measured against your metric and running safely off the critical path.
+
+First year: your final result is documented so anyone can rerun it, you present it to the team, and we decide on return offers before you leave.
+
+What We're Looking For:
+
+ - You're on track to graduate between December 2027 and June 2028 in CS, engineering, physics, geospatial science or a related technical field.
+
+ - You've shipped a substantial Python or TypeScript project (an internship, research or something of your own) and can walk us through it line by line and explain why you made each choice.
+
+ - You're comfortable in git and the Linux shell, and you can find your way around and extend code you didn't write without hand-holding.
+
+ - You've gotten your hands dirty with geospatial data and point clouds, or you've dug into why a system is slow and made it faster, enough to be useful on day one.
+
+ - You can be in San Francisco in person for the full summer, most days of the week, and you're allowed to work in the US for the duration.
+
+Nice to Haves:
+
+ - You take a loosely-scoped problem, pick the metric that actually matters, and write a plan that holds up when someone pushes on it.
+
+ - You measure before you optimize, and you report results that didn't land as honestly as the ones that did.
+
+ - You get real leverage from AI coding tools and still own and can justify every line you ship.
+
+ - When you're stuck, you give it a few hours and then ask, rather than burning days on your own, and you keep people in the loop with a quick written note now and then.
+
+ - You've built 3D that runs in the browser with something like three.js, React Three Fiber or WebGL, or worked with point clouds, GIS tooling or coordinate-system libraries like PDAL, GDAL or PROJ.
+
+ - You've packaged and run services with Docker or Kubernetes, or have coursework in numerical methods, statistics or physics simulation.
+
+ - The problem itself pulls you in: climate risk, wildfire, what insurance could be, not only the engineering around it.
+
+You're Probably Not a Fit If:
+
+ - You want a fully remote internship. This one is on-site in San Francisco most of the week.
+
+ - You'd rather be handed tightly-specified tickets than own an open problem and decide how to measure success.
+
+ - You reach for a tool, ship what it produces, and can't explain why it works.
+
+Benefits:
+
+ - Above-market Health, Dental, and Vision coverage
+
+ - Weekly lunch stipend
+
+ - Flexible time off + holidays
+
+ - 401(k) plan
+
+ - Commuter benefits
+
+ - PAT & MAT Leave
+
+ - Short-Term and Long-Term Disability
+
+ - Monthly team gatherings
+
+ - In-office perks
+
+AI in the Interview Process
+
+Thoughtful use of AI tools is expected and valued at Stand. Candidates should be prepared to discuss how they use AI, how they evaluate its output, and how it informs their work. Strong communication, sound judgment, and the ability to clearly articulate experience and decision-making remain core requirements.
+
+Some parts of the interview process are designed to assess independent thinking, communication, and problem-solving. If you plan to use an AI assistant or LLM during any portion of an interview, please discuss it with your interviewer in advance.
+
+Work Authorization
+
+Candidates must be authorized to work in the U.S. Stand does not sponsor new work visas. We can consider candidates on TN visas, O-1A visas, or H-1B transfers with three years or more remaining.
+
+Equal Opportunity Employment
+
+Stand is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. We believe that diversity enriches the workplace, and we are committed to growing our team with the most talented and passionate people from every community.
+
+We are committed to providing reasonable accommodations for qualified individuals. If you require assistance, please contact us at hr@standinsurance.com http://standinsurance.com.
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+AI Use in Hiring
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us at hr@standinsurance.com http://standinsurance.com.

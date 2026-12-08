@@ -1,0 +1,67 @@
+Software Platform Engineer Intern — Ralliant
+Beaverton, OR
+https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321
+Posted: 2026-11-30
+
+Software Platform Engineer Intern – Software Products and Solutions
+
+Location: Tektronix, Beaverton, OR (On-site)
+
+U.S. Citizen or Permanent Resident
+
+Role Summary
+
+Join our Software Products and Solutions team as a Software Intern and gain hands-on experience working on next-generation test automation and measurement software, learning best practices for building high-performance, secure, and scalable software systems. You will collaborate with experienced engineers to develop features, improve platform capabilities, and potentially contribute to AI-driven projects that enhance data analysis and automation workflows. This internship offers exposure to global collaboration, you will interact with our engineering teams in the U.S. and overseas, contributing to complex frameworks and solutions, alongside our experienced engineers from design through code review and merge. 
+
+Key Responsibilities
+
+- Assist in the spec-driven development of features and bug fixes in the high-speed IO compliance platform and solutions.
+
+- Work with senior engineers to implement new features and improve existing functionality. Collaborate with our global engineering teams to ensure seamless collaboration and features integration.
+
+- Write and update developer documentation and design notes, for the work you deliver. 
+
+- Apply AI-assisted tooling to implement workflows for waveform analysis, anomaly detection and automation enhancements.
+
+- Contribute to documentation and internal tools that support development and testing.
+
+- Gain exposure to production-level software at the intersection of between electrical and software domains.
+
+Required Qualifications
+
+- Currently pursuing a Bachelor’s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field, entering your senior year in Fall 2027 (expected graduation in 2028).
+
+- Solid programming skills in C# or another object-oriented language (Java, C++), and willingness to ramp up quickly on C# and .NET. 
+
+- Coursework or project experience with embedded programing, data structures, algorithms, object-oriented design, and software engineering fundamentals.
+
+- Experience with AI-assisted coding, unit tests development and using Git (branches, pull requests, and code reviews).
+
+- Ability to read, debug, and work within a large existing codebase using an IDE such as Visual Studio.
+
+- Clear written and verbal communication skills, and eagerness to learn and collaborate in a fast-paced, global engineering environment.
+
+Preferred Qualifications
+
+- Exposure to CI/CD pipelines (e.g., GitHub Actions) or static analysis and code quality tools.
+
+- Python experience, or exposure to AI/ML and data analysis libraries.
+
+- Lab or coursework experience with oscilloscopes, signal processing, or high-speed serial interfaces (e.g., PCIe, USB, Ethernet), or a strong interest in test and measurement technologies.
+
+- A prior internship, co-op, or substantial project contributing to a shared team codebase.
+
+What We Offer
+
+- Hands-on experience with modern software development tools and practices.
+
+- Mentorship from senior engineers and exposure to global collaboration.
+
+- Opportunity to work on impactful projects, including AI-driven initiatives.
+
+- A dynamic and innovative environment at Tektronix.
+
+#LI-JW2
+
+
+

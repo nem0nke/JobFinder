@@ -1,0 +1,85 @@
+Quantitative Research Intern — Teza Technologies
+London, UK • Austin, TX • Yerevan, Armenia
+https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true
+Posted: 2026-12-04
+
+We ask you to choose one of the following streams for your trading idea and research.
+
+
+Futures Team 
+Location: London, Yerevan
+
+What you will do:
+
+ - Market microstructure and order book dynamics
+
+ - High-frequency and intraday trading
+
+ - Execution, transaction costs and market impact
+
+ - Statistical modeling of market behavior
+
+Requirements:
+
+ - Masters or PhD Degree in PhD in Mathematics, Statistics, Physics, Computer Science, or Information Technologies or a related quantitative discipline.
+
+ - Strong knowledge of statistics, linear algebra, algorithms, and optimization
+
+ - Ability to write production-level code in python, java & c++ is viewed as an advantage
+
+
+
+Crypto Team 
+Location: Yerevan
+
+What you will do:
+
+ - Research across digital asset markets
+
+ - Signal research & optimization
+
+ - Infrastructure research
+
+ - Statistical modeling of market behavior
+
+Requirements:
+
+ - Undergrad in Mathematics, Computer Science, or other technical discipline
+
+ - Strong knowledge of statistics, linear algebra, algorithms, and optimization
+
+ - Competitive programming experience, and national / international olympiads in Math and Informatics (IMO, IOI, ICPC etc)
+
+ - Proficiency with C++ or Java will be viewed as an advantage
+
+
+
+Equities (ML & AI)
+Location: London, Austin
+
+What you will do:
+
+ - Machine learning for financial prediction and signal generation
+
+ - Deep learning and representation learning
+
+ - Large language models and AI applications in quantitative research
+
+ - Applying ML to alternative and unstructured data
+
+Requirements:
+
+ - Masters or PhD Degree in PhD in Mathematics, Statistics, Physics, Computer Science, Information or AI Technologies, or a related discipline.
+
+ - Strong knowledge of statistics, linear algebra, algorithms, and optimization
+
+ - Strong research or academic performance; publications, graduate courseworks, or research fellow, teaching associate experience.
+
+ - Interest in ML & AI technologies use in Quantitative Disciplines.
+   
+   
+
+Please, note: Moving forward the application form will ask "Which stream are you applying for ?", make sure to click on one of the options. 
+
+ 
+ 

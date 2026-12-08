@@ -1,0 +1,85 @@
+Robotics Intern - Mobile Manipulation — Toyota Research Institute
+Los Altos, CA
+https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply
+Posted: 2026-11-30
+
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.
+This is a paid 12-week internship opportunity and is a hybrid, in-office role.
+Here’s a glimpse into the Internship experience from some of our TRI interns!
+
+
+The Team
+This internship is part of the Mobile Manipulation team in TRI’s Robotics division. We build general-purpose mobile manipulation robots and the software that runs them, with a focus on getting robots to do useful work in real-world settings like manufacturing. The team covers the robot’s onboard software for perception, mapping, motion planning, and behaviors, along with the tools people use to operate and monitor the robots.
+The Challenge
+A robot that works in a lab demo is still a long way from one that runs reliably day after day in the real world. When something fails, the robot has to recover on its own or guide a person through it, and that person usually isn’t a roboticist. Every software release has to be tested before it goes on a robot, and failures need logs detailed enough to find the root cause afterward.
+The Opportunity
+We’re looking for a software intern to help make our robots reliable outside the lab. Depending on where the team needs help most, you’ll work on the robot’s onboard C++ software or on the off-robot tools the team relies on, like operator interfaces, test infrastructure, and log analysis.
+You’ll own a project from design through deployment, ship code through the same review process as the rest of the team, and see it run on real robots. You’ll work day to day with a mentor and with engineers across behaviors, perception, user experience, and test operations.
+
+
+Responsibilities :
+- 
+
+Design and build features for the robot’s onboard software or the tools used to operate it.
+
+- 
+
+Build test tooling that catches bugs before a release reaches a robot, such as simulated hardware, system-level integration tests, and post-deployment checks.
+
+- 
+
+Improve how the team diagnoses field problems through better logging, fault reporting, and log replay.
+
+- 
+
+Run and debug your code on physical robots, and support integration tests in our test area.
+
+- 
+
+Work with engineers in behaviors, perception, user experience, and test operations to scope work and get changes merged.
+
+- 
+
+Present your project and results to the Robotics division at the end of the summer.
+
+Qualifications :
+- 
+
+Currently pursuing a BS or MS in Computer Science, Robotics, Electrical Engineering, Mechanical Engineering, or a related field.
+
+- 
+
+Strong software engineering skills in C++ and Python.
+
+- 
+
+Experience writing tests and debugging code in a shared codebase, through an internship, research lab, or team project.
+
+- 
+
+Comfortable working in Linux and with Git.
+
+- 
+
+Clear written and verbal communication, and openness to code review feedback.
+
+- 
+
+Interest in getting robots to work reliably outside the lab.
+
+Bonus Qualifications :
+- 
+
+Experience with robotics software, such as motion planning, state machines, or hardware interfaces like PLCs, cameras, and motor controllers.
+
+- 
+
+Experience building test infrastructure or CI pipelines, including simulated hardware or integration tests.
+
+- 
+
+Experience building web applications or data and log analysis tools.
+
+- 
+
+Prior work on a robot or automation system that ran outside a lab.

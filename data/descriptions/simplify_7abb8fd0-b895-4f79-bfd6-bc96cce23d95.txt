@@ -1,0 +1,110 @@
+AI Engineering Intern — G2
+Chicago, IL
+https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true
+Posted: 2026-12-07
+
+About G2 - The Company
+
+
+G2 is the world's largest and most trusted software marketplace. When you join G2, you’re joining the industry’s leading team that helps businesses reach their peak potential by powering decisions and strategies with trusted insights from real software users.
+
+
+
+Now, we have joined forces with Capterra https://www.capterra.com/, SoftwareAdvice https://www.softwareadvice.com/, and GetApp https://www.getapp.com/ to create the largest source of online data and software insights to fuel intelligent buying in the age of AI. With 200M+ combined annual visitors and 6M verified reviews, we are now the centralized place to enable software buyers to make better and faster decisions with confidence.
+
+
+
+And we are just getting started! We are setting out to transform the global B2B software industry and become the most trusted data foundation for buyers and sellers of software for the age of AI.
+
+
+
+Does that sound exciting to you? Come join us as we try to reach our next PEAK!
+
+
+
+About G2 - Our People
+
+
+
+At G2, everything we are and what we do is grounded in our  PEAK values— (Performance + Entrepreneurship + Authenticity + Kindness. Working at G2 means you are part of a value-driven, growing global community that climbs PEAKs together. We cheer for each other’s successes, learn from our mistakes, and support and lean on one another during challenging times. With ambition and entrepreneurial spirit we push each other to take on challenging work, which will help us all to grow and learn.
+
+
+
+You will be part of a global, diverse team of smart, dedicated, and kind individuals - each with unique talents, aspirations, and life experiences. At the heart of our community and culture are our people-led ERGs, which celebrate and highlight the diverse identities of our global team. As an organization, we are intentional about our DEI https://company.g2.com/dei and philanthropic work (like our G2 Gives https://company.g2.com/gives program) because it encourages us all to be better people.
+
+
+
+
+ABOUT THE ROLE
+
+
+
+Schedule: Ongoing, year-round, part-time, 15–20 hours per week.
+
+Target start: January 2027
+
+As an AI Engineering Intern, you'll build working AI software, not just presentations or prompt ideas. You will report directly to Tim Handorf and turn promising G2 AI opportunities into small, testable prototypes, evaluate what works, and document recommendations grounded in evidence. This is a hands-on engineering internship with scoped projects, technical feedback, and collaboration with relevant engineering and product partners. No people-management responsibilities.
+
+In this role, you will:
+
+ - Build and iterate on small applications and services using LLM APIs, Python and/or TypeScript, with working code in version control.
+
+ - Connect approved APIs and datasets to prototypes, using structured outputs, retrieval or tool use where the problem calls for them.
+
+ - Create repeatable evaluation datasets and scripts to measure task quality, failure modes, latency and API cost.
+
+ - Debug unreliable model behavior and software failures; add tests, input validation, logging and sensible error handling.
+
+ - Compare approaches against a clear baseline and explain whether an experiment should advance, change or stop.
+
+ - Demo working software regularly to Tim, incorporate feedback and leave clear setup instructions and technical handoffs.
+
+ - Use approved data and tools, protect secrets and customer information, and flag privacy, security or safety risks before expanding access or deploying.
+
+Minimum qualifications:
+
+ - Ability to write and debug working software in Python or JavaScript/TypeScript, demonstrated through coursework, personal projects, open-source contributions or equivalent experience.
+
+ - Comfort with APIs, JSON, Git and basic software testing.
+
+ - Experience building at least one small AI/LLM application or a comparable technical project, with the ability to explain your own implementation and tradeoffs.
+
+ - Ability to learn unfamiliar tools, break an ambiguous problem into manageable experiments and communicate results clearly.
+
+ - Availability for an ongoing 15–20-hour weekly schedule.
+
+What can help your application stand out:
+
+ - A runnable project, repository or demo showing more than a chatbot wrapper.
+
+ - Experience with LLM evaluation, retrieval, agents/tool calling or structured outputs.
+
+ - Experience with SQL, simple web interfaces or deploying small applications.
+
+ - Evidence of testing assumptions, measuring failures and improving an implementation.
+
+ - Chicago-area availability. Formal degree requirements are not proposed; relevant coursework or equivalent practical learning is welcome.
+
+
+
+Our Commitment to Inclusivity and Diversity
+
+
+
+At G2, we are committed to creating an inclusive and diverse environment where people of every background can thrive and feel welcome. We consider applicants without regard to race, color, creed, religion, national origin, genetic information, gender identity or expression, sexual orientation, pregnancy, age, or marital, veteran, or physical or mental disability status. Learn more about our commitments here https://culture.g2.com/commitments. 
+
+
+
+--
+
+
+For job applicants in California, the United Kingdom, and the European Union, please review this applicant privacy notice https://legal.g2.com/applicant-privacy-notice before applying to this job.
+
+
+
+How We Use AI Technology in Our Hiring Process
+G2 incorporates AI-powered technology to enhance our candidate evaluation process. These tools may assist with initial application screening, skills assessment analysis, and identifying candidates whose qualifications align with specific role requirements. While AI technology supports our recruitment workflow, all final hiring decisions remain under human oversight and judgment.
+
+
+Your Choice Matters: If you would prefer that your application be reviewed without AI assistance, you can opt out by entering your email address in the email entry field at the bottom of the Automated Processing Legal Notice. Choosing to opt out will not disadvantage your application in any way—we will ensure your materials receive a thorough manual review by our hiring team.
+For additional details about how we handle your information throughout the application process, please review G2's Applicant Privacy Notice https://legal.g2.com/applicant-privacy-notice.

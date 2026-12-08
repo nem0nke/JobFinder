@@ -1,0 +1,104 @@
+Application Development Intern — State of North Carolina
+North Carolina
+https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759
+Posted: 2026-12-07
+
+Agency
+Office of State Human Resources
+
+Division
+Temporary Solutions
+
+Job Classification Title
+Summer Intern (S)
+
+Position Number
+
+Grade
+JBFR
+
+About Us
+
+To provide a solid Human Resource management foundation, responsible oversight, and creative solutions through a collaborative approach with all stakeholders to maximize the potential of our greatest asset – OUR EMPLOYEES.
+
+Description of Work
+
+Knowledge Skills and Abilities/Management Preferences
+
+Agency: Agriculture & Consumer Services
+
+Division: Standards
+
+Job Duties: 
+
+Replace existing Excel spreadsheets used in the Metrology Laboratory with Power Apps applications to improve operational support, enhance efficiency, and provide scalable solutions to meet the lab’s evolving needs. Through this project, the intern will gain hands-on experience in application development, requirements gathering, database design, process improvement, and technical documentation while applying software development principles to solve real-world challenges in a laboratory environment.
+
+Major Task to be Performed: 
+
+1.Document and validate the Metrology Laboratory’s testing requirements and operational workflows.
+
+2.Design, develop, and implement Power Apps applications that meet the documented requirements.
+
+3.Create technical documentation and end-user documentation to support application maintenance, troubleshooting, and adoption.
+
+Final Product or Outcome Anticipated:
+
+One or more Power Apps applications designed to support Metrology Laboratory testing processes, accompanied by technical documentation and user guides to support application use, maintenance, and ongoing development.
+
+Academic Majors Desired: 
+
+Computer Science, Data Analytics, and related fields
+
+2027 State of North Carolina Internship Period: Monday, May 17 – Friday, July 23, 2027
+
+Knowledge, Skills and Abilities / Competencies:
+
+•Basic proficiency in Microsoft Office applications, particularly Word and Excel.
+
+•Willingness to learn laboratory processes, gather requirements, and develop software solutions to support operational needs.
+
+•Strong analytical, problem-solving, documentation, and communication skills.
+
+Preferred (not required) Skills
+
+•Foundational knowledge of Microsoft Power Platform, including Power Apps and Power Automate, or the ability to learn these tools.
+
+•Familiarity with Visual Studio or a similar integrated development environment (IDE).
+
+•Basic understanding of Git or other version control systems.
+
+•Foundational knowledge of SQL, relational databases, and database design.
+
+•Basic programming experience in at least one language or framework, such as C, C#, Java, or .NET.
+
+Minimum Education and Experience Requirements:
+
+- An applicant must be a permanent North Carolina resident attending a college, university, law school, community college or technical institute in North Carolina or a North Carolina resident attending an equivalent institution out of state. 
+
+- Applicants must carry a 2.5 or greater overall grade point average on a 4.0 scale.
+
+- Applicant must be a high school graduate and at least 18 years old by January 1, 2027.
+
+- Applicants must be continuing their education in the fall following their participation in the program.
+
+- To qualify for a law internship, applicants must have completed at least one year of law school before the beginning of the internship, unless other majors are listed.
+
+- Students having previously held paid internships with this program are not eligible to apply.
+
+- Applicants must be willing and able to work full-time for the entire 10-week internship. Applicants must be able to provide legal proof of identity and work authorization within three working days of employment.
+
+This position will close at 11:59 p.m. the night before the end date.
+
+Minimum Education and Experience
+
+Some state job postings say you can qualify by an “equivalent combination of education and experience.” If that language appears below, then you may qualify through EITHER years of education OR years of directly related experience, OR a combination of both. See the Education and Experience Equivalency Guide for details.
+
+EEO Statement
+
+The State of North Carolina is an Equal Employment Opportunity Employer and dedicated to providing employees with a work environment free from all forms of unlawful employment discrimination, harassment, or retaliation. The state provides reasonable accommodation to employees and applicants with disabilities; known limitations related to pregnancy, childbirth, or related medical conditions; and for religious beliefs, observances, and practices.
+
+Recruiter:
+Andrea Nicole Bennett
+
+Recruiter Email:
+ANDREA.BENNETT@NC.GOV

@@ -1,0 +1,50 @@
+Agentic AI Solutions Intern — Rescale
+Remote in USA
+https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true
+Posted: 2026-12-04
+
+Rescale is pioneering the future of engineering and scientific discovery. As the leader in digital engineering, we’re transforming how products are developed—through intelligent automation, applied AI, data management, and the integration of the world’s largest network of engineering and R&D applications. Joining Rescale means becoming part of a diverse, collaborative, and mission-driven team that’s unlocking faster innovation across industries like aerospace, energy, life sciences, and manufacturing. We’re solving complex challenges that traditional HPC can’t—and we’re seeking passionate, curious minds to help build the next wave of breakthroughs.
+
+We're hiring an Solutions Intern Rescale’s Agentic Engineering Solutions team to build AI agents that help engineers answer questions and make decisions using simulation. You’ll own three hands-on projects, each built around a distinct engineering problem. With guidance from the team, you’ll take each project from problem definition through simulation,  and handoff. You’ll build customer-facing workflows around industry-grade engineering problems, showing customers how they can apply AI agents to their own simulation workflows
+
+At Rescale, this means you will work on and impact:
+
+ - Build Agentic Engineering workflows, each showing how an agent helps answer a distinct engineering question.
+
+ - Adapt existing computer-aided engineering (CAE) models and build a simulation model. Connect the models to agent workflows on Rescale.
+
+ - Check simulation results against a reference case or agreed criteria. Test when an agent should flag a problem or stop for engineer review.
+
+ - Verify the demos in Rescale’s demo environment, document how to run and reset each one, and present them to internal technical teams that work with customers.
+
+What we’re looking for:
+
+ - Graduating in Spring 2027 with the goal of starting full-time following graduation
+
+ - Hands-on experience with at least one CAE or scientific simulation tool through coursework, research, or a personal or team project. You can explain how you set up a model and checked whether its results made sense.
+
+ - Ability to use AI coding tools to  automate tasks or process simulation results.
+
+ - Curiosity about AI agents, a willingness to learn unfamiliar tools, and the ability to communicate technical decisions and ask for feedback.
+
+ - Familiarity with CAD, AI agents, or machine learning is a plus. We’ll teach you Rescale’s platform and agent tooling.
+
+ - US Person due to the nature of our work
+
+Diversity, equity, inclusion and belonging are fundamental to our success. We strive to be a workplace where we:
+
+ - Welcome ALL and ALL are welcome.
+
+ - Show up with our whole selves or whichever parts of ourselves we’re comfortable sharing, and be ready to see the same in others.
+
+ - Be ready to learn, unlearn, and learn again.
+
+ - Respect others and their opinions. We practice empathy in the way we interact with each other and celebrate uniqueness as a team.
+
+ - Seek to understand - ask more questions than one makes statements.
+
+ - Provide safety from judgment and preserve a collaborative environment.
+   
+
+Rescale is an equal opportunities employer and welcomes applications from all qualified persons regardless of their race, sex, disability, religion/belief, sexual orientation or age. As part of our standard hiring process for new employees, employment with Rescale will be contingent upon successful completion of a comprehensive background check.  Here at Rescale, we are committed to being transparent in our policies around candidate privacy. For more details on the information Rescale collects in your application, please view the Rescale Applicant Privacy Policy https://rescale.com/company/legal/applicant-privacy-notice/ here.
+

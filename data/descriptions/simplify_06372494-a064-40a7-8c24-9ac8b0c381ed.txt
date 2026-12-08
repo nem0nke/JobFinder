@@ -1,0 +1,144 @@
+Data Engineer Intern — Arkansas Blue Cross
+Little Rock, AR
+https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896
+Posted: 2026-12-03
+
+To learn more about Arkansas Blue Cross and Blue Shield Hiring Policies, please click here.
+
+Job Summary
+Data Engineer Intern - Position Summary
+The Data Engineer Intern provides an opportunity for a student or early-career technologist to gain hands-on experience building, supporting, and modernizing enterprise data solutions. Working alongside experienced data engineers, developers, architects, and business partners, the intern will contribute to real-world data engineering initiatives while learning enterprise data architecture, cloud data platforms, ETL/ELT development, data quality, and Agile delivery practices.
+
+Key Responsibilities
+Assist with the design, development, testing, and support of enterprise data pipelines and data integration solutions under the guidance of experienced data engineers.
+Develop and modify data processing components using technologies such as SQL, Python, Snowflake, and ETL/ELT tools.
+Assist with extracting, transforming, validating, and loading data from multiple source systems into enterprise data platforms.
+Write and optimize SQL queries to analyze data, validate results, troubleshoot issues, and support data quality testing.
+Gain hands-on experience with Snowflake and cloud-based data engineering architectures used to support enterprise analytics, reporting, application integration, and data sharing.
+Assist with developing and supporting automated data pipelines, reusable data integration processes, and data transformation logic.
+Work with data engineers, architects, analysts, and business partners to understand data requirements and translate them into technical solutions.
+Participate in unit testing, integration testing, data validation, defect resolution, code reviews, and production-readiness activities.
+Assist with troubleshooting data pipeline and data quality issues by analyzing logs, SQL results, source-to-target mappings, and processing history.
+Gain experience with source control, automated deployment, and development practices using technologies such as Git, CI/CD pipelines, Azure, and related cloud engineering tools.
+Participate in Agile/Scrum activities, including daily stand-ups, sprint planning, demonstrations, and retrospectives.
+Create and maintain technical documentation, including data mappings, processing flows, test results, operational procedures, and lessons learned.
+Collaborate with data engineers, application developers, database administrators, architects, infrastructure teams, analysts, and other technology professionals.
+Learn how enterprise healthcare data such as membership, enrollment, claims, provider, and pharmacy data is integrated, governed, secured, and made available to downstream applications and analytics.
+Gain exposure to modern data-engineering concepts including data warehousing, cloud migration, data sharing, data governance, data quality, and performance optimization.
+
+Preferred Majors: Computer Science, Data Science, Data Engineering, Computer Engineering, Information Systems, Information Technology, Software Engineering, Business Analytics or related technical disciplines
+The Summer Internship Program at Arkansas Blue Cross and Blue Shield is a key source for identifying, attracting and developing future talent within our company. We are seeking self-motivated candidates who possess a strong technical aptitude, keen analytical, problem-solving ability, excellent communication skills, and leadership skills.
+
+This program is a great way to gain a head start on your career by working on meaningful projects, learning valuable skills, connecting with employees and managers throughout the company, and potentially building a future career at the company. Through hands-on relevant work experience, the internship program will allow the student or graduate to learn the business of Arkansas Blue Cross. 
+ 
+Interns will receive professional coaching and participate in team building exercises. Weekly leadership forums are required where the intern will participate in open discussions regarding the corporate business and culture.
+Full-time Arkansas BlueCross BlueShield employees are not eligible for internships. Reference letters are not required.
+
+Requirements
+
+EDUCATION & EXPERIENCE
+
+Intern I
+
+1. Sophomore year in college (At least 30 credit hours but fewer than 60 credit hours).
+
+2. Cumulative GPA of 3.0 or higher.
+
+3. A minimum of 6.0 college credit hours in one of the requested disciplines.
+
+4. Intern must live in Arkansas during the internship program
+
+Intern II
+
+1. Junior year in college (At least 60 credit hours but fewer than 90 credit hours).
+
+2. Cumulative GPA of 3.0 or higher.
+
+3. A minimum of 12.0 college credit hours in one of the requested disciplines.
+
+4. Intern must live in Arkansas during the internship program 
+
+Intern III
+
+1. Senior year in college (At least 90 credit hours).
+
+2. Cumulative GPA of 3.0 or higher.
+
+3. A minimum of 18.0 college credit hours in one of the requested disciplines.
+
+4. Intern must live in Arkansas during the internship program 
+
+Intern IV
+
+1. Bachelor’s degree in requested discipline or a related degree if applicable
+
+2. Cumulative GPA of 3.0 or higher.
+
+3. Intern must live in Arkansas during the internship program
+
+ESSENTIAL SKILLS & ABILITIES
+
+Computer Literacy
+
+Oral & Written Communication
+
+Strong Interpersonal Skills
+
+Analytical
+
+Learning Quickly
+
+Teamwork
+
+Project Experience
+
+Presenting to Groups
+
+Presentation Development
+
+Problem Solving
+
+Highly Motivated Self-Starter
+
+• Work Ethics
+
+• Microsoft Office
+
+Skills
+• Analytical Thinking
+• Computer Literacy
+• Group Presentations
+• Group Problem Solving
+• Learning Quickly
+• Microsoft Office
+• Presentation Development
+• Professional Ethics
+• Project Experience
+• Self-Starter
+• Teamwork
+• Verbal Communications
+• Written Communication
+
+Responsibilities
+• Assists with various job functions as needed
+• Participates in projects as needed
+
+Certifications
+
+Hiring Range
+$16.00 - $18.00
+
+Security Requirements
+
+This position is identified as level three (3). This position must ensure the security and confidentiality of records and information to prevent substantial harm, embarrassment, inconvenience, or unfairness to any individual on whom information is maintained. The integrity of information must be maintained as outlined in the company Administrative Manual.
+
+Segregation of Duties
+
+Segregation of duties will be used to ensure that errors or irregularities are prevented or detected on a timely basis by employees in the normal course of business. This position must adhere to the segregation of duties guidelines in the Administrative Manual.
+
+Employment Type
+Seasonal (Seasonal)
+
+ADA Requirements
+
+1.1 General Office Worker, Sedentary, Campus Travel - Someone who normally works in an office setting or remotely and routinely travels for work within walking distance of location of primary work assignment.

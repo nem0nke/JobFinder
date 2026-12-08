@@ -1,0 +1,62 @@
+Software Engineering Intern - Table Team — Smartsheet
+Bellevue, WA
+https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526
+Posted: 2026-12-07
+
+For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
+
+As a Software Engineering Intern on the Table team, you will help build and improve the table experience that customers rely on every day to plan, track, and manage their work in Smartsheet. Over 12 weeks, you will own a real project from design through release, ship production code alongside experienced engineers, and learn how a modern SaaS product is built, tested, and delivered at scale.
+
+Internship Details
+
+- Location and schedule: This internship is based at our Bellevue, Washington, office. Interns work on-site three days a week and remotely two days a week.
+
+- Start date: The internship begins in May or June 2027.
+
+- Duration: The program runs for 12 weeks. 40 hours a week.
+
+- Compensation: The hourly rate for this internship is $40 an hour.This rate is fixed.
+
+- Work authorization: Applicants must be legally authorized to work in the US on an ongoing basis. 
+
+- Summer availability: Interns are expected to be available for the full 12 weeks, so please plan any summer travel or time away accordingly.
+
+You Will:
+
+- Be a rising senior (will graduate in 2028) or a rising junior (will graduate in 2029)
+
+- Design, build, and ship features for the Table team under the guidance of experienced engineers
+
+- Write clean, well-tested, maintainable code and participate in code reviews
+
+- Collaborate with engineers, product managers, and designers in an agile environment
+
+- Investigate and fix bugs and help improve the performance and reliability of the product
+
+- Present your project, results, and learnings to the team and stakeholders at the end of your internship
+
+You Have:
+
+- Currently pursuing a Bachelor's degree in Computer Science, Software Engineering, or a related field.
+
+- Proficiency in at least one modern programming language such as Java, TypeScript, JavaScript, Python, or C#.
+
+- Familiarity with data structures, algorithms, and web development fundamentals.
+
+- Strong problem-solving, communication, and collaboration skills, with curiosity and a drive to learn.
+
+- Experience building software through coursework, personal projects, hackathons, or prior internships.
+
+- Must be legally eligible to work in the US on an ongoing basis.
+
+Get to Know Us:
+
+At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
+
+Equal Opportunity Employer:
+
+Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information. 
+
+If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
+
+#LI-Remote

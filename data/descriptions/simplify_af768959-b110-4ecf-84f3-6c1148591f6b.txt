@@ -1,0 +1,72 @@
+Software Engineer Intern - Power Electronics — Jabil
+St. Petersburg, FL
+https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637
+Posted: 2026-12-03
+
+At Jabil (NYSE: JBL), we are proud to be a trusted partner for the world's top brands, offering comprehensive engineering, supply chain, and manufacturing solutions. With 60 years of experience across industries and a vast network of over 100 sites worldwide, Jabil combines global reach with local expertise to deliver both scalable and customized solutions. Our commitment extends beyond business success as we strive to build sustainable processes that minimize environmental impact and foster vibrant and diverse communities around the globe.
+
+Summary
+
+The summer intern will be part of Energy Infrastructure Design Engineering organization working closely with a cross-functional team. The intern is expected to evaluate develop test scripts and tools to interact with lab equipment such as AC/DC, DC/DC power supplies, load banks etc. This is going to be a hands-on internship working closely with engineers in Data Center Energy Infrastructure area.
+
+Intern Duties/Expected Tasks
+
+- Research and identify set software framework to use
+
+- Learn to use software version control system
+
+- Develop test scripts and tools to operate lab equipment
+
+- Create a demo showing tools working in lab environment
+
+- Simulate load profile using developed tools to test data center power converters
+
+Qualifications:
+
+- Majors: Computer or Electrical Engineering or Computer Science
+
+- Students Pursuing Bachelors (Rising Senior) or Masters’ degree.
+
+- GPA: minimum 3.0
+
+- Technical Skills:
+
+- 
+
+- Experience of software development with Python, C/C++, Qt etc.
+
+- 
+
+- Understanding of source revision control systems such as Git
+
+- 
+
+- Project or work experience of writing tools to interact with test equipment
+
+- 
+
+- Basic understanding of TCP/IP, MQTT, REST API protocols etc.
+
+- 
+
+- Knowledge of test equipment interfaces is a big plus
+
+- Effective Communication
+
+- Self-starter – Ability to drive work and be resourceful
+
+- Leadership Skills: Agility, Building Trusting Relationships, Decision Making Skills, & Resilience
+
+BE AWARE OF FRAUD: When applying for a job at Jabil you will be contacted via correspondence through our official job portal with a jabil.com e-mail address; direct phone call from a member of the Jabil team; or direct e-mail with a jabil.com e-mail address. Jabil does not request payments for interviews or at any other point during the hiring process. Jabil will not ask for your personal identifying information such as a social security number, birth certificate, financial institution, driver’s license number or passport information over the phone or via e-mail. If you believe you are a victim of identity theft, contact the Federal Bureau of Investigations internet crime hotline (www.ic3.gov), the Federal Trade Commission identity theft hotline (www.identitytheft.gov) and/or your local police department. Any scam job listings should be reported to whatever website it was posted in.
+
+Jabil, including its subsidiaries, is an equal opportunity employer and considers qualified applicants for employment without regard to race, color, religion, national origin, sex, sexual orientation, gender identity, age, disability, genetic information, veteran status, or any other characteristic protected by law.
+
+Accessibility Accommodation 
+
+If you are a qualified individual with a disability, you have the right to request a reasonable accommodation if you are unable or limited in your ability to use or access Jabil.com/Careers site as a result of your disability. You can request a reasonable accommodation by sending an e-mail to Always_Accessible@Jabil.com or calling 727-803-7988 with the nature of your request and contact information. Please do not direct any other general employment related questions to this e-mail or phone number. Please note that only those inquiries concerning a request for reasonable accommodation will be responded to.
+ 
+#whereyoubelong
+ 
+#AWorldofPossibilities
+ 
+#EarlyCareer

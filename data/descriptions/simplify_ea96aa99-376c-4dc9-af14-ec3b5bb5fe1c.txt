@@ -1,0 +1,91 @@
+Perception Software Engineering Intern - Hardware Test - Software Engineering — Shield AI
+Seattle, WA
+https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true
+Posted: 2026-11-06
+
+Shield AI's mission is to protect service members and civilians with intelligent systems. The Hardware Test Team designs the fixtures, test stands, hardware-in-the-loop systems, and automation used to verify complex aircraft hardware and make new designs dependable, repeatable, and production-ready.
+
+As a software engineering intern, you will own a scoped project with a real deliverable while working alongside engineers and technicians across disciplines. You will design, work hands-on with hardware, participate in engineering reviews, and see your work used in an integrated test environment.
+
+ 
+
+
+WHAT YOU WILL DO
+
+ - Develop Python software that automates hardware setup, command and control, measurements, pass/fail evaluation, and test reporting.
+
+ - Build or improve reusable drivers and interfaces for laboratory instruments, embedded devices, aircraft subsystems, and networked equipment.
+
+ - Implement reliable test sequences with clear state handling, timeouts, error recovery, logging, and actionable operator feedback.
+
+ - Write unit and integration tests, review results, and help maintain CI/CD pipelines for hardware-test software.
+
+ - Debug issues that cross software, Linux, networking, instrumentation, embedded systems, and physical hardware boundaries.
+
+ - Work with electrical, mechanical, systems, manufacturing, and technician teammates to translate procedures into safe, repeatable automation.
+
+ - Improve internal tools such as lightweight user interfaces, APIs, data services, dashboards, or test-result pipelines when relevant to the project.
+
+ - Participate in code and design reviews, document your work, and deliver a maintainable handoff at the end of the internship.
+
+ 
+
+
+REQUIRED QUALIFICATIONS
+
+ - Currently pursuing a bachelor's or master's degree in computer science, computer engineering, electrical engineering, or a related field.
+
+ - Working knowledge of Python or another modern programming language, including functions, classes, data structures, and error handling.
+
+ - Experience debugging software methodically and using source control such as Git for coursework, a team, internship, or personal project.
+
+ - Interest in working close to hardware and learning how software interacts with instruments, embedded devices, and physical systems.
+
+ - Ability to communicate technical decisions, ask for help early, and write documentation another engineer can follow.
+
+ - Ability to work on-site around laboratory equipment and hardware builds for the duration of the internship.
+
+ 
+
+
+PREFERRED QUALIFICATIONS
+
+ - Experience with Python testing, type hints, object-oriented design, packaging, asynchronous programming, or structured logging.
+
+ - Familiarity with Linux, Bash, networking fundamentals, SSH, serial interfaces, CAN, Ethernet, or TCP/UDP.
+
+ - Exposure to instrument-control protocols or libraries such as SCPI, VISA, REST, or gRPC.
+
+ - Experience with CI/CD, containers, SQL databases, data visualization, or web frameworks.
+
+ - Experience integrating sensors, microcontrollers, single-board computers, or laboratory equipment in a robotics or embedded-systems project.
+
+ - Participation in robotics, Formula SAE, rocketry, aviation, autonomous systems, or another multidisciplinary engineering team.
+
+#LI-KC3
+
+#intern
+
+ 
+
+Full-time regular employee offer package:
+
+Pay within range listed + Bonus + Benefits + Equity
+
+ 
+
+Temporary employee offer package:
+
+Pay within range listed above + temporary benefits package (applicable after 60 days of employment)
+
+ 
+
+Salary compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, licenses and certifications, and specific work location. All offers are contingent on a cleared background and possible reference check. Military fellows and part-time employees are not eligible for benefits. Please speak to your talent acquisition representative for more information.
+
+ 
+
+###
+
+ 
+
+Shield AI is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender identity or Veteran status. If you have a disability or special need that requires accommodation, please let us know. 

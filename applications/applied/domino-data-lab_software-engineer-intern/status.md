@@ -1,0 +1,11 @@
+# Status: Domino Data Lab SWE Intern
+- Stage: Partly filled in Chrome (tab left open), NOT submitted
+- Last updated: 2026-12-03
+- Filled: name, email, phone (autofill from Chrome profile); resume attached; LinkedIn; graduating Spring 2028 or later = Yes; authorized to work in US = Yes; sponsorship = No
+- Left for Andy:
+  - Location (City): the field only keeps a value picked from its suggestion list, and my typed "Brooklyn, New York" was cleared each time. No suggestion matched. Pick one manually.
+  - "Point of Data Transfer" privacy-notice dropdown: left blank, it is a consent item.
+  - Remaining EEO / demographic questions, consent checkboxes, and Submit.
+- 2026-12-03 update: the browser tab group was reset, so earlier in-form entries are gone. The posting is reopened in a new tab (left open, not submitted). Re-enter the fields listed above.
+- 2026-12-04 fill pass (CareerPuck, Domino Software Engineer Intern Campus 2027, New York City): Autofill from profile ran (first/last name, email, phone); location "New York, New York, United States"; resume uploaded; LinkedIn https://www.linkedin.com/in/andy-wong-bu; graduating Spring 2028 or later = Yes; work authorization = Yes; visa sponsorship = No (all from profile.toml). Submit NOT clicked.
+- Left for Andy: "Point of Data Transfer" (GDPR data-transfer notice, not in profile.toml; I did not pick it); cover letter (not attached); any remaining EEO or custom questions below the notice. Not submitted.

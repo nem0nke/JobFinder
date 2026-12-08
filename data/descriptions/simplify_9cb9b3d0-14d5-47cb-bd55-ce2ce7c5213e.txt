@@ -1,0 +1,153 @@
+Software Engineer Intern — AMCA
+El Segundo, CA
+https://job-boards.greenhouse.io/amca/jobs/4425120009
+Posted: 2026-09-30
+
+Job Application for Software Engineering Internship (Summer 2027) at Amca
+
+Back to jobs
+
+Software Engineering Internship (Summer 2027)
+
+El Segundo, CA
+
+Apply
+
+There was a time when all of America believed that the future of the physical world could be radically different. The engineers of the mid-1900s put a man on the moon in eight years, designed and built planes and submarines from scratch in under three, and conceived of building things we wouldn’t even be able to dream up today.
+
+Today, the last of the engineers who imagined and built these systems are retiring. As they go, we lose not only the engineering knowledge gained from their decades of imagination and trial-and-error, but also the spirit that made that imagination possible.
+
+Amca is working day-in and day-out to restore America’s ability to engineer anything that our critical systems depend on, and reinvigorate the cycle of creation that allows imagination to shape physical reality. We rapidly develop and manufacture new critical components and subsystems required to build and sustain the planes, military vehicles, and core infrastructure America needs. By restoring the capability of our antiquated supply chains, we increase the country’s capacity to imagine and realize new systems, and make a physical world that looks very different from today.
+
+Software Engineer
+
+Overview
+
+Amca is hiring software engineering interns to build the systems that turn decades of engineering knowledge into structured, usable data. The work broadly falls into two areas: software that digitizes, labels, and organizes millions of technical drawings, designs, and engineering documents, and a custom software suite that makes engineers and factory teams faster across the factories and Protoshop.
+
+Interns work on real production problems with real users on the other end. The tools built here shape how quickly hardware gets designed, built, and shipped.
+
+Responsibilities
+
+- Build pipelines that ingest, digitize, label, and structure large volumes of technical drawings, CAD files, and engineering documentation
+
+- Develop internal tools that speed up engineering and manufacturing workflows across the factories and Protoshop, using data we've codified from our acquired factories or by observing the current practices of our factories. 
+
+- Design and ship full stack products and features
+
+- Work directly with engineers and production teams to understand their bottlenecks, turn them into software, measure the software’s impact, and improve product
+
+- Improve the performance, reliability, and scalability of existing systems
+
+- Write clean, tested, well-documented pseudo-code and code and take part in code review
+
+Basic Qualifications
+
+- Currently pursuing a bachelor's or master's degree in computer science, computer or software engineering, mathematics, physics, or a related field
+
+- Understand and experience using storage systems, cloud infrastructure, and front-end frameworks
+
+- Learns quickly, picks up unfamiliar tools without hand-holding, can understand and write detailed documentation, and takes ownership of everything you build
+
+- Communicates clearly with both technical and non-technical teammates on plans, updates, and blockers
+
+Preferred Skills and Experience
+
+- Strong fluency in using AI coding tools to build and ship efficiently, but does not rely on these tools to write code, nor trust these tools entirely to write flawless code. You are responsible for understanding every line an agent writes. 
+
+- Strong git habits, especially on shared repos, including clear commits, branching, pull requests, reviews
+
+- Experience shipping full-stack features or applications to production, through an internship, project team, or personal project
+
+- Proficiency in one or more of TypeScript, React, Go, Python, or SQL
+
+Hourly Pay Range
+
+$30 - $50 USD
+
+This position requires use of information which is subject to the International Traffic in Arms Regulations (ITAR). All applicants must be U.S. persons within the meaning of ITAR. ITAR defines a US person as: any individual who is granted U.S. citizenship; or. any individual who is granted U.S. permanent residence ("Green Card" holder); or. any individual who is granted status as a "protected person" under 8 U.S.C 1324b(a)(3).
+
+The Advanced Manufacturing Company of America prohibits discrimination or harassment based on the following categories: race, color, religion, religious creed (including religious dress and grooming practices), national origin, ancestry, citizenship, physical or mental disability, medical condition (including cancer and genetic characteristics), genetic information, marital status, sex (including pregnancy, childbirth, breastfeeding, or related medical conditions), gender, gender identity, gender expression, age (40 years and over), sexual orientation, veteran and/or military status, protected medical leaves (requesting or approved for leave under the Family and Medical Leave Act or the California Family Rights Act), domestic violence victim status, political affiliation, and any other status protected by state or federal law.
+
+Create a Job Alert
+
+Interested in building your career at Amca? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Resume/CV*
+
+AttachAttach
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline
+
+Select...
+
+Start date year*
+
+End date year*
+
+Add another
+
+LinkedIn Profile*
+
+Portfolio
+
+Tell us about something you've put into the world for others to use or experience. It can be a project, product, event, community, initiative, anything. *
+
+You can share in any format: video, deck, writing. Using any AI will automatically disqualify your application.
+
+What do you think you have the potential to be top 0.01% in the world at? It can be personal, professional, anything you can think of. *
+
+If you were referred, who referred you? 
+
+GPA (undergraduate)*
+
+Please specify your undergraduate GPA on a 4.0 scale.
+
+ITAR Status*
+
+Select...
+
+This position requires use of information which is subject to the International Traffic in Arms Regulations (ITAR). All applicants must be U.S. persons within the meaning of ITAR. ITAR defines a US person as a US citizen, permanent resident, or protected person under 8 U.S.C 1324b(a)(3).
+
+Onsite Availability*
+
+Select...
+
+This job is 5 days a week onsite in El Segundo, CA. Please confirm that you are willing and able to be onsite 5 days a week.
+
+Submit application

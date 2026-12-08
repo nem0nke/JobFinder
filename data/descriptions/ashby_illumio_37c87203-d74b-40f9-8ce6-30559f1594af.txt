@@ -1,0 +1,113 @@
+Technical Product Management Intern — Illumio
+Sunnyvale, California - HQ
+https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af
+Posted: 2026-11-23
+
+ONWARDS TOGETHER!
+
+Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud environments – stopping the spread of attacks before they become disasters.
+
+Recognized as a Leader in the Forrester Wave™ for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the infrastructure, systems, and organizations that keep the world running.
+
+
+THIS IS A 12 WEEK INTERNSHIP PROGRAM BEGINNING ON MAY 24TH 2027 OR JUNE 21ST 2027. 
+
+
+
+LOCATION: ONSITE (5 DAYS A WEEK) AT HEADQUARTERS IN SUNNYVALE, CA
+
+
+
+
+OUR TEAM'S VISION: 
+
+Illumio’s Technical Product Management team thrives on visionary leadership, autonomy, and ownership. We work closely with Engineering to solve real-world cybersecurity challenges and deliver products that make the digital world safer. As a Technical Product Management Intern, you’ll gain hands-on experience across the product lifecycle, from ideation and definition to development, launch, and iteration. You’ll help shape product strategy, prioritize features, and contribute to the tactical execution of initiatives that drive customer impact. This is a unique opportunity to blend technical understanding with product storytelling in a fast-paced, collaborative environment.
+
+
+
+YOUR IMPACT:
+
+ - Gain a deep understanding of Illumio’s core technical features (segmentation, visibility, and enforcement) and how they interact with cloud infrastructure.
+
+ - Build and ship AI-powered prototypes, internal tools, and agents using LLM APIs, agent frameworks, and AI coding tools. Take ideas from a rough concept to something stakeholders can actually use.
+
+ - Partner with Solution Engineers, Marketing, Product Managers, and Engineering to identify the use cases worth building for.
+
+ - Build interactive demos on the Illumio security graph that show its capabilities, such as natural-language querying and AI-assisted investigation.
+
+ - Experiment with emerging AI patterns, such as RAG, MCP, and multi-agent workflows, to find where they create real value for security teams.
+
+ - Test AI features and demos for accuracy, reliability, and safety, and iterate based on results and feedback.
+
+ - Translate complex technical and AI concepts into clear, engaging content for audiences ranging from engineers to executives.
+
+
+
+
+YOUR TOOLKIT:
+
+ - Currently enrolled in a full-time Bachelor’s or Graduate degree program in Computer Science, Engineering, Information Technology, Network Security, or a related field, with an expected graduation date of Winter 2026/Spring 2027.
+
+ - A track record of building with AI, such as side projects, hackathon entries, agents, or tools you’ve shipped. Please share links.
+
+ - Strong Python skills and hands-on experience with LLM APIs, plus a clear sense of where LLMs fail and the security risks they bring (e.g., prompt injection). Familiarity with RAG, agent frameworks, or MCP is a plus.
+
+ - Familiarity with cloud platforms (Azure, AWS, GCP) and basic knowledge of operating systems (Linux, Windows, macOS) and how they interact with network security.
+
+ - Strong interest in network technologies and cyber security, and the ability to quickly grasp complex concepts and explain them clearly in writing and in person.
+
+ - Highly organized and comfortable managing multiple projects, both independently and with a team, in fast iteration cycles.
+
+
+
+
+WHAT YOU’LL GAIN:
+
+ - A portfolio of shipped AI prototypes, tools, and demos with real internal and customer impact at a leading cybersecurity company.
+
+ - Exposure to the full product lifecycle and cross-functional collaboration with Engineering, Sales, and Marketing.
+
+ - Mentorship from experienced product managers and technical leaders on taking AI from prototype to product and turning technical features into strategy and customer value.
+
+ - A collaborative environment that encourages experimentation, ownership, and continuous learning.
+   
+   
+
+
+EXTRA PERKS!
+
+A supportive and inclusive environment that values curiosity, ownership and continuous learning
+
+To support you throughout your internship, Illumio interns can look forward to:
+
+ - Stipend: A stipend to help support you during your internship.
+
+ - Events & Experiences: Fun and meaningful events providing opportunities to connect with fellow Illumineers to build new skills and experience our culture.
+
+ - Giving Back: Opportunities to volunteer and make an impact in our community.
+
+ - Meals & Snacks: Stay fueled with a fully stocked office, snacks and beverages, plus catered lunch from local restaurants every day!
+   
+    
+
+#LI-PO1 #LI-ONSITE
+
+ 
+
+Candidates selected for an internship must have valid U.S. work authorization for the full duration of the internship. Illumio does not provide immigration sponsorship for internship positions; however, candidates who are independently eligible for employment authorization, including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered.
+
+ 
+
+Any required employment authorization must be in place before employment begins. If an intern is later considered for a full-time position, any need for future immigration sponsorship will be evaluated separately under Illumio’s immigration policy and the requirements of the position.
+
+Our Commitment
+
+
+
+Illumio believes that an environment of unique backgrounds, experiences, viewpoints, and individual contributions creates a culture of belonging, drives our future, and makes us stronger together in support of our customers and their success.
+
+
+
+All official job offers from our company are extended directly by our recruitment team and will be sent through an official E-Signature document for your review and signature. Please be aware that we do not ask for any personal information in the process of extending offers of employment, such as financial details or social security numbers. Upon acceptance of any offer, we will request such information as part of the onboarding process prior to or on your first day of employment, and only after completing a background check through an authorized third-party vendor. If you receive any communication asking for personal details outside of these processes, please contact us immediately to verify the authenticity of the request. Your security is important to us, and we are committed to a safe and transparent hiring experience.
+
+For roles in San Francisco and Los Angeles: Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Illumio will consider for employment qualified applicants with arrest and conviction records.

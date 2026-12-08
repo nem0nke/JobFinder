@@ -1,0 +1,144 @@
+Software Engineering Operating Systems Intern — Apex
+LA
+https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true
+Posted: 2026-11-25
+
+Spacecraft represent the most pressing unmet need across the entire aerospace industry. As more launch vehicles come online and the cost to orbit decreases, more companies launching payloads to space continue to emerge.
+
+For the first time in history, this influx of payload companies combined with reduced launch costs has resulted in a massive increase in need for commercial spacecraft platforms, known as satellite buses. These buses hold the payloads of our customers and are flown on launch vehicles.
+
+Apex manufactures these satellite buses at scale using a combination of software, vertical integration, and hardware that is designed for manufacturing. Our spacecraft enable the future of society: ranging from earth observation to communications and more.
+
+We’d love for you to join us on our mission of providing humankind access to the galaxy beyond our planet. 
+
+
+
+
+ABOUT THE ROLE
+
+
+ABOUT THE ROLE
+
+As an Operating Systems Engineering Intern on Apex’s Flight Software team, you will contribute to the design, development, and testing of the software that brings our spacecraft to life. You will gain hands-on experience with embedded operating systems, bootloader frameworks, and mission-critical software that enables reliable, autonomous spacecraft operation.
+
+Throughout your internship, you will work alongside experienced engineers and collaborate with mission operations, GNC, and hardware teams to develop, prototype, and validate software solutions for Apex’s satellite buses.
+
+Prior experience in the space industry is not required. We are looking for motivated individuals who enjoy solving complex technical problems, are eager to learn, and thrive in a dynamic, fast-paced environment.
+
+The Flight Software team is composed of three interconnected teams: high-level application software, operating system software, and embedded software. There is significant collaboration and crossover across these teams, providing opportunities to gain exposure to multiple areas of spacecraft software development.
+
+
+RESPONSIBILITIES
+
+ - Contribute to the design, development, and testing of mission-critical software for satellite systems
+
+ - Assist in developing, configuring, and maintaining embedded Linux platforms and bootloader frameworks, including Yocto, Buildroot, WolfBoot, and U-Boot
+
+ - Support the development and validation of firmware update mechanisms, including bootloader integration, secure firmware deployment, and recovery procedures
+
+ - Assist in implementing and testing software security enhancements to improve system integrity, resilience, and secure operation
+
+ - Support hardware bring-up, hardware-software integration, and system-level debugging
+
+ - Gain hands-on experience with the full software development lifecycle, from initial architecture and prototyping through testing and deployment
+
+ - Collaborate with cross-functional engineering teams to troubleshoot and resolve technical challenges
+
+ - Contribute to technical documentation, code reviews, and software development best practices
+
+
+REQUIREMENTS
+
+ - U.S. Person status is required as this position needs to access export-controlled data
+
+ - Currently pursuing a Bachelor’s or Master’s degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field
+
+ - Proficiency in one or more programming languages such as Python, C++, or Rust
+
+ - Foundational understanding of operating systems, computer architecture, and software engineering principles
+
+ - Familiarity with Linux operating systems and command-line tools
+
+ - Basic understanding of software testing, debugging, and version control (Git)
+
+ - Strong problem-solving skills, attention to detail, and willingness to learn
+
+ - Ability to communicate effectively and collaborate in a cross-functional engineering environment
+
+ - Interest in developing low-level software that interacts with physical hardware
+
+
+PREFERRED QUALIFICATIONS
+
+ - Hands-on software development experience through internships, academic projects, research, or student engineering organizations
+
+ - Exposure to embedded Linux platforms or bootloader frameworks (Yocto, Buildroot, WolfBoot, U-Boot)
+
+ - Familiarity with embedded systems, firmware development, or low-level programming
+
+ - Experience with hardware bring-up, hardware-software integration, or schematic analysis
+
+ - Exposure to hardware debugging tools such as oscilloscopes and logic analyzers
+
+ - Familiarity with spacecraft attitude control systems, including reaction wheels, magnetorquers, thrusters, and associated sensors
+
+ - Exposure to firmware update mechanisms, secure boot, or firmware recovery procedures
+
+ - Foundational knowledge of software security and secure system design
+
+ - Experience with robotics, CubeSats, automotive systems, or other hardware-centric engineering projects
+
+ - Passion for spacecraft, operating systems, embedded software, and autonomous systems
+
+
+WHY JOIN APEX?
+
+Apex believes in creating a work environment that you look forward to embracing every day. Our employees love working at Apex, and we want you to love it too. We're a fast-growing startup that has raised more than $500M in funding, and we invest heavily in our people from day one.
+
+
+
+
+WHAT WE OFFER FOR FULL-TIME EMPLOYEES:
+
+ - Shared upside: Receive equity in Apex, letting you benefit from the work you create
+
+ - Cash bonus eligibility: share in Apex’s success with eligibility for a performance-based cash bonus on top of your salary, rewarding the impact you make
+
+ - Best-in-class healthcare: 100% company-paid medical, dental, and vision for you and your dependents, plus $100k life insurance at no cost
+
+ - Comprehensive PTO package:  Starting at 15 days vacation, growing to 20+ days annually, plus 10 paid holidays
+
+ - Competitive 401(k) plan: Generous matching - 100% match on first 3%, 50% on next 2%
+
+ - 8 weeks paid parental leave: Plus childcare reimbursement up to $350/day for work-related travel
+
+ - Daily catered lunch and unlimited snacks: To keep you fueled throughout the day
+
+ - Vibrant community: Monthly office socials, pickleball tournaments, run club, and gatherings for you and your family
+
+ - Your dream desk setup: All the tools you need to be your most productive self
+
+ - World-class Playa Vista office: With the benefit of in-person collaboration with amazing coworkers and flexibility to integrate work and life
+
+ - Real impact opportunity: Work alongside experts from aerospace, new space, and other cutting-edge industries to make a lasting difference
+
+
+
+
+ADDITIONAL INFORMATION: 
+
+Compensation ranges are set by role, level, location, and alignment with market data. A candidate's specific level and base pay are determined case by case and may vary with job-related skills, education, experience, technical capabilities, and internal equity. Beyond base salary, full-time hires are also eligible for long-term incentives in the form of stock options, along with medical, dental, and vision coverage and a 401(k) retirement plan.
+
+
+
+
+ITAR REQUIREMENTS
+
+Apex's work is governed by U.S. export control laws, including the International Traffic in Arms Regulations (ITAR) and the Export Administration Regulations (EAR). To be eligible for this role, applicants must either (1) qualify as a U.S. Person, meaning a U.S. citizen or national, a lawful permanent resident (green card holder), a refugee admitted under 8 U.S.C. § 1157, or an individual granted asylum under 8 U.S.C. § 1158, or (2) be able to obtain the required export authorizations from the U.S. Department of State, the U.S. Department of Commerce, or another applicable U.S. government agency. You can learn more about ITAR here https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&sys_id=24d528fddbfc930044f9ff621f961987.
+
+
+
+
+EQUAL OPPORTUNITY EMPLOYER
+
+Apex Technology, Inc. is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. Candidates and employees are always evaluated based on merit, qualifications, and performance. We will never discriminate on the basis of race, color, gender, national origin, ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability, or any other legally protected status.

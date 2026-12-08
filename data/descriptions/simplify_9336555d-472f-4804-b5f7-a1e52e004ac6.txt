@@ -1,0 +1,94 @@
+Autonomous Driving Software Engineer Intern — General Motors
+Sunnyvale, CA
+https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Autonomous-Driving-Software-Engineer--Bachelor-s---Master-s-_JR-202622064
+Posted: 2026-10-08
+
+Job Description
+
+Locations:
+
+Sunnyvale, California 
+
+About the Role: 
+
+As an Autonomous Vehicle Software Engineer Intern, you will contribute to the design, development, and validation of cutting-edge software powering self-driving systems. You’ll collaborate with experienced engineers across AV Platform teams to build scalable, safety-critical software for autonomous vehicles operating in real-world environments. 
+
+What You’ll Do: 
+
+- Develop, test, and deploy production-ready code across components of vehicle platform software.
+
+- Quickly ramp up on assigned codebase, product area, and/or system.
+
+- Complete assigned tasks efficiently with few iterations.
+
+- Identify problem statements, outline optimal solutions, account for tradeoffs and edge cases.
+
+- Participate in code reviews, technical discussions, and design resign.
+
+- Collaborate with cross-functional teams including hardware, systems, test, and safety to ensure seamless software integration.
+
+- Communicate effectively across multiple stakeholders.
+
+- Provide observability and troubleshooting services of production systems and support.
+
+Required Qualifications: 
+
+- Currently enrolled in a full-time, degree-seeking program and in the process of obtaining a Bachelors or Masters degree in computer science or a related field.
+
+- Experience with modern object-oriented programming languages (e.g., Python, C++) preferably in a production or applied project environment. 
+
+- Able to work fulltime, 40 hours per week
+
+Preferred Qualifications
+
+- Demonstrated software engineering experience from a previous internship, work experience, coding competitions, or publications.
+
+- Experience developing on and for Linux
+
+- Demonstrated experience building, testing, and shipping production software
+
+- Experience with safety critical development (FDA, FAA, Automotive)
+
+- Experience with networking
+
+- Experience working in the intersection of Software, Hardware and AV/Robotic systems
+
+- Intent to return to degree-program after the completion of the internship
+
+- Graduating between December 2027 and June 2028
+
+Compensation: 
+
+The compensation information is a good faith estimate only. It is based on what a successful applicant might be paid in accordance with applicable state laws. The compensation may not be representative for positions located outside of New York, Colorado, California, or Washington. 
+
+- The salary range for this role is $9,600 – $10,300 per month. The actual base salary a successful candidate will be offered within this range will vary based on factors relevant to the position. 
+
+- GM will provide a one-time lump sum taxable stipend payment to eligible students selected for the 2027 Student Program - to help facilitate administration of relocation benefits, please apply using the permanent address you would move from. 
+
+Work Arrangement: 
+
+Hybrid : This internship is categorized as hybrid. The selected intern is expected to report to the Sunnyvale, CA office up to three times per week or as determined by the team. 
+
+About GM
+
+Our vision is a world with Zero Crashes, Zero Emissions and Zero Congestion and we embrace the responsibility to lead the change that will make our world better, safer and more equitable for all.
+
+Why Join Us 
+
+We believe we all must make a choice every day – individually and collectively – to drive meaningful change through our words, our deeds and our culture. Every day, we want every employee to feel they belong to one General Motors team.
+
+Benefits Overview
+
+From day one, we're looking out for your well-being–at work and at home–so you can focus on realizing your ambitions. Learn how GM supports a rewarding career that rewards you personally by visiting Total Rewards resources.
+
+Non-Discrimination and Equal Employment Opportunities (U.S.)
+
+General Motors is committed to being a workplace that is not only free of unlawful discrimination, but one that genuinely fosters inclusion and belonging. We strongly believe that providing an inclusive workplace creates an environment in which our employees can thrive and develop better products for our customers.
+
+All employment decisions are made on a non-discriminatory basis without regard to sex, race, color, national origin, citizenship status, religion, age, disability, pregnancy or maternity status, sexual orientation, gender identity, status as a veteran or protected veteran, or any other similarly protected status in accordance with federal, state and local laws. 
+
+We encourage interested candidates to review the key responsibilities and qualifications for each role and apply for any positions that match their skills and capabilities. Applicants in the recruitment process may be required, where applicable, to successfully complete a role-related assessment(s) and/or a pre-employment screening prior to beginning employment. To learn more, visit How we Hire.
+
+Accommodations
+
+General Motors offers opportunities to all job seekers including individuals with disabilities. If you need a reasonable accommodation to assist with your job search or application for employment, email us or call us at 1-800-865-7580. In your email, please include a description of the specific accommodation you are requesting as well as the job title and requisition number of the position for which you are applying.

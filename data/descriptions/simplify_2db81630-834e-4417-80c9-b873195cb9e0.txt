@@ -1,0 +1,112 @@
+Applied AI & Analytics Co-op — SharkNinja
+Miami, FL • Needham, MA • NYC
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006
+Posted: 2026-11-06
+
+About Us 
+
+SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja, the company has a proven track record of bringing disruptive innovation to market and developing one consumer product after another has allowed SharkNinja to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than 4,100 associates, the company’s products are sold at key retailers, online and offline, and through distributors around the world. 
+
+AI at SharkNinja 
+
+At SharkNinja, we’re building an AI-native culture. We’re not waiting for the future; we’re creating it. Our people are expected to experiment boldly, adopt new tools, and continuously raise what’s possible to create meaningful impact for our consumers. If you believe the best way to do your job hasn’t been invented yet, you’ll fit right in.
+
+Spring 2027: AI /Sharks Co-op (January through June)
+
+Work Period: January through June 2027
+
+Location & Schedule: This is a full-time, 40-hour-per-week position with a minimum of 3 days per week onsite in either Needham, MA, Miami, FL (Bay Harbor Islands), or New York, NY (Flatiron District). There is no relocation or housing assistance for this position.
+
+Compensation Range: Ranges from $30 - $36. Specific compensation is set according to a standardized scale aligned with your educational level at the time of hire.
+
+Join the SharkNinja Early Edge Experience: Built for early career talent. Geared toward impact. Driven by speed. Whether you’re in a co-op or internship, our early talent program is designed to provide valuable exposure to the industry and a fast-paced professional environment. You’ll dive into meaningful projects and tasks that sharpen your skills and deepen your knowledge. Along the way, you’ll benefit from professional development opportunities, community events, and connections that make your experience well-rounded and enriching. Your time with us will culminate in an opportunity to showcase your contributions and learnings to SharkNinja leaders because this is a program for those ready to shape what’s next — fast.
+
+This role: AI/Sharks is SharkNinja’s AI-native early talent program, and the co-op experience is built differently on purpose. This five-and-a-half-month immersive rotation gives co-ops the opportunity to work on real business problems, build production-ready AI solutions, and contribute to initiatives that create measurable impact across the company.
+
+From week one, co-ops are embedded directly into live SharkNinja projects with real ownership, real deliverables, and direct partnership with technical and business leaders. There are no simulations, shadow projects, or busy work. Participants are expected to help build and scale solutions that support SharkNinja’s broader AI transformation strategy.
+
+Co-ops partner closely with teams across the business to leverage AI and analytics to turn data into actionable insights and drive smarter decision-making. The experience sits within SharkNinja’s Jailbreak AI initiative, a company-wide movement backed by $1M in innovation awards, giving participants direct exposure to real AI deployments and enterprise-scale innovation efforts.
+
+The program is designed for builders with experience in software engineering, AI/ML, full-stack development, automation, or data analytics who want hands-on experience in a fast-moving environment. Co-ops receive access to the same tools used across SharkNinja, including Claude Enterprise and a personal AWS sandbox, along with exposure to executives, AI founders, and company-wide innovation initiatives like Jailbreak EDU and the $1M AI Awards. Participants are also fully integrated into Early Edge programming for mentorship, networking, and professional development.
+
+Because of the extended nature of the co-op experience, participants are able to take projects further, build deeper relationships across the organization, and contribute to work with lasting visibility and impact. Top performers have pathways to return offers or full-time opportunities, and every participant leaves with an AI/Sharks AI Certification tied directly to the work they shipped and the impact they delivered.
+
+Here are some of the exciting things you’ll get to do:
+
+- Own the end-to-end scoping, analysis, and delivery of a defined business problem, from data gathering through insight communication
+
+- Design, iterate, and document AI prompts and workflows; take ownership of data preparation pipelines for assigned projects
+
+- Build and maintain dashboards, reports, or models that are actively used by internal teams, with full accountability for quality and accuracy
+
+- Identify trends, patterns, and insights within datasets and translate them into actionable recommendations
+
+- Use AI tools to improve efficiency and automate analytical workflows
+
+- Develop and test agentic workflow prototypes that reduce manual effort on high-friction business processes
+
+- Present findings and recommendations directly to team leads and business stakeholders
+
+- Identify data gaps or inconsistencies and propose solutions, not just flag them
+
+Key Attributes & Skills:
+
+- Education: Must be currently enrolled in a bachelor’s or master’s program, or have graduated within the past year.
+
+- Schedule: Must be able to work a full-time, 40-hour-per-week schedule and come into the office 3 days per week in Needham, MA, Miami, FL, or New York, NY.
+
+- Technical Skills: Experience with data visualization tools (Tableau, Power BI, Looker, or similar); working knowledge of SQL, Python, or similar tools through coursework or projects.
+
+- Experience: Demonstrated experience building with AI (LLMs, automation workflows, agent frameworks, or prompt engineering), with examples you can speak to; experience working with real-world or messy datasets; interest in consumer products, retail, or e-commerce.
+
+- Interpersonal Skills: Ability to approach problems in a structured and logical way; embodies SharkNinja’s Success Drivers:
+
+- Rarely Satisfied: Adopt a “no delays” mentality in delivering against market needs and timing.
+
+- Progress over Perfection: Make quick, daily progress and continuously adapt to achieve results rather than requiring perfect planning.
+
+- Details Make the Difference: Brings rigor to data preparation, model assumptions, and analytical outputs; understands that the quality of an AI output is only as good as the quality of the input.
+
+- Winning is a Team Sport: Ability to develop strong cross-functional relationships.
+
+- Communicate for Impact: Strong communication skills; ability to deliver effective presentations to all levels of management.
+
+Due to the high volume of applications for early talent roles, response times may vary depending on the specific role and timeline. Our team appreciates your patience!
+
+Salary and Other Compensation: The hourly salary range for this position is displayed below. Factors which may affect starting pay within this range may include geography/market, skills, education, experience and other qualifications of the successful candidate. 
+
+The Company offers the following benefits for this position, subject to applicable eligibility requirements: medical insurance, health savings account (HSA) with company contribution, sick time, company holidays, employee product discount, product testing opportunities, referral bonuses, and more. 
+
+Hourly Pay Range
+
+$27—$36 USD
+
+Our Culture
+
+At SharkNinja, we don’t just raise the bar—we push past it every single day. Our Outrageously Extraordinary mindset drives us to tackle the impossible, push boundaries, and deliver results that others only dream of. If you thrive on breaking out of your swim lane, you’ll be right at home.
+
+What We Offer
+
+We offer competitive health insurance, retirement plans, paid time off, employee stock purchase options, wellness programs, SharkNinja product discounts, and more. We empower your personal and professional growth with high impact Learning Programs featuring bold voices redefining what’s possible. When you join, you’re not just part of a company—you’re part of an outrageously extraordinary community. Together, we won’t just launch products—we’ll disrupt entire markets. 
+
+At SharkNinja, Diversity, Equity, and Inclusion are vital to our global success. Valuing each unique voice and blending all of our diverse skills strengthens SharkNinja’s innovation every day. We support ALL associates in bringing their authentic selves to work, making an impact, and having the opportunity for career acceleration. With help from our leadership, associates, and our community, we aim to have equity be a key component of the SharkNinja DNA. 
+
+Learn more about us: 
+ Life At SharkNinja 
+Outrageously Extraordinary 
+
+SharkNinja Candidate Privacy Notice
+
+- 
+
+For candidates based in all regions, please refer to this Candidate Privacy Notice.
+
+- 
+
+For candidates based in China, please refer to this Candidate Privacy Notice.
+
+- 
+
+For candidates based in Vietnam, please refer to this Candidate Privacy Notice.
+
+We do not discriminate on the basis of race, religion, color, national origin, sex, gender, gender expression, sexual orientation, age, marital status, veteran status, disability, or any other class protected by legislation, and local law. SharkNinja will consider reasonable accommodations consistent with legislation, and local law. If you require a reasonable accommodation to participate in the job application or interview process, please contact SharkNinja People & Culture at accommodations@sharkninja.com

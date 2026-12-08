@@ -1,0 +1,92 @@
+Software Engineer Intern - Platform Tooling — APEX Analytix
+Greensboro, NC
+https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19
+Posted: 2026-11-23
+
+Software Engineering Intern, Platform Tooling
+
+Software Engineering Intern, Platform Tooling
+
+About Us:
+
+At apexanalytix, we’re lifelong innovators! Since the date of our founding nearly four decades ago we’ve been consistently growing, profitable, and delivering the best procure-to-pay solutions to the world. We’re the perfect balance of established company and start-up. You will find a unique home here. 
+
+And you’ll recognize the names of our clients. Most of them are on The Global 2000. They trust us to give them the latest in controls, audit and analytics software every day. Industry analysts consistently rank us as a top supplier management solution, and you’ll be helping build that reputation.
+
+Read more about apexanalytix - https://www.apexanalytix.com/about/
+
+Role Summary/Expected Outcomes:
+
+Join the R&D team that builds and runs apexanalytix’s supplier portal, a cloud-based (SaaS) platform used by many of the world’s largest companies. As our Platform Tooling intern, you will help build and test the tools that deploy, configure, and validate the platform across its environments. 
+
+This is real engineering work: your changes will be code-reviewed, merged, and used by the team, and you will work side by side with your mentor in our Greensboro office throughout the 11-week summer program (May 24th – early August 2027).
+
+By the end of the internship, you will have:
+
+- Shipped code-reviewed changes to a production engineering codebase through a professional pull-request and CI/CD workflow.
+
+- Written automated tests that check the platform’s configuration and deployment tooling across our test environments.
+
+- Built and handed over a small internal tool that the team keeps using after you leave.
+
+- Learned how a multi-tenant SaaS platform is built, released, and operated, including the basics of containers and Kubernetes.
+
+- Written setup guides and runbooks that other engineers rely on.
+
+- Presented your project and its results to the engineering team.
+
+Responsibilities:
+
+- Write automated tests for platform configuration and deployment tools, and run them across development and QA environments.
+
+- Help validate new releases across environments: confirm the expected build is deployed, run smoke checks, and report what you find.
+
+- Build small internal tools and scripts that save the team time, such as a report showing which build is running in each environment.
+
+- Write and improve setup guides, runbooks, and other technical documentation.
+
+- Take part in the team’s daily work: stand-ups, planning, and code reviews, giving and receiving feedback on pull requests.
+
+- Track and share your progress in team meetings, and present a final demo at the end of the program.
+
+Requirements:
+
+- Currently pursuing a bachelor’s degree in Computer Science, Software Engineering, Computer Engineering, Information Systems, or a related field; sophomore or junior standing preferred.Working knowledge of at least one programming language, such as C#, Java, Python, or JavaScript/TypeScript, through coursework or projects.Familiarity with Git and the command line.
+
+- Basic knowledge of SQL and relational databases.
+
+- Clear written and verbal communication, and comfort documenting your work for others.
+
+- Strong problem-solving skills, curiosity, and a willingness to ask questions and learn quickly.
+
+- Able to work on-site at our Greensboro, NC office for the full 11-week program (late May – early August 2027).
+
+Nice to have:
+
+- Scripting experience (Python, PowerShell, or Bash).
+
+- Exposure to Docker, Kubernetes, cloud platforms, or CI/CD tools such as GitHub Actions or Azure DevOps.
+
+- Experience writing automated tests, such as unit tests or browser automation with Playwright or Selenium.
+
+- Personal, hackathon, or class projects you can share (for example, on GitHub).
+
+Over the years, we’ve discovered that the most effective and successful associates at apexanalytix are people who have a specific combination of values, skills, and behaviors that we call “The apex Way”. Read more about The apex Way - https://www.apexanalytix.com/careers/
+
+Benefits
+
+At apexanalytix we know that our associates are the reason behind our successes. We truly value you as an associate and part of our professional family. Our goal is to offer the very best benefits possible to you and your loved ones. When it comes to benefits, whether for yourself or your family the most important aspect is choice. And we get that. apexanalytix offers competitive benefits for the countries that we serve, in addition to our BeWell@apex initiative that encourages employees’ growth in six key wellness areas: Emotional, Physical, Community, Financial, Social, and Intelligence.
+
+With resources such as a strong Mentor Program, Internal Training Portal, plus Education, Tuition, and Certification Assistance, we provide tools for our associates to grow and develop.
+
+Apply now
+
+R&D - Portal
+
+Greensboro, NC
+
+Share on:
+
+Apply now
+
+Terms of servicePrivacyCookiesPowered by Rippling

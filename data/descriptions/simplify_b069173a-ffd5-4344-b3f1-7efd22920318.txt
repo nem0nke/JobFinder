@@ -1,0 +1,111 @@
+DeFi Quant Trader Intern - Credit — Keyrock
+London, UK • Brussels, Belgium
+https://jobs.ashbyhq.com/keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24/application?embed=true
+Posted: 2026-10-29
+
+DeFi Quant Trader Intern (Credit) 
+
+
+
+Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York.
+
+ 
+
+We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by our Series C, led by SC Ventures. Today we run a full spectrum of capital markets businesses across centralized and on-chain venues: market making, high-frequency trading, options, OTC, DeFi trading desks, advisory, and asset management.
+
+ 
+
+We're building toward the agentic investment banking capabilities for the era of digital finance. A proprietary agentic layer runs the mechanics of the market, so our people can focus on the work code cannot do: the deal, the relationship, and the judgement.
+
+
+
+We're not just envisioning the future of finance - we're building it.
+
+
+
+
+ABOUT THE INTERNSHIP PROGRAM
+
+Our internship programme gives early-career talent the opportunity to build practical skills, contribute to meaningful projects and learn alongside experienced colleagues in digital finance.
+
+Typically lasting six months and based in our Brussels office (London possible), each internship includes hands-on experience, clear learning goals and dedicated guidance and regular feedback. We look for curiosity, relevant foundational skills, deep, active interest and passion for digital assets and the potential to grow exponentially with us - you don’t need to arrive with all the answers. Where performance, business needs and available opportunities align, an internship may lead to a permanent role, though this is not guaranteed.
+
+We are looking for 3-4 high-caliber Quantitative Analyst Interns to sit within our Strategic Market Making (HFT), Credit and Corporate Development desks/teams (see other openings on our career page for details).
+
+
+Application deadline: 30 November 2026
+Start date: 1 March 2027
+
+Selection process:
+
+ - Interview with Talent Acquisition representative
+
+ - Interview with Hiring Manager
+
+ - Recruitment Challenge
+
+
+
+The role 
+
+About Credit Desk
+
+
+IN OUR CREDIT & ON-CHAIN LIQUIDITY TEAM, WE DESIGN, DEPLOY, AND MANAGE CAPITAL ACROSS DECENTRALIZED LENDING PROTOCOLS, YIELD STRATEGIES, AND CREDIT FACILITIES. OPERATING AT THE INTERSECTION OF QUANTITATIVE FINANCE AND SMART CONTRACT RISK, THE CREDIT DESK IS RESPONSIBLE FOR OPTIMIZING YIELD, EVALUATING COUNTERPARTY AND PROTOCOL RISK, AND DEPLOYING PROGRAMMATIC CREDIT SOLUTIONS ACROSS DIGITAL ASSET MARKETS. AS A CREDIT DESK DEFI QUANT TRADER INTERN, YOU WILL WORK DIRECTLY WITH QUANT TRADERS AND CREDIT STRATEGISTS TO BUILD QUANTITATIVE RISK MODELS, AUTOMATE YIELD HARVESTING, ANALYZE ON-CHAIN LIQUIDITY POOLS, AND EVALUATE DEFI PROTOCOL MECHANICS.
+
+
+KEY RESPONSIBILITIES OF A DEFI QUANT TRADER INTERN IN THIS UNIT
+
+ - On-Chain Risk & Credit Modeling: Develop and refine quantitative risk models to assess protocol health, collateralization ratios, liquidation risks, and smart contract vulnerability exposure across DeFi credit platforms.
+
+ - Yield Optimization & Execution: Build Python-based tools and algorithmic models to analyze real-time yield curves, liquidity pool depth, and funding rate arbitrage across lending and borrowing protocols.
+
+ - Data Analytics & Telemetry: Query on-chain telemetry, EVM event logs, and DEX/lending protocol data using SQL, Subgraphs, and Python to generate actionable insights for credit positioning and risk allocation.
+
+ - Protocol Due Diligence & Forensics: Perform quantitative forensics and stress testing on emerging lending primitives, liquid staking protocols, and structured credit products prior to capital deployment.
+
+
+WHO YOU ARE/KEY REQUIREMENTS
+
+ - Technical & Quantitative Skills: Strong code-first foundation in Python and SQL (with Git proficiency) for handling on-chain or EVM event data. Understanding of smart contract mechanics and DeFi primitive math (e.g., automated market makers, lending pool utilization curves, liquidation thresholds).
+
+ - Quantitative & Trading Mindset: Rigorous background in a quantitative field (Math, Physics, CS, Finance, or Engineering) with a systematic/trading mindset. Ability to model yield dynamics, credit risk, backtesting strategies, and protocol insolvency scenarios.
+
+ - DeFi "Skin in the Game": Hands-on experience interacting with decentralized lending protocols (e.g., Aave, Morpho, Compound, Maker/Endgame), yield aggregators, or credit markets.
+
+ - Nice-to-Haves: Familiarity with Rust, Solidity, Foundry, or specialized credit risk models and backtesting frameworks.
+
+
+
+Our offer
+
+ - A 6 month paid internship at world-renowned digital assets company with accommodation provided for entirety or part of it
+
+ - The opportunity to learn about digital assets and blockchain from a 30,000 ft view of the entire ecosystem
+
+ - Working from one of Brussels newest, nicest and most advanced office spaces
+
+ - A global, collaborative and tech-driven environment.
+
+ - Autonomy & Impact - our flat structure means you can contribute your ideas from day one and help shape the foundation that will power Keyrock’s future business.
+
+ - Culture of Excellence - we value nimbleness, drive for success, owner mentality and collaboration.
+
+ - Opportunity to leave your mark and start your career  in one of the most reputable  companies in the digital assets world
+
+ - We are envisioning for the internship to be based pre-dominantly in Brussels. It is possible for a selected candidate to be based in London, UK, provided at least 1-2 months onboarding period would be spent in Brussels together with the rest of the interns cohort.
+
+ 
+
+Our recruitment philosophy
+
+We value self-awareness and powerful communication skills in our recruitment process. We seek fiercely passionate people who understand themselves and their career goals. We're after those with the right skills and a conscious choice to join our field. The perfect fit? A crypto enthusiast who’s driven, collaborative, acts with ownership and delivers solid, scalable outcomes.
+
+As an employer we are committed to building a positive and collaborative work environment. We welcome employees of all backgrounds, and hire, reward and promote entirely based on merit and performance.
+
+Due to the nature of our business and external requirements, we perform background checks on all potential employees, passing which is a prerequisite to join Keyrock. 
+
+
+https://keyrock.com/careers/
+
+ 

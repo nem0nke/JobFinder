@@ -1,0 +1,202 @@
+Software Engineer Intern - AI Engineering — Roku
+San Jose, CA
+https://www.weareroku.com/jobs/8258241?gh_jid=8258241
+Posted: 2026-11-02
+
+Job Application for Software Engineer Intern, AI Engineering at Roku
+
+Software Engineer Intern, AI Engineering
+
+San Jose, California
+
+Apply
+
+Teamwork makes the stream work.
+
+Roku is changing how the world watches TV
+
+Roku is the #1 TV streaming platform in the U.S., Canada, and Mexico, and we've set our sights on powering every television in the world. Roku pioneered streaming to the TV. Our mission is to be the TV streaming platform that connects the entire TV ecosystem. We connect consumers to the content they love, enable content publishers to build and monetize large audiences, and provide advertisers unique capabilities to engage consumers.
+
+From your first day at Roku, you'll make a valuable - and valued - contribution. We're a fast-growing public company where no one is a bystander. We offer you the opportunity to delight millions of TV streamers around the world while gaining meaningful experience across a variety of disciplines.
+
+About the role 
+
+Join Roku as an Engineering Intern and help build the agentic AI powering America’s #1 TV streaming platform. Roku reaches more than 100 million households worldwide, and we’re building production-grade AI agents across the products and platforms that serve them. We offer a paid 12-week internship, running from June to early September 2027. 
+
+As an Engineering Intern, you’ll be assigned a scoped project with one of our engineering teams and matched to the team that best fits your skills and interests. You’ll work on real problems, such as agents that investigate failures, automate workflows, review or generate code, or help people make complex decisions. You’ll learn how to take an AI-powered idea from prototype to something people actually use, with a mentor alongside you and real ownership from day one. 
+
+Our teams work across a variety of languages and technologies, from user interfaces and embedded software to platform services, automation and developer tooling, and embrace AI-assisted development to boost productivity and quality. 
+
+What you’ll be doing 
+
+- Own a well-defined project that contributes to the success of your team, from defining the problem through to delivery. 
+
+- Build and test AI agents, copilots and automated workflows that perform meaningful, multi-step work. 
+
+- Connect agents to trusted data, services and internal tools, using approaches such as retrieval, tool calling and orchestration, and help define what an agent may do on its own and when it should hand over to a person. 
+
+- Evaluate your work: measure whether it does the job well, check its reliability and failure modes, and keep improving it based on real feedback. 
+
+- Use AI coding tools every day to move faster, and validate everything they produce through testing, review and your own judgment. 
+
+- Write clean, well-tested, documented code, take part in code reviews, and collaborate with engineers, mentors and cross-functional partners. 
+
+Apply if 
+
+- You are a penultimate-year student, or a final-year student planning to go on to a one-year master’s course. 
+
+- You hold a permanent right to work in the US. Unfortunately, we are unable to consider candidates on a student visa. 
+
+- You are available for full-time work for the whole 12-week program, from June to early September. 
+
+- You are keen to work with AI technologies and have previous experience building AI agents and automated workflows. 
+
+We’re excited if you have 
+
+- Currently enrolled in a degree program in Artificial Intelligence, Computer Science, Engineering or a related field. 
+
+- Proficiency in Python, ideally with projects, open source or hackathon work beyond your coursework. 
+
+- Hands-on experience building an LLM-powered or agentic system that does multi-step work, and ideally that someone other than you has used. 
+
+- Familiarity with agentic patterns such as grounding and retrieval, tool use, orchestration, memory or conversational interfaces. 
+
+- Sound engineering judgment: you check AI-generated work, understand how it can fail, and recognise when simple automation or a human review is the better approach. 
+
+- A solid grounding in computer science fundamentals such as data structures, algorithms, and operating systems or networking concepts. 
+
+- Strong problem-solving and technical communication abilities, and the ability to break down ambiguous problems and deliver in small steps. 
+
+- Proactive mindset with passion for continuous learning and fast iteration. 
+
+How will I use AI at Roku? 
+
+At Roku, we don’t just use AI, we work with it. AI agents and smart tools help power drafts, analysis, and repetitive workflows, while our people bring direction, judgment, and accountability. We’re looking for curious, adaptable builders who can show how they’ve used AI or automation to move faster, raise the bar, and scale their impact. 
+
+We value your AI skills if you have built fluency across the agentic engineering toolchain — coding harnesses like Claude Code or Cursor, MCP servers, custom skills, or agent frameworks. You know how to drive an agent, verify its output, and ramp up on an unfamiliar codebase with an agent helping you.
+
+What's Roku's approach to hybrid working?
+
+Roku fosters an inclusive and collaborative environment where teams generally work in the office Monday through Thursday. Fridays are generally flexible for remote work, except for employees whose specific roles or assigned office location require five days' a week attendance.
+
+What are some of the benefits?
+
+Roku is committed to offering a diverse range of benefits as part of our compensation package to support our employees and their families. Our comprehensive benefits include global access to mental health and financial wellness support and resources. Local benefits include statutory and voluntary benefits which may include healthcare (medical, dental, and vision), life, accident, disability, commuter, and retirement options (401(k)/pension). Employees are supported in taking time off, in accordance with local leave policies and other personal needs to support their evolving work and life needs. It's important to note that not every benefit is available in all locations or for every role. For details specific to your location, please consult with your recruiter.
+
+Accommodations
+
+Roku welcomes applicants of all backgrounds and provides reasonable accommodations and adjustments in accordance with applicable law. If you require reasonable accommodation at any point in the hiring process, please direct your inquiries to EmployeeRelations@Roku.com.
+
+What should I know about Roku's culture?
+
+Roku is a great place for people who want to work in a fast-paced environment where everyone is focused on the company's success rather than their own. We try to surround ourselves with people who are great at their jobs, who are easy to work with, and who keep their egos in check. We appreciate a sense of humor. We believe a fewer number of very talented folks can do more for less cost than a larger number of less talented teams. We're independent thinkers with big ideas who act boldly, move fast and accomplish extraordinary things through collaboration and trust. In short, at Roku you'll be part of a company that's changing how the world watches TV. 
+
+We have a unique culture that we are proud of. We think of ourselves primarily as problem-solvers, which itself is a two-part idea. We come up with the solution, but the solution isn't real until it is built and delivered to the customer. That penchant for action gives us a pragmatic approach to innovation, one that has served us well since 2002. 
+
+To learn more about Roku, our global footprint, and how we've grown, visit https://www.weareroku.com/factsheet.
+
+By providing your information, you acknowledge that you want Roku to contact you about job roles, that you have read Roku's Applicant Privacy Notice, and understand that Roku will use your information as described in that notice. If you do not wish to receive any communications from Roku regarding this role or similar roles in the future, you may unsubscribe at any time by emailing WorkforcePrivacy@Roku.com.
+
+Create a Job Alert
+
+Interested in building your career at Roku? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Email*
+
+Phone
+
+Country
+
+Phone
+
+Resume/CV
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+LinkedIn Profile
+
+Website
+
+How did you hear about us?*
+
+Select...
+
+Are you authorized to lawfully work for Roku in the country to which you are applying? *
+
+Select...
+
+Do you now, or will you in the future, require employment visa sponsorship or support (e.g., H-1B, O-1, TN, etc. in the US or relevant work visa outside of the US, including renewals and transfers) to work lawfully for Roku in the country to which you are applying?*
+
+Select...
+
+The Mutual Arbitration Agreement ("Arbitration Agreement") is legally binding on you and the company and waives your right to bring covered claims as a class, in court, or before a jury. By selecting "I Have Read and Agree to the Mutual Arbitration Agreement" and clicking "Submit," I confirm I accessed and reviewed the Arbitration Agreement at the link below, and I knowingly and voluntarily accept its terms and that this is my electronic signature. Please copy and paste the following link into a separate browser and read the Arbitration Agreement carefully before accepting: https://www.weareroku.com/roku-mutual-arbitration-agreement*
+
+Select...
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in Roku’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+Submit application

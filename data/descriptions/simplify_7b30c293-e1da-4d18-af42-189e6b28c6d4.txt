@@ -1,0 +1,120 @@
+Healthcare Data Science Intern - Spring 2027 — Louisiana Blue
+Baton Rouge, LA
+https://bcbsla.wd1.myworkdayjobs.com/Generation_Blue/job/Corporate---Baton-Rouge-LA/CW-Healthcare-Data-Science-Intern--Spring-2027-_R12151
+Posted: 2026-09-16
+
+We take great strides to ensure our employees have the resources to live well, be healthy, continue learning, develop skills, grow professionally and serve our local communities. We invite you to apply for a career with us.
+
+Residency in or relocation to Louisiana is preferred for all positions.
+
+What This Team Does
+
+The Healthcare Analytics & Data Science team develops data-driven solutions that strengthen how healthcare is delivered, valued, and understood. Using machine learning, statistical modeling, and generative AI, the team analyzes data, finds key correlations, and recommends strategies to improve patient outcomes, provider performance, risk-adjusted revenue, and organizational initiatives that support cost-effective care.
+
+This team partners closely with business units and IT to deliver predictive models, prescriptive insights, and innovative AI based tools that improve decision-making and operational efficiency across the enterprise.
+
+As a Healthcare Data Science Intern, you’ll support data exploration, model development, analytic problem-solving, and the creation of AI/ML solutions that advance organizational performance and member outcomes.
+
+What You’ll Be Doing
+
+- Assist in developing statistical, predictive, and machine learning models related to patient utilization, outcomes, and provider performance.
+
+- Contribute to generative AI initiatives that enhance internal processes, automate insights, or improve user engagement.
+
+- Work with large datasets to perform data wrangling, feature engineering, and exploratory data analysis.
+
+- Partner with business stakeholders to translate analytical findings into actionable insights.
+
+- Collaborate with IT teams to support model deployment efforts and analytic tool development.
+
+- Document modeling methods, results, and assumptions in a clear and professional manner.
+
+- Contribute to projects focused on medical cost optimization, risk adjustment, and engagement analytics.
+
+Who We’re Looking For
+
+Education
+
+Currently pursuing one of the following:
+
+- Data Science, Computer Science, Statistics, Mathematics, Economics, Analytics, or other quantitative/health care related field.
+
+- Senior undergraduate, recent graduate, or graduate student
+
+- Coursework in machine learning, statistics, data analysis, or programming is preferred
+
+GPA
+
+- Preferred: 3.5+
+
+- Minimum: 3.0 cumulative GPA
+
+Skills & Experience
+
+Minimum Qualifications
+
+- Working knowledge of Python for data analysis (e.g., pandas, NumPy) and comfort working in notebook-based environments (such as Databricks or Jupyter notebooks).
+
+- Foundational SQL skills for querying, joining, and transforming data.
+
+- Understanding of core statistics and data science concepts (e.g., descriptive statistics, regression or classification, model evaluation fundamentals).
+
+- Introductory experience with machine learning concepts and Python‑based ML libraries (e.g., scikit‑learn), through coursework, projects, or internships.
+
+- Experience using Microsoft Excel and PowerPoint to analyze data and communicate results.
+
+- Strong analytical thinking skills with the ability to interpret data, solve problems, and clearly summarize findings for non-technical audiences.
+
+- Effective written and verbal communication skills and ability to work collaboratively on a team.
+
+Preferred Qualifications
+
+- Exposure to Databricks platform and scalable data processing concepts (e.g., PySpark, Delta tables).
+
+- Familiarity with BI and data visualization tools, especially Power BI or Tableau, including dashboard design best practices.
+
+- Additional experience with advanced ML or AI frameworks (e.g., PyTorch, TensorFlow) or LLM/GenAI tooling (e.g., LangChain, OpenAI APIs) through projects or experimentation.
+
+- Awareness of modern data platforms or lakehouse architectures (e.g., curated vs. raw data, reproducible analytics).
+
+- Interest in learning how analytics connects to internal tools or lightweight applications, with optional exposure to APIs, VS Code, or basic front-end concepts over time.
+
+What Will Help You Succeed
+
+- Curiosity and a proactive approach to learning new tools and technologies
+
+- Strong attention to detail and organization
+
+- Comfort working with large datasets and complex technical concepts
+
+- Ability to collaborate with cross functional teams, including business and IT functional teams
+
+- Interest in healthcare analytics, machine learning, and AI driven problem-solving
+
+Location Requirement
+
+Remote – must be in an approved work from home state (see career site)
+
+Time Commitment
+
+20 hours per week
+
+#LI-DNI
+
+An Equal Opportunity Employer
+
+All internal employees please apply through Workday Careers.
+
+PLEASE USE A WEB BROWSER OTHER THAN INTERNET EXPLORER IF YOU ENCOUNTER ISSUES (CHROME, FIREFOX, SAFARI)
+
+Additional Information
+
+Please be sure to monitor your email frequently for communications you may receive during the recruiting process. Due to the high volume of applications we receive, only those most qualified will be contacted. To monitor the status of your application, please visit the "My Applications" section in the Candidate Home section of your Workday account. 
+
+If you are an individual with a disability and require a reasonable accommodation to complete an application, please contact recruiting@bcbsla.com for assistance.
+
+In support of our mission to improve the health and lives of Louisianians, we encourage the good health of its employees and visitors. We want to ensure that our employees have a work environment that will optimize personal health and well-being. Due to the acknowledged hazards from exposure to environmental tobacco smoke, and in order to promote good health, our company properties are smoke and tobacco free. 
+
+We perform background and pre-employment drug screening after an offer has been extended and prior to hire for all positions. As part of this process records may be verified and information checked with agencies including but not limited to the Social Security Administration, criminal courts, federal, state, and county repositories of criminal records, Department of Motor Vehicles and credit bureaus. Pursuant with sec 1033 of the Violent Crime Control and Law Enforcement Act of 1994, individuals who have been convicted of a felony crime involving dishonesty or breach of trust are prohibited from working in the insurance industry unless they obtain written consent from their state insurance commissioner. 
+
+Additionally, we are a Drug Free Workplace. A pre-employment drug screen will be required and any offer is contingent upon satisfactory drug testing results.

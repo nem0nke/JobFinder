@@ -1,0 +1,65 @@
+Software & AI Intern — Exowatt
+Austin, TX
+https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf/apply
+Posted: 2026-11-23
+
+Exowatt is revolutionizing the energy landscape for the AI era with our groundbreaking P3 system that captures solar energy, stores it as heat, and generates electricity on demand. Founded in 2023 and backed by leading investors including Andreessen Horowitz, Sam Altman, and Felicis, we're committed to providing clean, modular, and scalable power that meets the rapidly growing demands of AI infrastructure. Our mission is to make sustainable renewable energy always available and almost free, enabling technological advancement while protecting our planet.
+ 
+We’re hiring up to six software and AI interns to join our Software team in Austin for Spring 2027. You’ll work in pairs, join a new team each month and build AI tools that help people across Exowatt work faster.
+ 
+This role is in person at our Austin, TX office.
+
+
+What You'll Do:
+Each month, you and your partner join a diﬀerent team, from hardware and manufacturing to finance, HR and go-to-market.
+
+With each team, you’ll:
+
+Learn how the team works. Sit with the people doing the work and find where AI and better tools can save them time.
+
+Build AI tools. Build agents, automations and internal apps with them, using coding agents like Claude Code, Codex or
+
+Cursor every day.
+
+See it through. Get your work into real use and make sure it works end to end for the people relying on it.
+
+Teach as you go. Help each team learn to use AI in their own work.
+
+What You'll Bring:
+Currently pursuing a bachelor’s, master’s or PhD in computer science or a related field, graduating in Spring 2027.
+
+Available to work in person in Austin, TX from January 12 to April 16, 2027.
+
+A solid software foundation: you’ve built and shipped your own projects.
+
+You love AI. You already build with AI coding tools and have opinions about which ones work.
+
+A flexible mindset: you’re eager to learn, adapt quickly and enjoy working with people outside engineering.
+
+Clear communication, including with people who aren’t technical.
+
+Nice to Have:
+None of these are required. If you have a few, tell us about them.
+
+Experience building agents, chatbots or automations that other people use.
+
+Experience with LLM APIs, MCP servers or agent frameworks.
+
+Web development experience, front end or back end.
+
+Hackathons, open source work or a project with real users.
+
+Interest in energy, hardware, manufacturing or how companies run day to day.
+
+Side projects you’re proud of. Send us one link to something you built: a repo, a demo or a write-up.
+
+How we Work:
+We’re a small team that builds a lot, and our interns ship real work.
+
+You’ll work with people across the company, from the manufacturing floor to finance and HR.
+
+We use AI agents across the company and build much of our own tooling for them.
+
+We build in-house when it beats buying.
+
+Changes are small and ship often.

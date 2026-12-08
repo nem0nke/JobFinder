@@ -1,0 +1,130 @@
+Microsoft Copilot AI Co-op — Wave Life Sciences USA
+Lexington, MA
+https://wavelifesciences.com/jobs?gh_jid=4409054009
+Posted: 2026-09-18
+
+Job Application for Microsoft 365 Copilot AI Co-op (Spring 2027) at Wave Life Sciences USA, Inc.
+
+Back to jobs
+
+Microsoft 365 Copilot AI Co-op (Spring 2027)
+
+Lexington, MA
+
+Apply
+
+Wave Life Sciences is a biotechnology company focused on unlocking the broad potential of RNA medicines to transform human health. Our RNA medicines platform, PRISM, combines multiple modalities, chemistry innovation and deep insights in human genetics to deliver scientific breakthroughs that treat both rare and prevalent disorders. Our toolkit of RNA-targeting modalities including RNAi silencing and RNA editing provides us with unmatched capabilities for designing and sustainably delivering candidates that optimally address disease biology. Our diversified pipeline is focused on our obesity, alpha-1 antitrypsin deficiency and PNPLA3 I148M liver disease programs and includes clinical programs for Duchenne muscular dystrophy and Huntington’s disease, as well as several preclinical programs utilizing our versatile RNA medicines platform. Driven by the calling to “Reimagine Possible”, we are leading the charge toward a world in which human potential is no longer hindered by the burden of disease.
+
+Wave Life Sciences is looking for a Microsoft 365 Copilot AI Co-op for a 6-month full-time assignment. In this role, you will work with IT leaders and business partners to develop tools, agents and automations around Copilot. You will support the deployment, adoption, and optimization of Microsoft Copilot and other AI-driven tools across IT operations, enhancing productivity, security, and user experience.
+
+- You’ll help Wave explore how AI agents can reimagine everyday workflows, bring fresh ideas and experiment with new approaches.
+
+- Design and build Copilot agents (Copilot Studio) grounded in approved Microsoft 365 knowledge sources to answer common questions (e.g., HR policy, travel & expense, purchasing how‑to).
+
+- Assist in reviewing Data Security Posture Management for AI (DSPM) module to ensure Copilot queries align with security and compliance standards,
+
+- Explore Copilot Analytics and the Copilot Dashboard in Viva Insights to monitor usage. To ensure responsible AI practices as job duties.
+
+- Collaborate with IT teams to identify repetitive tasks that can be automated using Copilot or Power Platform tools.
+
+- Support the development of Copilot prompts and workflows to streamline IT service delivery.
+
+- Track adoption metrics, user engagement, and productivity gains from Copilot usage.
+
+- Prepare summary reports and dashboards for IT leadership.
+
+- Run an agent pilot with users from Development and Discovery to gather feedback, usage metrics (like time saved and fewer support tickets), and quality signals. Use this data to improve quality and drive adoption. Document and demo the solutions.
+
+QUALIFICATIONS
+
+- Enrolled in a Computer Science, Information Systems, Data/Software Engineering, or related bachelor’s or master’s degree program at an accredited college/university (GPA 3.0+ preferred).
+
+- Curiosity for LLM/agent design, prompt engineering, and the Power Platform; willingness to learn Copilot Studio quickly.
+
+- Strong written and verbal communication skills; able to translate user needs into simple flows and write clear documentation.
+
+- Security‑first mindset and readiness to learn Wave’s AI policy and data handling practices.
+
+- Well‑organized; able to work in a team and manage responsibilities in a fast‑paced environment; able to take direction and complete routine tasks independently over time.
+
+PREFERRED QUALIFICATIONS
+
+- Experience with SharePoint/OneDrive/Teams extensibility, Power Automate, Power Apps, or Power BI.
+
+- Familiarity with Copilot connectors and grounding enterprise knowledge in Copilot experiences.
+
+The range provided is based on what we believe is a reasonable estimate for the annual base salary pay range for this position at the time of posting. Actual annual base salary will vary based on several factors including, but not limited to, relevant skills, experience, qualifications, position criticality, and internal equity. This position is eligible for a discretionary annual bonus and discretionary stock-based long-term incentives. In addition to compensation, Wave offers a comprehensive and competitive range of benefits designed to support our employees’ and their families physical and financial health and overall well-being. These include, but are not limited to, company-sponsored medical, dental, vision, life, long and short-term disability insurances, generous paid time off (including a week-long company shutdown in the Summer and the Winter), 401K participation with matching contributions, and Employee Stock Purchase Program. Wave Life Sciences provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, disability or genetics. In addition to federal law requirements, Wave Life Sciences complies with applicable state and local laws governing nondiscrimination in employment in every location in which the company has facilities. This policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.
+
+Wave Life Sciences expressly prohibits any form of workplace harassment based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, or veteran status. Improper interference with the ability of Wave Life Sciences’ employees to perform their job duties may result in discipline up to and including discharge.
+
+We value our relationships with professional recruitment firms. To protect the interests of all parties, and given the large volume of inquiries received from third-party placement agencies, we are not able to respond to all agency inquiries. We do not accept unsolicited resumes from any source other than directly from candidates for current or future positions. Submission of unsolicited resumes in advance of a signed agreement between our company and a placement agency does not create an implied obligation and, if an unsolicited candidate represented by a placement agency is hired, we are not obligated to pay a fee. Only approved recruitment firms will be allowed to provide services to Wave Life Sciences, USA.
+
+Data Privacy and Your Information
+
+By submitting your information in applying for a position at Wave (or lawfully on behalf of a candidate as an approved recruiter), you represent that the information you submit (including your name, phone number, email address, address, and resume/CV/work history) is true and accurate, you have the right to share it, and that no part of the Information violates or infringes the rights of any third parties. If you submit information lawfully on behalf of another applicant as an approved recruiter, you confirm that you have the right to so submit. You grant Wave permission to use your information to contact you in connection with this or another position, for interviews, scheduling purposes, travel arrangements, or follow up after a decision on the role has been made.
+
+Wave Life Sciences is committed to respecting your privacy. We do not sell or rent personal information to third parties for marketing purposes. Any Personal Information you share with us will be used for business purposes, such as communication with you, and handled in accordance with Wave’s Privacy Policy, Notice, Statements, and Additional Information. Wave collects, evaluates and retains candidate data for the legitimate interest of selecting a candidate for employment or contract purposes. Such data will be kept for no longer than necessary to carry out those purposes, unless you consent for your information to be retained up to an additional three (3) years for consideration for future opportunities at Wave. Any requests related to your Personal Information may be electronically submitted to Wave’s Data Protection Officer at https://wavelifesciences.com/privacy/.
+
+If you choose to share your demographic background (such as race, gender or sex, national origin, age, disability or veterinary status) by completing the optional survey, your responses will be combined with the answers from other applicants in an aggregated and anonymized form which may be used for equal employment opportunity reporting, diversity and inclusion analysis, and to help us evaluate the effectiveness of our recruiting practices. The information you share will not be used for hiring decisions or provided to hiring managers or interviewers.
+
+Apply for this job
+
+*
+
+indicates a required field
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV*
+
+AttachAttach
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+LinkedIn Profile
+
+Website
+
+Will you now or in the future require sponsorship for employment visa status?*
+
+Select...
+
+Standard Application Questions
+
+The following demographic questions are optional. If you choose to answer, the information you share will not be used for hiring decisions or provided to hiring managers or interviewers. The data collected will be combined with the answers from other applicants in an aggregated and anonymized form which the company will use and retain for EEO purposes.
+
+Ethnicity
+
+Select...
+
+Gender
+
+Select...
+
+Submit application

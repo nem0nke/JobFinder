@@ -1,0 +1,81 @@
+Software Engineer Intern — CACI
+Omaha, NE
+https://caci.wd1.myworkdayjobs.com/external/job/Omaha-NE-US/Software-Engineer-Intern---Summer-2027_332776
+Posted: 2026-09-29
+
+Job Title: Software Engineer Intern - Summer 2027
+
+Job Category: Intern/Co-op
+
+Time Type: Part time
+
+Minimum Clearance Required to Start: None
+
+Employee Type: Part-Time On-Call
+
+Percentage of Travel Required: None
+
+Type of Travel: None
+
+* * *
+
+The Opportunity:
+
+CACI is seeking a talented IT/Engineer student that is excited to improve battlespace awareness and decision-making, Support at all echelons across Combat Air Force (AF) Command and Control (C2) and Intelligence, Surveillance and Reconnaissance (ISR) enterprise, Intelligence Community (IC), Joint, and Coalition air, space, cyberspace, and intelligence components, systems, and architectures. 
+
+You’ll support software development and engineering, operations and maintenance (O&M) and research and development (R&D) for AF C2 & ISR related research, studies, analysis, operations, and you’ll increase mission effectiveness, improve information security, and implement new and emerging information access, processing, analysis and dissemination technologies in response to critical AF and IC multi-domain needs across Air, Space, and Cyber. 
+
+This is your opportunity to work with a highly talented engineering team that builds technology that bridges software and intelligence community needs. Our client engagement processes, the way we collaborate, operate, and deliver value provides an unparalleled opportunity to grow and advance. 
+
+This position is located in Omaha, NE, selected interns will be required to work a hybrid work schedule with 2+ days in the Omaha, NE office. 
+
+Responsibilities:
+
+Responsible for designing, developing, operating and maintaining software, firmware components, or computing systems software to be applied to and integrated with solutions or products that also encompass non-information technology related engineering or scientific disciplines. These solutions or products may require hardware, aerospace, communications, cyber, electrical, manufacturing, mechanical, or other specialized engineering domain knowledge in order to design, develop, and support software components embedded within them. Applies the appropriate software standards, processes, procedures and tools throughout the system life cycle to support the generation of multidisciplinary solutions and products such as simulations of engineering and scientific problems, avionics, command and control, tactical displays, medical devices, sensors, and electro-mechanical systems. Interfaces with customers, suppliers, application users and other technical and support personnel.
+
+Qualifications:
+
+Required: 
+
+- 1+ years experience with modern software development, e.g., Java (J2EE), JavaScript, Spring, etc. as part of a development team utilizing strict configuration management practices e.g., git, Bitbucket, Gitlab, GitHub. 
+
+- 1+ years experience with modern web application development to include JavaScript, Node.js, and Angular. 
+
+- Experience with industry standard build, packaging, and deployment tools such as Jenkins, Gitlab, Maven, Yum, NPM, and RPM. 
+
+- Skilled in debugging and run time
+
+- Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future.
+
+- Pursuing an undergraduate or graduate degree in Software Engineering or a related field.
+
+Desired:
+
+- Minimum 3.0 GPA is preferred but not required 
+
+- Previous internship/co-op or other work experience, leadership and teamwork capabilities, interpersonal communication skills, and activities (professional/community/extracurricular)
+
+-
+
+What You Can Expect:
+
+ A culture of integrity.
+
+At CACI, we place character and innovation at the center of everything we do. As a valued team member, you’ll be part of a high-performing group dedicated to our customer’s missions and driven by a higher purpose – to ensure the safety of our nation.
+
+An environment of trust.
+
+CACI values the unique contributions that every employee brings to our company and our customers - every day. You’ll have the autonomy to take the time you need through a unique flexible time off benefit and have access to robust learning resources to make your ambitions a reality.
+
+A focus on continuous growth.
+
+Together, we will advance our nation's most critical missions, build on our lengthy track record of business success, and find opportunities to break new ground — in your career and in our legacy.
+
+Pay Range: 
+
+There are a host of factors that can influence final salary including, but not limited to, geographic location, Federal Government contract labor categories and contract wage rates, relevant prior work experience, specific skills and competencies, education, and certifications. Our employees value the flexibility at CACI that allows them to balance quality work and their personal lives. We offer competitive compensation, benefits and learning and development opportunities. Our broad and competitive mix of benefits options is designed to support and protect employees and their families. At CACI, you will receive comprehensive benefits such as; healthcare, wellness, financial, retirement, family support, continuing education, and time off benefits.
+
+The proposed salary range for this position is: 
+$39,400 - $75,900
+
+CACI is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, age, national origin, disability, status as a protected veteran, or any other protected characteristic.

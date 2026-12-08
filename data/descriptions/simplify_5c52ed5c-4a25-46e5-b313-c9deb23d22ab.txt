@@ -1,0 +1,67 @@
+Software Engineer Intern - Enterprise Product & Pricing Platforms — Staples
+Framingham, MA
+https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151
+Posted: 2026-12-02
+
+Position Overview:
+
+Join a high-performing engineering team that builds enterprise applications supporting Pricing, Promotions, and Cost Management capabilities. The intern will work alongside senior engineers, product managers, and QA professionals to develop modern business applications using Java, Angular, cloud technologies, APIs, and AI-assisted development tools. 
+
+Program Start Date: June 7, 2027
+
+What you bring to the table:
+
+- Collaborative – able to build partnerships and work collaboratively with others to meet shared objectives
+
+- Customer Focused – able to identify and understand internal or external customer needs and interests and deliver customer-centric solutions
+
+- Inclusive – dedicated to fostering an inclusive environment consisting of diverse individuals from varying backgrounds and cultures
+
+- Innovative – develop new insights; question conventional approaches; encourage new ideas; design and implement new solutions
+
+- Self-Developer – actively seeks new ways to grow and be challenged using both formal and informal development channels
+
+What You'll Be Doing: 
+
+• Develop and enhance Java and Angular application features. 
+• Participate in Agile ceremonies including sprint planning, stand-ups, demos, and retrospectives. 
+• Create and execute unit and integration tests. 
+• Assist with API integrations and application modernization initiatives. 
+• Analyze business requirements related to pricing, promotions, and cost optimization. 
+• Use Git, CI/CD pipelines, and engineering best practices. 
+• Leverage Microsoft Copilot and AI-powered engineering tools to improve productivity. 
+• Collaborate with global engineering teams and stakeholders. 
+
+What's Needed - Basic Qualification 
+
+• Pursuing a Bachelor’s degree in Computer Science, Software Engineering, Information Systems, or related field. 
+• Understanding of Java, object-oriented programming, and web technologies. 
+• Familiarity with JavaScript/TypeScript, Angular, or modern front-end frameworks. 
+• Basic knowledge of databases and SQL. 
+• Strong analytical and problem-solving skills. 
+• Excellent communication and teamwork abilities.
+
+What's Needed - Preferred Qualifications:
+
+• Exposure to cloud platforms such as Azure. 
+• Knowledge of REST APIs and microservices. 
+• Familiarity with Agile/Scrum methodologies. 
+• Awareness of AI, Machine Learning, or Generative AI concepts.
+
+What You Will Learn:
+
+• Enterprise-scale software development. 
+• Pricing and promotion business processes. 
+• Agile delivery practices and engineering excellence. 
+• Cloud-native architecture, CI/CD, and DevOps. 
+• AI-assisted software development techniques.
+
+Success Measures:
+
+• Delivery of assigned sprint commitments. 
+• Quality of code, testing, and documentation. 
+• Collaboration with team members and stakeholders. 
+• Continuous learning and innovation mindset.
+
+
+

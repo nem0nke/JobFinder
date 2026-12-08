@@ -1,0 +1,239 @@
+Data Engineer Intern — Amazon
+Seattle, WA
+https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us
+Posted: 2026-10-08
+
+Data Engineer Internship - 2027 (US) - Job ID: 10553907 | Amazon.jobs
+Skip to main content
+
+×
+
+- 
+Home
+
+- 
+Teams
+
+- 
+Locations
+
+- 
+Job categories
+
+- 
+My career
+
+- My applications
+
+- My profile
+
+- Account security
+
+- Settings
+
+- Sign out
+
+- 
+Resources
+
+- Accommodations
+
+- Benefits
+
+- Inclusive experiences
+
+- How We Hire
+
+- Leadership principles
+
+- Working at Amazon
+
+- FAQ
+
+Data Engineer Internship - 2027 (US)
+
+Job ID: 10553907 | Amazon.com Services LLC
+
+Apply now
+
+Description
+
+Shape what comes next | Discover careers in Tech
+
+At Amazon, our tech isn't just a tool, it's your playground. Our engineers work on scalable systems, cloud services, and customer-facing products that operate at global scale. This is an environment where you learn by building. Whether you're creating cloud-native solutions, optimizing machine learning models, or building products that drive experiences for millions of customers around the globe, your work reaches the world, fast. You'll take ownership early, collaborate across teams and disciplines, and grow your skills as you tackle new problems. There's no single path forward here, with a chance to explore different directions and shape your journey as you go. This is where ambition meets opportunity and, where the impact of what you build helps define what comes next, for customers and for you. 
+
+What's in it for you? 
+
+An internship at Amazon means real responsibility from day one. You'll build, test, and learn alongside people who want to see you succeed, while making an impact that reaches far beyond campus. 
+
+Amazon internships across all seasons are full-time positions, and interns should expect to work in office, Monday-Friday, up to 40 hours per week typically between 8am-5pm. Specific team norms around working hours will be communicated by your manager. Interns should not have conflicts such as classes or other employment during the Amazon work-day. Applicants should have a minimum of one quarter/semester/trimester remaining in their studies after their internship concludes. 
+
+By applying to this position, your application will be considered for all Data Engineer roles at all locations we hire for in the United States.
+
+You will be able to provide your preference of location and start date during the application process but, we cannot guarantee that we can meet your selection based on several factors including but not limited to the availability and business needs of this role. Finalization on the location and start dates available will be provided to you at the time of job offer.
+
+Start dates for our internships in this posting include the following periods:
+
+1. Winter (Starts January/February 2027)
+
+2. Summer (Starts May/June 2027) 
+
+3. Fall (Starts August/September 2027)
+
+Do you love building data pipelines? Are you excited by the opportunity to design tools and infrastructure needed to analyze large volumes of data? Do you want to help solve big data warehousing problems, and partner with stakeholders to understand how to best design and implement cutting edge data solutions that provide answers to key business questions? Do you want to be a part of a fast-paced environment and contribute to one of the most visited sites on the Internet?
+
+If this describes you, consider joining us as an as Amazon is looking for a data engineer intern to join one our many lines of business. Amazon interns have the opportunity to work alongside the industry’s brightest engineers who innovate every day on behalf of our customers. You will be matched to a manager and a mentor. You will have the opportunity to impact the evolution of Amazon technology as well as lead mission critical projects early in your career. Your work will contribute to solving some of the most complex technical challenges in the company.
+
+Key job responsibilities
+
+As a Data Engineer intern, you will/may:
+
+• Design, implement, and automate deployment of our distributed system for collecting and processing log events from multiple sources.
+
+• Design data schema and operate internal data warehouses and SQL/NoSQL database systems.
+
+• Own the design, development, and maintenance of ongoing metrics, reports, analyses, and dashboards that engineers, analysts, and data scientists use to drive key business decisions.
+
+• Monitor and troubleshoot operational or data issues in the data pipelines.
+
+• Drive architectural plans and implementation for future data storage, reporting, and analytic solutions.
+
+• Develop code based automated data pipelines able to process millions of data points.
+
+• Improve database and data warehouse performance by tuning inefficient queries.
+
+• Work collaboratively with Business Analysts, Data Scientists, and other internal partners to identify opportunities/problems.
+
+• Provide assistance with troubleshooting, researching the root cause, and thoroughly resolving defects in the event of a problem.
+
+A day in the life
+
+Our internship program provides hands-on learning and building experiences for students who are interested in a career in data engineering. In addition to working on an impactful project, you will have the opportunity to engage with Amazonians for both personal and professional development, expand your network, and participate in fun activities with other interns throughout the summer. No matter the location of your internship, we give you the tools to own your internship and learn in a real-world setting.
+
+Basic Qualifications
+
+- Are 18 years of age or older
+
+- Work 40 hours/week minimum and commit to 12 week internship maximum
+
+- Are enrolled in a academic program that is physically located in the United States
+
+- Experience with data transformation
+
+- Experience with database, data warehouse or data lake solutions
+
+- Experience with SQL
+
+- Experience with one or more scripting language (e.g., Python, KornShell, Scala)
+
+- Currently enrolled in or will receive a Bachelor’s Degree, Master's Degree, or advanced technical degree in Computer Science, Computer Engineering, Information Management, Information Systems, or an equivalent technical discipline with an expected conferral date between October 2027 – December 2030.
+
+Preferred Qualifications
+
+- Experience with AWS
+
+- Experience building data pipelines or automated ETL processes
+
+- Knowledge of writing and optimizing SQL queries in a business environment with large-scale, complex datasets
+
+- Experience with big data processing technology (e.g., Hadoop or ApacheSpark), data warehouse technical architecture, infrastructure components, ETL, and reporting/analytic tools and environments
+
+- Experience with data visualization software (e.g., AWS QuickSight or Tableau) or open-source project
+
+- Previous technical internship(s), if applicable
+
+- Can articulate the basic differences between datatypes (e.g. JSON/NoSQL, relational)
+
+- Understand the basics of designing and implementing a data schema (e.g., normalization, relational model vs dimensional model)
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The starting pay for this position is listed below. Starting Day 1 of employment, Amazon offers EAP, Mental Health Support, Medical Advice Line, 401(k) matching. Learn more about our benefits at https://hiring.amazon.com/why-amazon/benefits. 
+
+Seattle, WA, USA - 106,590.00 USD Annually
+
+Job details
+
+- 
+
+- USA, WA, Seattle
+
+- 
+
+Internships for students
+
+- 
+
+Operations, IT, & Support Engineering
+
+Share this job
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+JOIN US ON
+
+- 
+
+- 
+
+- 
+
+- 
+
+DOWNLOAD OUR APP
+
+- 
+
+- 
+
+Find Careers
+
+- Job Categories
+
+- Teams
+
+- Locations
+
+- Military careers
+
+- Hourly
+
+Working At Amazon
+
+- Culture
+
+- Benefits
+
+- Amazon Newsletter
+
+- Inclusive experiences
+
+- Leadership Principles
+
+Help
+
+- FAQ
+
+- How We Hire
+
+- Application status
+
+- Accommodations
+
+- Legal disclosures and notices
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Veterans, military spouses, and people with disabilities are encouraged to apply.
+
+Privacy and DataImpressum
+
+© 1996-2026, Amazon.com, Inc. or its affiliates

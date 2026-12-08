@@ -1,0 +1,211 @@
+Software Engineer Intern — Aquatic Capital Management
+London, UK • Chicago, IL
+https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002
+Posted: 2026-04-01
+
+Job Application for Software Engineer, Intern (Summer 2027) at Aquatic Capital Management
+
+Back to jobs
+
+Software Engineer, Intern (Summer 2027) 
+
+Chicago
+
+Apply
+
+Aquatic was founded with a shared passion for tackling some of the most complex challenges in one of the world’s most competitive arenas—global financial markets. From the very beginning, we have been driven by a deep commitment to applying cutting-edge scientific research and technological innovation to deliver unparalleled performance. Our journey is one of continuous growth and exploration, marked by a spirit of curiosity and relentless drive for excellence. 
+
+As a Software Engineering Intern at Aquatic, you will join a fast-moving team building high-performance, distributed systems that power our research and trading infrastructure. You’ll work closely with experienced engineers and quants to design tools, improve system reliability, and optimize our platform for low-latency, high-throughput data processing. This is a hands-on, impactful role—your work will directly influence live systems and research workflows.
+
+Requirements:
+
+- Active student pursuing a BS, MS, or PhD in mathematics, statistics, machine learning, physics, computer science, or other scientific disciplines with an expected graduation date between Fall 2027 and Summer 2028.
+
+- Solid programming skills in Python and/or C++
+
+- Strong understanding of algorithms, systems, and computer architecture
+
+- Curiosity about how things work, and a desire to build systems that do things better
+
+- Ability to thrive in a collaborative, fast-paced environment
+
+- Learn software design and testing techniques, such as Refactoring and Test Driven Development
+
+Candidate qualities: 
+
+- Strong bias for action
+
+- Driven by accountability and internal urgency
+
+- Desire to independently seek best solutions
+
+- Preference for working in a team that focuses on delivering results aligned with Research goals
+
+- Comfortable providing and receiving actionable feedback in a collaborative team setting
+
+- Motivated by an ambitious environment and driven colleagues 
+
+Benefits:
+
+- Benefits: For full-time employees, fully paid medical, dental, and vision for employees and dependents, competitive 401k plan, employer-paid life & disability insurance 
+
+- Perks: Wellness programs, casual dress, snacks, lunch, game room, team and company events
+
+- Development: Open environment to maximize learning and knowledge sharing
+
+- Time: Generous PTO, paid holidays, competitive paid caregiver leaves
+
+Aquatic Capital 
+
+This role represents a unique opportunity to join a quantitative investment manager in its early stage of growth. The firm’s culture will be shaped by collaboration, meritocracy, ambition, and calm determination.
+
+Aquatic is a proud equal opportunity workplace. We do not discriminate based upon race, religion, color, national origin, sex, sexual orientation, gender identity/expression, age, status as a protected veteran, status as an individual with a disability, or any other applicable legally protected characteristics.
+
+Artificial Intelligence in Recruitment
+Aquatic may use artificial intelligence and other automated tools to support certain aspects of our recruitment process. These tools may assist in reviewing application materials, analyzing candidate-provided information, and evaluating qualifications relevant to open positions. Information you submit during the application and interview process may be processed using these technologies.
+
+Create a Job Alert
+
+Interested in building your career at Aquatic Capital Management? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline*
+
+Select...
+
+Start date year*
+
+End date year*
+
+Add another
+
+Which internship term(s) would you like to be considered for? *
+
+Winter 2027 (January–April 2027)
+
+Summer 2027 (June–August 2027)
+
+Do you have any outstanding offers or deadlines? *
+
+If yes, please note any upcoming deadlines or time constraints.
+
+Employment eligibility status*
+
+Select...
+
+Will you require the firm's sponsorship to obtain, maintain, or extend your employment authorization in the location(s) for which you are applying?
+
+Current Location*
+
+Location Preference*
+
+Select...
+
+What degree are you currently pursuing or have recently completed?*
+
+Select...
+
+Please select all fields of study that closely align with your education background *
+
+Statistics
+
+Machine Learning
+
+Mathematics
+
+Computer Science
+
+Engineering
+
+Physics
+
+Other
+
+For your most recent degree, what is/was your GPA (normalized to a 4.0 scale)?*
+
+Select...
+
+What year are you expected to graduate?*
+
+Select...
+
+Have you participated in any of the following mathematics competitions? *
+
+IMO or EGMO
+
+USAMO, USAJMO, or foreign National Olympiad
+
+Putnam
+
+USACO, IOI, or ICPC
+
+I have not participated in any of these competitions
+
+Have you completed any internships? If yes, were any of them at a hedge fund or a proprietary trading firm?*
+
+Select...
+
+If so, be prepared to discuss your experience, role, and responsibilities during the interview process.
+
+What are your annualized total compensation expectations?*
+
+How did you hear about this job? *
+
+Search engine (e.g., Google)
+
+Handshake
+
+Employee referral
+
+Other
+
+What is your Github username? 
+*
+
+Do not add the Github URL, only add the Username ID
+
+Please ensure that you have added a public SSH key to this account before applying. 
+
+Submit application

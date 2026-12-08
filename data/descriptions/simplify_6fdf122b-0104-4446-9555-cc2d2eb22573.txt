@@ -1,0 +1,301 @@
+Data Engineering Co-op — Skyworks
+United States
+https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors
+Posted: 2026-08-28
+
+Data Engineering Summer/Fall Co-Op (June - Dec '27) Job Details | Skyworks
+
+This website uses cookies and other tracking technologies to enhance user experience and to analyze performance and traffic on our website. Further information is available in our Cookies Policy and our Privacy Policy.
+
+ Modify Cookie Preferences
+
+ Accept All Cookies
+
+ Skip to main content
+
+- CAREER HOME
+
+- 
+ 
+ ABOUT US 
+
+- Culture
+
+- Benefits
+
+- Awards
+
+- Community
+
+- University Relations
+
+- Our Hiring Process
+
+- 
+ 
+ FEATURED JOBS 
+
+- Engineering
+
+- Information Technology
+
+- Manufacturing Operations
+
+- Sales and Marketing
+
+- Corporate
+
+- Internships and Recent College Grads
+
+- LOCATIONS
+
+- 
+ 
+ NOT FINDING A JOB? 
+
+- Join Talent Community
+
+- View All Jobs
+
+ Search Jobs
+
+- CAREER HOME
+
+- 
+ 
+ ABOUT US 
+
+- Culture
+
+- Benefits
+
+- Awards
+
+- Community
+
+- University Relations
+
+- Our Hiring Process
+
+- 
+ 
+ FEATURED JOBS 
+
+- Engineering
+
+- Information Technology
+
+- Manufacturing Operations
+
+- Sales and Marketing
+
+- Corporate
+
+- Internships and Recent College Grads
+
+- LOCATIONS
+
+- 
+ 
+ NOT FINDING A JOB? 
+
+- Join Talent Community
+
+- View All Jobs
+
+ Language 
+
+- 
+ English (United States)
+
+- 
+ Español (México)
+
+- 
+ 日本語 (日本)
+
+ Sign in / Create Account
+
+ Search Jobs
+
+ Job Description
+
+ Apply now
+
+ Job Title: 
+
+ Data Engineering Summer/Fall Co-Op (June - Dec '27)
+
+ Posting Start Date: 
+
+ 8/28/26
+
+ Job Location(s): 
+
+ Irvine
+
+If you are looking for a challenging and exciting career in the world of technology, then look no further. Skyworks is an innovator of high-performance analog semiconductors whose solutions are powering the wireless networking revolution. Through our broad technology expertise and one of the most extensive product portfolios in the industry, we are Connecting Everyone and Everything, All the Time.
+
+At Skyworks, you will find a fast-paced environment with a strong focus on global collaboration, minimal layers of management, and the freedom to make meaningful contributions in a setting that encourages creative thinking. We are excited about the opportunity to work with you and glad you want to be part of a team of talented individuals who together are changing the way the world communicates.
+
+Requisition ID: 78285 
+
+ Job Description: 
+
+Description
+
+Data Engineering Intern
+
+We are looking for a motivated Data Engineering Intern to join our Enterprise Systems and Data Engineering team. You will work with experienced engineers to build, enhance, test, and support modern data solutions using Databricks and Microsoft Azure. The internship offers practical exposure to enterprise-scale data pipelines, data quality, cloud storage, governance, and production engineering practices.
+
+This internship is for June/July to December 2027 time period.
+
+Responsibilities
+
+What You Will Work On
+• Develop and maintain data ingestion and transformation pipelines using Python, SQL, PySpark, HTML, JavaScript, and Databricks notebooks.
+• Use Databricks Workflows and jobs to orchestrate, schedule, monitor, and troubleshoot data processing activities.
+• Build and test ETL/ELT solutions for structured and semi-structured data from enterprise systems, databases, files, and APIs.
+• Work with Delta Lake and lakehouse concepts, including Bronze, Silver, and Gold data layers.
+• Apply data profiling, validation, reconciliation, and quality checks to improve data reliability.
+• Assist with onboarding new datasets into Azure Data Lake Storage and Databricks.
+• Support pipeline monitoring, root-cause analysis, defect resolution, and documentation.
+• Use Git and CI/CD practices for version control, peer review, testing, and controlled deployments.
+• Collaborate with data engineers, analysts, platform teams, and business stakeholders to understand requirements and deliver usable data products.
+
+Databricks Learning Focus
+Hands-on exposure may include: Databricks workspace and notebooks, Apache Spark and PySpark, Delta Lake, Databricks Workflows, SQL Warehouses, Unity Catalog fundamentals, data quality controls, performance basics, and lakehouse architecture.
+
+What You Will Learn:
+
+Databricks & Spark - Develop notebooks and scalable transformations with SQL, Python, PySpark, HTML, and JavaScript.
+Pipeline Engineering - Understand ingestion, orchestration, testing, monitoring, and operational support.
+Cloud Data Platforms - Work with Azure-based storage, integration, and data processing patterns.
+Data Quality & Governance - Apply validation, documentation, access control, lineage, and reliability practices.
+Engineering Delivery - Gain experience with Git, code reviews, CI/CD, Agile delivery, and stakeholder collaboration.
+
+Ideal Candidate Profile
+• Takes ownership of assigned work and communicates progress or blockers early.
+• Approaches problems methodically and validates results before considering work complete.
+• Can learn independently while seeking guidance at the right time.
+• Values clean code, documentation, data security, and reliable delivery.
+• Is interested in building a long-term career in data engineering and cloud data platforms.
+
+Suggested Academic or Personal Projects
+• An end-to-end ETL pipeline that ingests, cleans, transforms, and publishes a dataset.
+• A Databricks or Spark project using Delta tables and Bronze, Silver, and Gold layers.
+• A data quality or reconciliation framework using Python and SQL.
+• A cloud-based analytics project with Azure storage, orchestration, and reporting.
+• A database design, API ingestion, or data visualization project with clear documentation.
+
+Required Experience and Skills
+
+- Currently pursuing or recently completed a Bachelor’s or Master’s degree in Computer Science, Information Technology, Data Science, Electronics Engineering, or a related technical discipline.
+
+- Must have the ability to work on-site 5 days per week
+
+- Basic programming proficiency in Python, with familiarity in HTML and JavaScript, and the ability to write clear, testable code.
+
+- Working knowledge of SQL, relational databases, joins, aggregations, and data manipulation.
+
+- Understanding of data structures, algorithms, and software engineering fundamentals.
+
+- Strong analytical and problem-solving skills with attention to detail.
+
+- Clear written and verbal communication skills, with the ability to collaborate in a team environment.
+
+- Curiosity, accountability, and willingness to learn new technologies.
+
+Desired Experience and Skills
+
+- Academic, internship, or personal project experience with Databricks, Apache Spark, or PySpark.
+
+- Exposure to Microsoft Azure, Azure Data Factory, Azure Data Lake Storage, or Azure SQL.
+
+- Understanding of ETL/ELT, data warehousing, lakehouse, or medallion architecture concepts.
+
+- Familiarity with HTML, JavaScript, Git, Azure DevOps, CI/CD, Linux, REST APIs, or Power BI.
+
+- Awareness of data governance, security, access control, or data quality principles.
+
+- Databricks or Microsoft Azure learning credentials are an advantage but not required.
+
+The typical pay range for an Engineering intern across the U.S. is currently USD $29.00 - $49.00 per hour and for a Non-Engineering intern across the U.S. is currently USD $23.00 - $42.00 per hour. Starting pay will depend on level of education, the ultimate job duties and requirements, and work location. Skyworks has different pay ranges for different work locations in the U.S.
+
+Skyworks is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, age, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law. Skyworks strives to create an accessible workplace; if you need an accommodation due to a disability, please contact us at accommodations@skyworks.com.
+
+ Apply now
+
+- Skyworks is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national origin, gender, sexual orientation, gender identity, age, physical or mental disability, genetic factors, military/veteran status or other characteristic protected by law.
+
+- CAREERS HOME
+
+- SKYWORKSINC.COM
+
+- TOP JOB SEARCHES
+
+- VIEW ALL JOBS
+
+- PRIVACY POLICY
+
+- COOKIE CONSENT MANAGER
+
+Copyright 2026 Skyworks Solutions, Inc.
+
+ ×
+ 
+Cookie Consent Manager
+
+This website uses cookies and other tracking technologies to enhance user experience and to analyze performance and traffic on our website. Further information is available in our Cookies Policy and our Privacy Policy.
+
+Required Cookies
+
+These cookies are required to use this website and can't be turned off.
+
+ Required Cookies
+
+ Show More Details
+
+ Required Cookies
+
+ Provider
+ Description
+ Enabled
+
+ SAP as service provider
+
+We use the following session cookies, which are all required to enable the website to function:
+
+- "route" is used for session stickiness
+
+- "careerSiteCompanyId" is used to send the request to the correct data center
+
+- "JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor
+
+- "Load balancer cookie" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another
+
+ Cookies from provider SAPasserviceprovider are required and cannot be turned off
+
+Functional Cookies
+
+These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these third-parties make available may be impacted if you do not accept these cookies.
+
+ Consent to all Functional Cookies
+
+ Show More Details
+
+ Functional Cookies
+
+ Provider
+ Description
+ Enabled
+
+ Bowen Craggs
+
+"EnglishNo"/"EnglishYes" cookies are set to indicate the user rejected/accepted the invitation to take a visitor survey. "EnglishNo" would prevents the user from being asked to take the survey again for 90 days.
+
+ Consent to cookies from provider BowenCraggs
+
+ Confirm My Choices
+
+ Accept All Cookies

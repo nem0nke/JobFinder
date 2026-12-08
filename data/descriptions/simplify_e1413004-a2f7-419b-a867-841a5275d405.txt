@@ -1,0 +1,30 @@
+Software Engineer Intern — Sonatype
+Atlanta, GA
+https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply
+Posted: 2026-12-03
+
+Sonatype is the company helping enterprises build with confidence in the AI era. Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source, AI-generated, and third-party components that power modern software.
+ 
+As the steward of Maven Central and the company behind Nexus Repository, Sonatype provides visibility into how software is built, consumed, and secured, helping teams accelerate development, reduce risk, and deliver secure software at AI scale. To learn more about Sonatype, please visitwww.sonatype.com.
+
+
+At Sonatype, we’re fascinated not just with building software—but with the art of assembling it. Our focus is the modern software supply chain: understanding not only the code you write, but how you choose, combine, and secure high-quality open-source components to create real solutions.
+Our 12-week Hybrid paid internship begins on May 17, 2027, and requires three days a week in our Atlanta office. 
+As a Software Engineering Intern, you’ll start by diving deep into how different programming languages—like .NET, Go, Ruby, JavaScript, Java, Python, and even emerging ecosystems like Hugging Face—assemble code and dependencies. You’ll gain hands-on experience with Sonatype’s platform, learning how software is constructed across languages and how open source components come together to build robust, secure applications.
+You’ll then build on that foundation—exploring new or emerging programming languages that Sonatype doesn’t yet fully support. You’ll help us understand their build and dependency patterns, model how they integrate open source software, and contribute to expanding or improving support for these ecosystems inside Nexus Repository, the world’s most widely used repository manager.
+And because the future of software development is agentic, you’ll learn to harness the power of AI-assisted and autonomous programming. You’ll explore how tools like AI code generation, dependency reasoning, and intelligent build systems are reshaping how developers work—and you’ll apply those methods firsthand to accelerate your learning and contributions.
+You won’t just write code—you’ll learn how software is assembled, automated, and intelligently built at scale. Along the way, you’ll make real contributions that advance how developers everywhere create and secure the world’s software.
+
+
+Qualifications:
+- Currently a junior or senior enrolled in a Computer Science or related program
+
+- Software development experience with Java, JavaScript, and/or SQL
+
+- Authorized to work in the United States without sponsorship
+
+- This is a Hybrid Internship requiring 3 days a week at our Atlanta office and 2 days remote
+
+- Must be able to commit to a 12-week Internship program beginning in May and concluding in August
+
+- Experience with agentic development tools is a plus

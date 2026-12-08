@@ -1,0 +1,99 @@
+IT Intern - AI Center of Excellence — Waters
+Milford, MA
+https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false
+Posted: 2026-12-03
+
+IT Intern, AI Center of Excellence in | Careers at Waters Corporation
+
+Please Enable Cookies to Continue
+
+Please enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.
+
+Welcome page
+
+Returning Candidate?
+
+Log back in!
+
+IT Intern, AI Center of Excellence
+
+Req. #
+
+30398
+
+Job Family
+
+BT - Business Technology
+
+Location
+
+US
+
+Overview
+
+Waters Corporation is always looking to hire outstanding future talent for our company. The AI Center of Excellence (AI CoE) team is looking to hire a summer intern out of our Milford, MA. This internship is a phenomenal opportunity to gain real-world experience while working at the world's leading specialty measurement company. This internship will last approximately ten weeks and the program will commence in the spring/summer of 2027.
+
+Waters is laser focused on:
+
+Groundbreaking Life-Science Innovation: With our scientific expertise, we aim to solve problems that matter. We develop innovative analytical technologies to catalyze groundbreaking advancements in drug discovery, propel clinical development, and ensure the safety and quality of both small and large molecule therapies, including novel modalities such as Cell & Gene Therapy and mRNA.
+
+Diversity, Equity and Inclusion: Our people are paramount in enabling us to solve problems that matter. Waters is committed to fostering a diverse and inclusive workplace that is representative of the societies we live in. Our approach to Diversity, Equity, and Inclusion (DEI) is designed to shift attitudes, foster inclusive behaviors, and encourage increased representation of employees with diverse backgrounds.
+
+Global Impact: With operations in over 35 countries and a global team of over 8,000, our work goes beyond the life sciences. We contribute to ensuring the safety of food and water, such as precise PFAS measurement, and advancing new materials and technology, including batteries for electric vehicles.
+
+Responsibilities
+
+- Build and test AI solutions: Develop generative AI solutions using Python and large language models (LLMs), and write unit and integration test cases to ensure they work reliably
+
+- Provide application support: Investigate and resolve issues in deployed AI applications, from root-cause analysis through bug fixes, and make sure every fix is tested and documented
+
+- Integrate with business systems: Partner with business analysts and IT teams to build REST APIs that connect AI solutions with enterprise systems and data sources
+
+- Evaluate AI tools: Benchmark AI platforms capabilities and models on accuracy, cost, performance and security, and recommend options to improve
+
+- Deliver a capstone project: Own one AI use case from idea to deployed solution and present results to AI CoE and IT leadership
+
+Qualifications
+
+- Rising senior undergraduate or graduate student pursuing a degree in Computer Science, Software Engineering, Data Science, Information Systems or a related field, with 2+ years of academic or professional experience in software development.
+
+- Strong Python skills and hands-on experience building AI agents with frameworks such as Strands Agents, LangGraph or similar, including prompt engineering, tool use and retrieval-augmented generation (RAG).
+
+- Experience building and deploying on AWS, ideally with Amazon Bedrock and Amazon Bedrock AgentCore, plus services such as Lambda and S3.
+
+- Experience with CI/CD and development tools such as Git/GitHub, GitHub Actions and Docker, and with building REST APIs.
+
+- Experience writing automated tests with frameworks such as pytest, including testing LLM and agent outputs, and working knowledge of SQL; familiarity with Jira and Confluence is a plus.
+
+- Strong problem-solving, communication and presentation skills, with the ability to explain technical concepts to non-technical audiences.
+
+Company Description
+
+Waters Corporation (NYSE:WAT) is a global leader in life sciences and diagnostics, dedicated to accelerating the benefits of pioneering science through analytical technologies, informatics, and service. With a focus on regulated, high-volume testing environments, our innovative portfolio harnesses deep scientific expertise across chemistry, physics, and biology. We collaborate with customers around the world to advance the release of effective, high-quality medicines, ensure the safety of food and water, and drive better patient outcomes by detecting diseases earlier, managing routine infections, and combating antibiotic resistance. Through a shared culture of relentless innovation, our passionate team of ~16,000 colleagues turn scientific challenges into breakthroughs that improve lives worldwide. 
+
+Diversity and inclusion are fundamental to our core values at Waters Corporation. It benefits our employees, our products, our customers and our community. Waters complies with all applicable federal, state, and local laws. Qualified applicants are considered without regard to sex, race, color, ancestry, national origin, citizenship status, religion, age, marital status (including civil unions), military service, veteran status, pregnancy (including childbirth and related medical conditions), genetic information, sexual orientation, gender identity, legally recognized disability, domestic violence victim status, or any other characteristic protected by law. Waters is proud to be an equal opportunity workplace and is an affirmative action employer. All hiring decisions are based solely on qualifications, merit, and business needs at the time.
+
+Key Words
+
+AI Agent, AI Platform, AgentCore, Bedrock, LLM, Models, GenAI, AI Developer
+
+Options
+
+Apply for this job onlineApply
+
+Share
+
+Refer this job to a friendRefer
+
+Sorry the Share function is not working properly at this moment. Please refresh the page and try again later.
+
+Share on your newsfeed
+
+- Share this job on your Social Network!
+
+|
+More
+
+Application FAQs
+Software Powered by ICIMS
+www.icims.com

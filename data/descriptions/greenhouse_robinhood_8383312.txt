@@ -1,0 +1,74 @@
+Enterprise Security Intern (Summer 2027) — Robinhood
+Menlo Park, CA
+https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312
+Posted: 2026-12-01
+
+Join us in building the future of finance.
+
+Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.
+
+About the team + role
+
+We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.
+
+The Enterprise Security team’s mission is to support our teams as they pivot toward an AI-first operational model, Enterprise Security transitions from traditional defensive engineering into a continuous architectural control plane. The team governs what AI applications, autonomous agents, and workforce platforms are permitted to do, establishing the safety baselines and risk boundaries that allow high-velocity prototyping in experimental sandboxes to safely graduate into durable enterprise services. 
+
+As an Enterprise Security Intern, you will work within the team that owns company-wide technology policy, third-party risk assessments, and security control baselines across the corporate infrastructure. You will partner with our enterprise technology and security teams in defining safety parameters while also owning a project that will further enable secure technology lifecycles.
+
+This role is based in our Menlo Park, CA office, with in-person attendance expected at least 3 days per week.
+
+At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.
+
+What you'll do
+
+- Support with management of endpoint security services, identity systems (Okta), Google Cloud infrastructure (GCP), and Google Workspace to support secure and reliable operations
+
+- Build Security Agents under guidance to improve reduce manual work
+
+- Automation of evidence-gathering for GRC and other audit processes
+
+- Use AI-assisted development tools (e.g., Claude Code, Cursor, Gemini) to speed up your own development workflow
+
+- Write code and documentation, participate in code reviews, and learn established engineering practices from your mentors
+
+- Partner with engineers across Corporate Systems, IT, and compliance to see how enterprise projects and programs are delivered with speed and at scale
+
+What you bring
+
+- Currently pursuing a graduate degree in Computer Science, Information Security, or a related technical field, with an expected graduation date in Spring 2027 or later
+
+- Past hands on exposure to systems, infrastructure, or security concepts through coursework, personal projects, or prior internships / professional experience
+
+- Coding or scripting experience in languages such as Python, Swift, Go, Bash, or PowerShell
+
+- Passionate about identity systems (IAM), endpoint security (EDR), or security engineering (SIEM/SOAR), and eager to learn how they fit together in a real production environment
+
+- Experience with AI-assisted development tools (e.g., Claude Code, Cursor, Gemini)
+
+What we offer
+
+- Market competitive compensation structure
+
+- Quarterly lifestyle wallet for personal wellness, learning and development, and more
+
+- Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not 
+
+- Time away including company holidays, paid time off, and sick time
+
+- Lively office environment with catered meals, fully stocked kitchens, and geo-specific commuter benefits
+
+Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected hourly range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.
+
+Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)
+
+$45—$45 USD
+
+Click here to learn more about our Total Rewards, which vary by region and entity.
+
+If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.
+
+AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.
+
+Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.
+
+Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.

@@ -1,0 +1,60 @@
+Data Infrastructure Intern - Spring 2027 — Mill
+San Bruno, CA
+https://job-boards.greenhouse.io/mill/jobs/4760480005
+Posted: 2026-12-03
+
+Mill is a waste prevention technology company reimagining what it means to eliminate waste, starting with food. We build smart systems and infrastructure for homes, businesses, and municipalities that transform food scraps from landfill-bound waste into valuable resources, including chicken feed. Tens of thousands of Mill’s residential food recyclers are already helping households divert millions of pounds of food scraps every year, paving the way for our upcoming launch of Mill Commercial—the industry’s first end-to-end solution for managing, understanding, and preventing food waste in commercial environments (e.g. grocery, restaurants, food services). At Mill, we are passionate about building easy-to-use, beautifully designed technologies that keep food in the food system and out of landfills.
+
+About the Role
+
+We're hiring an intern to join our Data and Cloud team, working on the pipelines that turn raw device telemetry from Mill's fleet of connected hardware into clean, queryable data our product and analytics teams rely on every day. You'll get hands-on experience with real production data infrastructure — not a sandboxed toy project — building and improving pipelines that move IoT telemetry from the field into Snowflake, where it powers everything from device health monitoring to customer-facing insights.
+
+This is a great fit for someone who wants real exposure to data engineering and cloud infrastructure at a company where the data has physical, real-world stakes — every row traces back to an actual device doing an actual job in an actual kitchen.
+
+What You'll Do
+
+- Build and improve data pipelines that ingest IoT device telemetry into our Snowflake warehouse, working with data arriving continuously from devices deployed in the field.
+
+- Write and optimize SQL (and Snowflake-specific features like streams, tasks, and warehouses) to transform raw telemetry into clean, modeled tables ready for analytics and product use.
+
+- Help diagnose and fix data quality issues — missing telemetry, duplicate events, schema drift from device firmware changes — and build monitoring to catch them earlier.
+
+- Work with engineers on the ingestion side to understand how device data gets from hardware to the cloud, and where the pipeline can be made more reliable or efficient.
+
+- Partner with data consumers — analytics, product, or ops — to understand what they need from the data and translate that into pipeline or schema changes.
+
+What We're Looking For
+
+- Currently pursuing a degree in Computer Science, Data Engineering, Statistics, or a related field.
+
+- Some experience with data infrastructure — projects or prior internships involving pipelines, warehouses, or cloud data systems.
+
+- Experience with observability and columnar data — monitoring, logging/metrics pipelines, or working with columnar storage formats and warehouses.
+
+- Curiosity about how data pipelines work end to end — from a device sending a signal to that signal showing up as a trustworthy row in a table.
+
+- Comfortable with ambiguity and messy real-world data — IoT telemetry is rarely clean, and debugging it is part of the job.
+
+- Clear communication — you can explain what you're seeing in the data and ask good questions when something doesn't make sense.
+
+Nice to Have
+
+- Exposure to Snowflake or another cloud data warehouse (BigQuery, Redshift, Databricks).
+
+- Familiarity with IoT or sensor data, embedded systems, or device telemetry formats (MQTT, time-series data).
+
+- Experience with orchestration tools (Airflow, dbt, or similar).
+
+- Project experience in distributed systems, databases, or cloud infrastructure (AWS, GCP).
+
+- Genuine interest in sustainability, hardware, or climate tech — Mill's mission is core to what this data is used for.
+
+Logistics
+
+- Location: San Bruno, CA — hybrid
+
+- Duration: [e.g., 3–6 months, flexible around your academic schedule]
+
+- Start date: immediate
+
+The estimated base hourly range for this position is $35 to $45, which does not include the value of benefits. A wide range of factors are considered in making compensation decisions, including but not limited to skill sets, market conditions, experience and training, licensure and certifications, and business and organizational needs. Applicants must be authorized to work for any employer in the U.S. We are unable to sponsor an employment visa for this role

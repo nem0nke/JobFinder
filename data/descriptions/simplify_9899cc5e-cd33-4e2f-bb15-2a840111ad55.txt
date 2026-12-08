@@ -1,0 +1,195 @@
+Software Development Engineer Intern — Amperity
+Seattle, WA
+https://amperity.com/careers?gh_jid=8393990
+Posted: 2026-11-19
+
+Job Application for Intern - Software Development Engineer at Amperity
+
+Back to jobs
+
+Intern - Software Development Engineer 
+
+Seattle, WA
+
+Apply
+
+About Amperity—Why This, Why Now
+
+Most customer data is a lie by omission.
+
+Every consumer brand wants to know its customers. Unfortunately, almost none actually do. Data is scattered across a dozen systems, half of it contradicts the other half, and "insights" teams are forced to act on incomplete guesses. We started Amperity ten years ago because that gap—between what a brand believes about its customers and what is true—is the most expensive problem in the industry, and nobody had solved it.
+
+With a lot of hard work and a little bit of luck, we did. Our patented identity resolution takes billions of messy, conflicting records and resolves them into an accurate picture of a real human being—in hours, not months. That’s not a feature; it’s the foundation everything else stands on. It’s why more than 400 brands—like Alaska Airlines, Wyndham Hotels & Resorts, DICK’S Sporting Goods, Virgin Atlantic, and Brooks Running—trust us with the one thing they can’t afford to get wrong, and why IDC named us a Leader in the category in 2026.
+
+Now we’re doing something harder. We’re rebuilding Amperity as an AI-first company—not bolting a chatbot onto old software, but putting agents at the center of how customer data actually gets used. We shipped the industry’s first identity resolution agent, then the first enterprise Customer Data Agent that turns a plain-language question into a live segment without waiting on an engineering queue. The bet underneath all of it is simple, and we think it’s correct: The potential of AI will not be realized for a brand until it’s grounded and activated against a true, unified view of the customer. The market at-large is focused on intelligence, and we are focused on being the ones who can make it trustworthy.
+
+So here’s the honest pitch. If you want a tour of a category that’s already been figured out, this isn’t it. If you want to help decide what the next version of an entire industry looks like—alongside people who are remarkably exceptional at what they do, solving a problem that requires deep, sustained focus—this is one of the few places that work exists. Our goal is to build a highly impactful, generational business.
+
+We measure our success by one standard: whether what we build moves the business. Return on cognition, not return on hype. If that’s how you want to be measured, we would love to speak with you.
+
+The Role
+
+We’re looking for an intern to help design, build, and launch new features for Pér. In this role, you’ll help shape how the platform serves marketing, analytics, and IT professionals. You’ll roll up your sleeves to help build the inner workings of our products as we continue our accelerated growth. We’re looking for someone who has a passion for making complex distributed systems operate and scale seamlessly while balancing cost efficiency, velocity, and customer experience. Our ideal candidate is eager to gain hands-on experience with how we’re applying AI across the platform and is excited about the opportunity to contribute to new, innovative product ideas in a rapidly evolving space.
+
+Amperity internships are full-time (40 hours/week) for 14 consecutive weeks, starting June 14th and ending September 17th, 2027. By applying for this position, you will be considered for an in-person Seattle-based internship in summer 2027, at the previously mentioned dates.
+
+Interesting Problems
+
+- Building agentic systems to help marketing, business analyst teams, and executives make more accurate decisions at a faster rate.
+
+- Build agentic systems that plan strategically, incorporating every learning from past experiments into future recommendations for marketers
+
+- Build agentic systems that learn their users – their organization structures, business rhythms and systems, and adapts as their needs change
+
+- Ingesting and cleaning large amounts of data daily and blending it with real-time events.
+
+- Automatically stitching data together across disparate systems by training machine-learning models to build a probabilistic knowledge graph.
+
+About You
+
+- You are excited about using or learning AI-Assisted Development and working on products & features that will ship to real customers. You’re not just building internal tools for internal consumption. 
+
+- You are excited about software in general, ideally an active hobbyist with projects of your own outside of schoolwork.
+
+- Currently enrolled in a Bachelor's degree program, preferably in a technical field (Computer Science, Engineering), Business, or a related discipline, with an expected graduation date between June 2027 and June 2028.
+
+- You are excited about using or learning to use functional languages in a production environment
+
+- You are excited about software in general, ideally an active hobbyist with projects of your own outside of schoolwork
+
+- You have experience operating in production software environments, likely at a previous internship
+
+- Strong desire to learn and investigate new technologies
+
+Location
+
+Seattle, WA 
+
+Amperity’s work model operates on four in-office days each week and one designated remote workday on Wednesdays. We value the collaboration, connection, and learning that come from working together in person.
+
+Compensation
+
+$55/hour
+
+Benefits
+
+Commuter Benefit FSA (Seattle-based employees), free gym access, on-site lunches, snacks and refreshments
+
+Amperity is proud to be an equal opportunity employer. We do not discriminate on the basis of race, religion, color, national origin, sex (including pregnancy, childbirth, and reproductive health choices), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as someone with a disability, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state, and local law.
+
+Apply for this job
+
+*
+
+indicates a required field
+
+First Name*
+
+Last Name*
+
+Preferred First Name*
+
+Email*
+
+Phone
+
+Country
+
+Phone
+
+Location (City)*
+
+Locate me
+
+Resume/CV
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Your response is mandatory when applying for a U.S.-based position. Please read carefully: Do you need, or will you need in the future, any immigration related support or sponsorship from Amperity to begin or continue employment with Amperity? This includes F1 CPT, F1 OPT, TN visa, H1B or any form of EAD.*
+
+Select...
+
+Are you currently attending a quarterly based institution?*
+
+Select...
+
+Our intern start and end dates will be Jun 14 – Sep 17, 2027 (14 weeks). As part of the internship program, we are asking interns to be available for the full duration of their internship. Are you available for the full duration of the specified dates?*
+
+Select...
+
+I understand that this is a hybrid in-office role with standard in-office days of Monday, Tuesday, Thursday & Friday. The expectation is to work out of the office 4 days per week. Are you ok with this?*
+
+Select...
+
+What is your exact city and state of residence (where you are attending school)?*
+
+If you are currently attending a university outside of the Greater Seattle Area, do you have access to housing in the Seattle area?*
+
+Select...
+
+The compensation for the internship is $55/hour. We also provide a monthly transportation stipend of $200. Are you ok with this?*
+
+Select...
+
+LinkedIn Profile*
+
+Applicant Data Privacy Notice *
+
+I acknowledge that I have read the Applicant Data Privacy Notice, and acknowledge Amperity’s collection, retention, use, transfer, and disclosure of my Personal Data as described in this Notice.
+
+Please read the Applicant Data Privacy Notice, and acknowledge Amperity’s collection, retention, use, transfer, and disclosure of your Personal Data as described in this Notice.
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in Amperity’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+Submit application

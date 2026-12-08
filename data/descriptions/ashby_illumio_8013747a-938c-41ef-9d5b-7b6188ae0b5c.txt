@@ -1,0 +1,148 @@
+Security and Compliance Analyst Intern — Illumio
+Sunnyvale, California - HQ
+https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c
+Posted: 2026-11-17
+
+ONWARDS TOGETHER!
+
+Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud environments – stopping the spread of attacks before they become disasters.
+
+Recognized as a Leader in the Forrester Wave™ for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the infrastructure, systems, and organizations that keep the world running.
+
+
+THIS IS A 12 WEEK INTERNSHIP PROGRAM BEGINNING ON MAY 24TH 2027 OR JUNE 21ST 2027. 
+
+
+
+LOCATION: ONSITE AT HEADQUARTERS IN SUNNYVALE, CA
+
+
+
+OUR TEAM'S VISION:
+
+Illumio’s GRC (Governance, Risk, and Compliance) team plays a critical role in enabling business growth and fostering customer trust. Our mission is to ensure Illumio’s security posture meets the highest standards of transparency, trust, and regulatory compliance. As a Security and Compliance Intern, you will gain hands-on experience supporting internal controls, risk assessments, audits, and customer assurance activities.
+
+
+
+YOUR IMPACT:
+
+Illumio's Governance, Risk and Compliance team is looking for a Security and Compliance Intern who wants to apply software and AI skills to real-world security assurance. In this role you will work alongside GRC analysts and security automation engineers to make our compliance program faster, more accurate and more scalable.
+
+You will gain hands-on experience with the audit lifecycle for SOC 2 Type 2, ISO/IEC 27001 and PCI DSS, learn how regulatory change translates into internal controls, and build automation and reporting in our GRC platform, Apptega. This is a compliance engineering internship: we expect you to write code, design workflows and look for ways to replace manual effort with repeatable, well-documented processes.
+
+You will collaborate across teams and contribute to initiatives that strengthen Illumio’s security and compliance programs while learning how GRC supports the broader business.
+
+Audit Evidence Collection
+
+ - Identify evidence that can be gathered automatically from source systems and help build scripts or integrations to collect it.
+
+Risk Management Automation in Apptega
+
+ - Assist with automating risk management operational functions in Apptega, such as risk register updates, control assessments, task assignments and reminders.
+
+ - Help configure workflows, integrations and data feeds that reduce manual effort for the GRC team and control owners.
+
+ - Document automation logic so that workflows are maintainable and auditable.
+
+Compliance Dashboards and Reporting
+
+ - Contribute to the development of dashboards and tools for compliance reporting, leveraging platforms such as Apptega and AI integrations.
+
+ - Present clear, accurate views of compliance posture to GRC leadership and stakeholders.
+
+Cross-Framework Control Analysis
+
+ - Automate compliance control analysis across multiple frameworks, including SOC 2, ISO/IEC 2700, 27701, 42001, and PCI DSS.
+
+ - Build and maintain control mappings that show where one control satisfies requirements in several frameworks, reducing duplicate testing and evidence requests.
+
+ - Explore the use of AI and data analysis techniques to identify overlaps, gaps and inconsistencies in control coverage.
+   
+   
+
+
+YOUR TOOLKIT:
+
+Required Qualifications
+
+ - Currently pursuing a bachelor's or master’s degree in Computer Science, Artificial Intelligence, or a closely related field.
+
+ - Programming experience in Python or a similar language, including working with APIs, JSON and structured data.
+
+ - Interest in cybersecurity, compliance and risk management, and a willingness to learn audit frameworks.
+
+ - Strong analytical skills and attention to detail.
+
+ - Clear written and verbal communication, with the ability to explain technical work to non-technical audiences.
+
+ - Ability to handle confidential information with discretion
+
+Preferred Qualifications
+
+ - Coursework or project experience in information security, machine learning, natural language processing or data analytics.
+
+ - Familiarity with SOC 2, ISO/IEC 27001, PCI DSS, NIST CSF or similar frameworks.
+
+ - Experience with GRC platforms such as Apptega, or with workflow automation tools.
+
+ - Experience building dashboards or reports with tools such as Power BI, Tableau or similar.
+
+ - Exposure to cloud platforms (AWS, Azure or GCP) and SaaS administration.
+
+ - Experience using large language models or AI tools to automate document analysis or classification.
+   
+   
+
+
+WHAT YOU’LL GAIN:
+
+ - Practical experience supporting live SOC 2 Type 2, ISO/IEC 27001 and PCI DSS audits.
+
+ - Hands-on exposure to compliance engineering and security automation in a cybersecurity company.
+
+ - Mentorship from GRC analysts, Security and Compliance Analyst, Security Engineers, and Security Automation Engineers.
+
+ - A portfolio of delivered automation, dashboards and analysis you can speak to in future roles.
+
+Success in This Internship Looks Like
+
+By the end of the internship, a successful intern will have contributed to at least one audit evidence cycle, delivered one or more working automations in Apptega, helped build a compliance reporting dashboard, and produced a cross-framework control mapping or analysis that the GRC team can continue to use. Each deliverable should be documented well enough for the team to maintain after the internship ends.
+
+
+
+
+EXTRA PERKS!
+
+To support you throughout your internship, Illumio interns can look forward to:
+
+ - Stipend: A stipend to help support you during your internship.
+
+ - Events & Experiences: Fun and meaningful events providing opportunities to connect with fellow Illumineers to build new skills and experience our culture.
+
+ - Giving Back: Opportunities to volunteer and make an impact in our community.
+
+ - Meals & Snacks: Stay fueled with a fully stocked office, snacks and beverages, plus catered lunch from local restaurants every day!
+   
+    
+
+#LI-PO1 #LI-ONSITE
+
+
+
+Candidates selected for an internship must have valid U.S. work authorization for the full duration of the internship. Illumio does not provide immigration sponsorship for internship positions; however, candidates who are independently eligible for employment authorization, including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered.
+
+
+
+Any required employment authorization must be in place before employment begins. If an intern is later considered for a full-time position, any need for future immigration sponsorship will be evaluated separately under Illumio’s immigration policy and the requirements of the position.
+
+Our Commitment
+
+
+
+Illumio believes that an environment of unique backgrounds, experiences, viewpoints, and individual contributions creates a culture of belonging, drives our future, and makes us stronger together in support of our customers and their success.
+
+
+
+All official job offers from our company are extended directly by our recruitment team and will be sent through an official E-Signature document for your review and signature. Please be aware that we do not ask for any personal information in the process of extending offers of employment, such as financial details or social security numbers. Upon acceptance of any offer, we will request such information as part of the onboarding process prior to or on your first day of employment, and only after completing a background check through an authorized third-party vendor. If you receive any communication asking for personal details outside of these processes, please contact us immediately to verify the authenticity of the request. Your security is important to us, and we are committed to a safe and transparent hiring experience.
+
+For roles in San Francisco and Los Angeles: Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Illumio will consider for employment qualified applicants with arrest and conviction records.

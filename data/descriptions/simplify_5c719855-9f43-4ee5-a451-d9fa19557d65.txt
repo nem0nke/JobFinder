@@ -1,0 +1,62 @@
+Data Platform Engineer Intern — Bandwidth
+Raleigh, NC
+https://job-boards.greenhouse.io/bandwidth/jobs/8432223
+Posted: 2026-12-01
+
+Who We Are:
+
+At Bandwidth, we shape how the world connects. We're the global communications software company and Tier 1 network operator with global reach. The voice, messaging, and emergency services infrastructure behind the brands and apps you use every day.
+
+Because we own the network we build on, the problems you'll solve here are bigger, more complex, and more impactful. And as communications shifts to AI, we're the infrastructure layer making it possible.
+
+We call ourselves BANDmates because building something this big takes collaboration, different perspectives, and the freedom to bring your authentic self to the table.
+
+We're experts who speak like humans. Ready to build what's next? #JoinTheBand
+
+What We Are Looking For:
+
+Seeking an inquisitive, cooperative Data Platform Engineer Intern for Summer 2027 with a genuine enthusiasm for data architectures and movement technologies. Serving within our Data Platform unit, you will construct foundational systems, automation capabilities, and self-service tools that empower cross-functional analytical teams to manage data efficiently and autonomously. Join our BAND to innovate alongside us while creating exceptional impact for our global user base.
+
+What You Will Do:
+
+- Participate in the design and implementation of data platform components, including batch and streaming pipelines, data storage, and orchestration
+
+- Build automation and self-service tooling that makes it easier for data teams to onboard, deploy, and operate their own pipelines
+
+- Provision and manage data infrastructure using infrastructure-as-code and configuration management
+
+- Create automated frameworks for data pipeline testing, deployment, and CI/CD
+
+- Help monitor platform health, data quality, and pipeline performance, and contribute to dashboards and alerts
+
+- Troubleshoot pipeline and infrastructure issues, and participate in incident response and Root Cause Analysis (RCA)
+
+- Gain knowledge on operating and managing data platform components at scale
+
+- Bring new ideas to the team and share what you learn
+
+What We Are Looking For:
+
+- Currently pursuing a Bachelor's or Master's degree in Computer Science, Computer Engineering, or an equivalent course of study
+
+- 0-3 years of experience (internships, coursework, and personal or open source projects count)
+
+- Familiarity with data warehousing concepts
+
+- Database fundamentals and concepts
+
+- Experience in writing SQL code
+
+- Familiarity with Python/Java 
+
+The Whole Person Promise:
+
+At Bandwidth, we’re pretty proud of our corporate culture, which is rooted in our “Whole Person Promise.” We promise all employees that they can have meaningful work AND a full life, and we provide a work environment geared toward enriching your body, mind, and spirit. How do we do that? Well…
+
+Are you ready for an awesome internship experience? At Bandwidth we’re all about making your time with us fun and fulfilling! Take a break with our 90-minute workout lunch to energize your day, or roll up your sleeves for some cool volunteer activities that give back to our community. You'll also get to meet and connect with our leaders who can share their wisdom and advice. And let’s not forget the fun social activities to bond with your fellow interns!
+
+Join us for a summer full of learning, laughter, and new experiences—let’s make some great memories together!
+
+Are you excited about the position and its responsibilities, but not sure if you’re 100% qualified? Do you feel you can work to help us crush the mission? If you answered ‘yes’ to both of these questions, we encourage you to apply! You won’t want to miss the opportunity to be a part of the BAND.
+
+Applicant Privacy Notice

@@ -1,0 +1,383 @@
+Software Intern — Stoke Space
+Kent, WA
+https://stokespace.com/careers/current-openings?gh_jid=6176786004
+Posted: 2026-09-01
+
+Job Application for Summer 2027 Internship - Software at Stoke Space 
+
+Back to jobs
+
+Summer 2027 Internship - Software
+
+Kent, Washington
+
+Apply
+
+At Stoke, we believe a thriving space economy will enable a vibrant, sustainable, and equitable future here on Earth. That is why we’re building Nova, our fully and rapidly reusable launch vehicle. Designed for daily flight, Nova tackles the core challenges of space transportation by reducing cost, increasing availability, and improving reliability. By radically lowering launch costs and increasing flight cadence, we’re helping create a truly scalable space industry.
+
+Our team is mission-driven, collaborative, and empowered to take ownership of their work. If you want to work alongside some of the most dedicated and talented people on Earth, we’d love to have you join us.
+
+Description
+
+We know that at the heart of every great challenge is an extraordinary team. Stoke is building a world-class team and we are excited to begin offering internship opportunities for the Summer of 2027. As an intern, you will work on real, open-ended problems that directly contribute to the success of the company. You will work closely with your mentor and other employees who will help you apply your knowledge and grow your skills through high-impact projects. You must be ready to stay focused, move fast, self-direct, and learn on the fly.
+
+Software internships are available across the company within different teams such as Boltline, Vehicle Software, and Data. 
+
+Please note: these roles require you to work onsite at our Kent location.
+
+Qualifications:
+
+- Pursuing Bachelor’s or Master’s degree in mechanical engineering, aerospace engineering, electrical engineering, computer engineering, computer science or a similar STEM field
+
+- Project-level experience with Python, C, or Rust
+
+- Exceptional command of engineering fundamentals
+
+- Hands-on engineering experience through internships, personal projects, work, or teams
+
+- Ability to manage a complex technical project and take it through execution
+
+- Ability to learn and apply state of the art techniques to technical projects
+
+- Excellent written and verbal communication
+
+- Able to work full-time, onsite for a minimum of 10-14 consecutive weeks starting in May 2027.
+
+Various Teams:
+
+Boltline (linked)
+As a Software Engineering Intern on the Boltline by Stoke Space Team, you will be working on our web-based SaaS that helps advanced hardware manufacturing teams design, track, iterate, build and test in a fast and reliable manner. You will contribute to the full software lifecycle, including design, implementation, testing, and deployment, in a fast-paced and iterative development environment.
+
+Required qualifications:
+
+- Proficient in JavaScript or TypeScript
+
+- Experience in front-end or back-end software development
+
+Preferred qualifications:
+
+- Experience in 1 or more of the technologies utilized in our tech stack: TypeScript, React, Next.js, Apollo, Express.js, Node.js, GraphQL, PostgreSQL, AWS
+
+- Affinity for full-stack software development
+
+Vehicle Software
+
+As a Software Engineering Intern on the Vehicle Software Team, you will work on the control software stack that runs across the entire company - bench testers, environmental testers, engine test stands, and flight systems. You will own a chunk of software you take from design to running on the test stand in a fast-paced and iterative development environment.
+
+Required Qualifications:
+
+- Proficient in Rust or other systems languages (C/C++)
+
+- Experience with real-time systems
+
+- Excited by fast-paced, critical software operations
+
+Preferred qualifications:
+
+- Experience in embedded devices or autonomous systems
+
+- Experience with OS and kernel level work
+
+Data
+
+As a Software Engineering Intern on the Stoke Space Data Team, you will be working on converting our mountains of real-time and post-launch data into analysis and insights that will help Stoke more effectively design and operate our launch products. You will contribute to the full software lifecycle, including design, implementation, testing, and deployment, in a fast-paced and iterative development environment.
+
+Required Qualifications:
+
+- Proficient in Rust
+
+- Experience in front-end or back-end software development
+
+Preferred qualifications
+
+- Experience in 1 or more of the technologies utilized in our tech stack: AWS, Time Series Data, Svelte, WebGPU
+
+- Affinity for full-stack software development
+
+Benefits & Opportunities: 
+
+- 32 hours of paid time off 
+
+- On-site gym (Kent, WA location) 
+
+- Complimentary snacks & refreshments available on-site 
+
+- Company events with Leadership team 
+
+- Mentorship from industry-leading engineers 
+
+- Direct ownership of real rocket products 
+
+Compensation
+
+- Freshman/Sophomore: $28.00/hour
+
+- Junior/Senior: $33.00/hour
+
+- Completed Bachelor's: $35.00/hour
+
+- Completed Master's: $40.00/hour
+
+Your pay will be determined by academic level. You may also be eligible for relocation support.
+
+At Stoke, we offer internships across three terms throughout the year. Please review our application windows below to determine the best timing for your application.
+
+Spring (Jan - April)
+
+- Application window: May - July
+
+Summer (May - Aug)
+
+- Application window: September - November
+
+Fall (Sept - Dec)
+
+- Application window: January - March
+
+ITAR Requirements
+
+To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR), you must be a U.S. citizen, lawful permanent resident of the U.S. (i.e., current Green Card holder), or protected individual as defined by 8 U.S.C. 1324b(a)(3).
+
+Equal Opportunity 
+
+The Company is an Equal Opportunity Employer, including with respect to disability and veteran status. It is committed to compliance with all equal opportunity laws, including the Immigration and Nationality Act (INA) and Title VII. It does not discriminate on the basis of nationality, race, citizenship, immigration status, or any other protected class when it comes to employment practices, including hiring. 
+
+Employment at the Company is contingent upon satisfactory completion of reference and background checks, and on your ability to prove your identity and authorization to work in the U.S. for the Company. Employees must comply with the United States Citizenship and Immigration Services employment verification requirements, and, therefore, they must complete an Employment Eligibility Verification Form I-9 at the start of employment and re-verify authorization to work periodically.
+
+Separate from this I-9 process, as noted above, this position entails access to certain technology and technical data that is restricted under U.S. export control laws and regulations. Employment or continued employment may be conditioned on your legal authorization to work with or have access to export control materials as necessary to perform your job.
+
+Candidate Rights & Accommodations
+
+If you require a reasonable accommodation to complete the application or participate in the interview process, please contact careers@stokespace.com. Requests will be handled in accordance with applicable laws. Please do not include medical or other confidential information in your initial request.
+
+For more information about your rights, please refer to the "Know Your Rights" notice here. 
+
+E-Verify
+
+Stoke Space uses E-Verify to confirm the identity and employment eligibility of all new hires. 
+
+For more information on the right to work, please refer to the poster here. 
+
+Create a Job Alert
+
+Interested in building your career at Stoke Space ? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School
+
+Select...
+
+Degree
+
+Select...
+
+Discipline
+
+Select...
+
+Start date month
+
+Select...
+
+Start date year
+
+End date month
+
+Select...
+
+End date year
+
+Add another
+
+Are you authorized to work lawfully in the United States for Stoke Space?*
+
+Select...
+
+Will you now or in the future require Stoke Space to commence (“sponsor”) an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)? This is sometimes called “sponsorship” for an employment-based visa status. *
+
+Select...
+
+What is your current city, state, and ZIP code?*
+
+Expected Graduation Date*
+
+Are you available to commit to a Summer internship from May - August 2027?*
+
+Select...
+
+GPA*
+
+Select...
+
+Please convert your GPA to a 4.0 scale. 
+
+Team Preference*
+
+Select...
+
+What motivates you?*
+
+There are many valuable skills that aren't taught in the classroom or workplace. What have you learned outside of these environments that you think will make you a great intern here at Stoke? *
+
+In an essay of about 750 words, please answer the following prompt:
+
+What is the hardest thing you have done? What did you learn from it?*
+
+AttachAttach
+
+Dropbox
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Please indicate how you heard about this position. If you were referred, please write the employee's name here.*
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in Stoke Space ’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+Voluntary Self-Identification of Disability
+
+Form CC-305
+
+Page 1 of 1
+
+OMB Control Number 1250-0005
+
+Expires 07/31/2029
+
+Why are you being asked to complete this form?
+
+We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+
+Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at www.dol.gov/ofccp.
+
+How do you know if you have a disability?
+
+A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability. Disabilities include, but are not limited to:
+
+- Alcohol or other substance use disorder (not currently using drugs illegally)
+
+- Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+
+- Blind or low vision
+
+- Cancer (past or present)
+
+- Cardiovascular or heart disease
+
+- Celiac disease
+
+- Cerebral palsy
+
+- Deaf or serious difficulty hearing
+
+- Diabetes
+
+- Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+
+- Epilepsy or other seizure disorder
+
+- Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+
+- Intellectual or developmental disability
+
+- Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+
+- Missing limbs or partially missing limbs
+
+- Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+
+- Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+
+- Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+
+- Partial or complete paralysis (any cause)
+
+- Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+
+- Short stature (dwarfism)
+
+- Traumatic brain injury
+
+Disability Status
+
+Select...
+
+PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete.
+
+Submit application

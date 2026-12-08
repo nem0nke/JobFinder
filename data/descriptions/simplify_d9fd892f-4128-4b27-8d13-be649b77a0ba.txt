@@ -1,0 +1,234 @@
+Software Engineering Intern Co-op — xAI
+Palo Alto, CA
+https://job-boards.greenhouse.io/xai/jobs/5252108007
+Posted: 2026-10-02
+
+Job Application for Spring 2027 Software Engineering Internship/Co-op at SpaceXSI
+
+Back to jobs
+
+Spring 2027 Software Engineering Internship/Co-op
+
+Palo Alto, CA
+
+Apply
+
+SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.
+
+SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+SPRING 2027 SOFTWARE ENGINEERING INTERNSHIP/CO-OP
+
+SpaceXSI seeks extraordinary students to join us for Spring 2027 software engineering roles. As an intern, you will work closely with your mentor and other employees who will help you apply your knowledge and grow your skills on projects that have a significant impact. If you’ve demonstrated a commitment to academic success and motivation to apply your knowledge outside of the classroom, you are a great candidate! 
+
+SpaceXSI’s mission is to create AI systems that can accurately understand the universe and aid humanity in its pursuit of knowledge. This includes Grok, the frontier AI model for everything you need, trained on the world's largest supercluster, and developing Starmind, a new constellation of satellites capturing solar energy in space to power low-cost, high-performance AI compute for Earth. 
+
+BASIC QUALIFICATIONS:
+
+- Must be enrolled in a bachelor’s degree or graduate program
+
+- 3+ months of software programming or development experience
+
+- Software coding experience in one or more of the following: C, C++, C#, Java, JavaScript, Python 
+
+PREFERRED SKILLS AND EXPERIENCE:
+
+- GPA of 3.5 or above 
+
+- 6+ months experience developing and deploying software that has been used on real-world applications and projects  
+
+- Strong fundamental knowledge of computer architecture and networks  
+
+- Experience with software documentation, creating system diagrams, and enumerating software requirements 
+
+- Strong skills in debugging, performance optimization and unit testing 
+
+- Strong interpersonal skills (examples: leading a student organization or working successfully in teams) 
+
+- Ability to work effectively in a dynamic environment with changing needs and requirements 
+
+- Ability to work independently and in a team, take initiative, and communicate effectively 
+
+ADDITIONAL REQUIREMENTS:
+
+- Able to work full time, onsite for a minimum of 12 consecutive weeks beginning in January or March 2027
+
+COMPENSATION AND BENEFITS:
+
+Software Engineering Intern/Freshman/Sophomore: $30 USD per hour    
+Software Engineering Intern/Junior/Senior: $34 USD per hour
+Software Engineering Intern/Completed Bachelor's: $36 USD per hour
+Software Engineering Intern/Completed Master's: $38 USD per hour  
+Software Engineering Intern/Completed PhD: $40 USD per hour
+
+Your salary will be determined by academic level. Hourly pay is just one part of our total rewards package at SpaceXSI. You may also be eligible for a stipend to subsidize relocation costs, as well as access to our comprehensive medical coverage and a 401(k) retirement plan.
+
+SpaceXSI is an equal opportunity employer. For details on data processing, view our Recruitment Privacy Notice.
+
+Create a Job Alert
+
+Interested in building your career at SpaceXSI? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline*
+
+Select...
+
+Start date month*
+
+Select...
+
+Start date year*
+
+End date month*
+
+Select...
+
+End date year*
+
+Add another
+
+Full Legal Name*
+
+Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)*
+
+LinkedIn Profile
+
+Portfolio
+
+Attach additional content you'd like us to review with your application. Please combine multiple attachments into a single .zip file.
+
+Google Scholar 
+
+If you have a Google Scholar page, please provide its URL.
+
+GitHub Profile
+
+X Profile
+
+Please select the month you will be able to start your internship.*
+
+Select...
+
+GPA (Undergraduate)*
+
+Please convert your GPA to a 4.0 scale. Write "N/A" if you do not have an undergraduate GPA.
+
+SAT Score*
+
+Please indicate your test score on the 1600 or 2400 scale. Write "Did not take" if you have not taken the SAT.
+
+ACT Score*
+
+Write "Did not take" if you have not taken the ACT.
+
+Your Location*
+
+If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?*
+
+Select...
+
+Have you worked with us before?*
+
+Select...
+
+Please provide a summary highlighting your top two exceptional academic and/or professional accomplishments. Ideally, the examples you share will be a reflection of your most highly technical accomplishments and demonstrate why you are a top candidate for SpaceXSI. *
+
+How did you hear about us?*
+
+Select...
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in SpaceXSI’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+Submit application

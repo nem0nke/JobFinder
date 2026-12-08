@@ -1,0 +1,122 @@
+Software Engineer Intern — HeyGen
+Toronto, ON, Canada • SF • LA • Singapore
+https://job-boards.greenhouse.io/heygen/jobs/4540716007
+Posted: 2026-10-19
+
+Job Application for Software Engineer Intern (Winter 2027) at HeyGen
+
+Back to jobs
+
+Software Engineer Intern (Winter 2027)
+
+Toronto, Los Angeles, San Francisco, Toronto, Singapore
+
+Apply
+
+About HeyGen
+
+At HeyGen, our mission is to make visual storytelling accessible to all. Over the last decade, visual content has become the preferred method of information creation, consumption, and retention. But the ability to create such content, in particular videos, continues to be costly and challenging to scale. Our ambition is to build technology that equips more people with the power to reach, captivate, and inspire audiences.
+Learn more at www.heygen.com. Visit our Mission and Culture doc here. 
+
+Position Overview
+
+At HeyGen, we are at the forefront of developing applications powered by our cutting-edge AI research. As a Software Engineer Intern at HeyGen, you will be part of a team working on the most crucial product features to HeyGen. You will collaborate with team members focused towards feature development, all the way from the frontend to backend API to ML models. You are someone who is passionate about creating impactful AI products and want to grow your career as a software engineer. Tech Stack: Typescript, React, Python, Go. 
+
+If you are someone who is passionate about creating impactful AI products and want to grow your career as a software engineer, come join us! We have SWE Intern openings across AI Research, Infrastructure and Product teams in California, Toronto and Singapore.
+
+Key Responsibilities
+
+- Development: Design, develop, test, and deploy robust, scalable, and optimized features for the HeyGen platform across both front-end and back-end components.
+
+- Collaboration: Work closely with UX/UI designers, product managers, and other engineering teams to deliver a holistic product experience to our users.
+
+- Maintenance & Optimization: Monitor platform performance, identify bottlenecks, and implement solutions in a timely manner. Ensure the platform remains updated, secure, and compliant with the latest industry standards.
+
+Qualifications
+
+- Bachelor's degree or within one year of graduation in Computer Science, Engineering, or a related field.
+
+- Previous internship experience in Software Development.
+
+- Experienced with React, Javascript, Python, etc
+
+- Familiarity with RESTful API development.
+
+- Familiarity with cloud platforms such as AWS, Azure, or GCP.
+
+- Familiarity with database systems such as MySQL.
+
+HeyGen is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.
+
+Create a Job Alert
+
+Interested in building your career at HeyGen? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Email*
+
+Phone
+
+Country
+
+Phone
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline
+
+Select...
+
+Add another
+
+HeyGen is an in-office/hybrid environment with the expectation to work 5 days/week in the office. Can you commit to working in one of our offices (Los Angeles, Palo Alto, San Francisco, Toronto or Singapore)? *
+
+Select...
+
+Please note the months you would be available for the program. *
+
+Are you a graduating Senior in the next 6-12 months or recently graduated? *
+
+Select...
+
+Submit application

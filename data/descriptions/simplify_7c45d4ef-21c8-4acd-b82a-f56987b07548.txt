@@ -1,0 +1,208 @@
+Data Engineering Intern — Kodiak Robotics
+Mountain View, CA
+https://job-boards.greenhouse.io/kodiak/jobs/4396622009
+Posted: 2026-09-04
+
+Job Application for Winter 2027 Intern, Data Engineering at Kodiak
+
+Back to jobs
+
+Winter 2027 Intern, Data Engineering
+
+Mountain View, CA
+
+Apply
+
+Kodiak AI, Inc. (Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with modular hardware. Today it operates in long-haul trucking, industrial trucking, and defense. In 2024, Kodiak launched commercial Driver-as-a-Service operations with no one in the cab, and plans to launch driverless long-haul service between Dallas and Houston by the end of 2026.
+
+Kodiak has partnered with many of the biggest names in freight, including Bosch for scaled hardware production, AWS, and leading customers including Atlas Energy Solutions, IKEA, Bridgestone, Werner Enterprises, C.R. England, Roehl Transport, and General Dynamics Land Systems.
+
+Data Engineering Intern
+We are looking for a highly skilled Data Engineering Intern to join us and solve real-world robotics problems. Our ideal candidates exhibit a can-do attitude and approach their work with vigor and determination. Candidates will be expected to demonstrate excellence in their respective fields and possess the ability to learn quickly in a fast-paced environment.
+
+In this role, you will:
+• Optimize and maintain AuroraDB, ElasticSearch, and other data stores to ensure high availability, scalability, and performance for critical robotics and safety datasets.
+
+• Design, build, and maintain robust data pipelines to facilitate the continuous development of our data platform, ensuring data cleanliness, reliability, and efficient ingestion.
+
+• Explore, evaluate, and scale QuickSight and modular dashboarding frameworks/factories to streamline reporting and surface actionable insights across the organization.
+
+Qualifications:
+• Pursuing a BS, MS, or PhD in Computer Science, Data Engineering, Statistics, or a related quantitative technical field.
+
+• Strong working knowledge of relational and/or object database design, query optimization, and schema management.
+
+• Experience or strong familiarity with cloud-based data platforms such as AWS Aurora DB and ElasticSearch, and building associated ETL/ELT pipelines.
+
+• Familiarity with BI tools, dashboarding frameworks, or automated reporting factories (e.g., AWS QuickSight, Kibana, or custom visualization frameworks).
+
+• Thinking with a safety mindset and an interest in autonomous systems or robotics.
+
+• Ability to take ownership and enjoy working collaboratively to deliver dependable data solutions.
+
+• Experience with version control systems (e.g., Git) and modern software development workflows.
+
+Bonus Points:
+• Hands-on internship or project experience building automated data pipelines or managing cloud database infrastructure.
+
+• Familiarity with infrastructure-as-code or automated data integration frameworks.
+
+Internship Program Details:
+
+- Start Date: January 2027
+
+- Our internship program is 12-16 weeks; the end date is flexible based on individual needs.
+
+- Location: Mountain View, CA.
+
+- Housing: Interns are responsible for housing.
+
+What We Offer:
+
+- A fast paced environment where we work with talented, committed and supportive teammates.
+
+- Competitive pay.
+
+- Excellent medical, dental and vision benefits. 
+
+- A beautiful facility in Mountain View.
+
+- We love our dogs, so we are a dog friendly office!
+
+- Free catered lunch.
+
+The pay range listed below reflects the base salary in our SF/Silicon Valley location, across several internal levels. Actual starting pay will be based on job-related factors including: work location, experience, relevant training, education, skill level and performance during interview. Total compensation at Kodiak includes base pay, equity, bonus and a competitive benefits package
+
+California Pay Range
+
+$10,000 - $10,000 USD
+
+At Kodiak, we strive to build a diverse community working towards our common company goals in a safe and collaborative environment where harassment of any kind is strictly prohibited. Kodiak is committed to equal opportunity employment regardless of race, ethnicity, religion, gender identity, sexual orientation, age, disability, or veteran status, or any other basis protected by applicable law.
+
+In alignment with its business operations, Kodiak adheres to all relevant statutes, regulations, and administrative prerequisites. Accordingly, roles that carry more sensitive requirements may be limited to candidates that can satisfy additional scrutiny and eligibility for such positions may hinge on verification of a candidate’s residence, U.S. person status, and/or citizenship status. Should the position require, and Kodiak determines that a candidate’s residence, U.S. person status, and/or citizenship status necessitate an export license, bar the candidate from the position, or otherwise fall under national security-related restrictions, Kodiak will consider the candidate for alternative positions unaffected by such restrictions, under terms and conditions set forth at Kodiak’s sole discretion, or, as an alternative, opt not to proceed with the candidate’s application. If applicable, Kodiak may provide visa sponsorship for eligible candidates.
+
+We use a third-party AI tool (Endorsed) to assist in the initial screening of applications. As part of the evaluation process, we provide Endorsed with job requirements and candidate-submitted applications. Final hiring decisions are made by our human recruitment team, and no automated system makes the ultimate decision regarding hiring. Certain features of the platform may qualify it as an Automated Employment Decision Tool (AEDT) under applicable regulations. We began using Endorsed on January 1, 2026. You can review the independent bias audit report covering our use of Endorsed [here](https://endorsed.com/local-law-144). By submitting your application, you acknowledge that your application may be processed by AI systems as part of the screening and selection process. If you have any questions or would like to request a separate review of your application, please contact careers@kodiak.ai with "Separate Review Request" in the email subject line.
+
+Create a Job Alert
+
+Interested in building your career at Kodiak? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+Degree
+
+Select...
+
+Discipline
+
+Select...
+
+Add another
+
+LinkedIn Profile
+
+Website
+
+Will you now or in the future require sponsorship for employment in the US? *
+
+Select...
+
+U.S. Standard Demographic Questions
+
+We invite applicants to share their demographic background. If you choose to complete this survey, your responses may be used to identify areas of improvement in our hiring process.
+
+How would you describe your gender identity?
+
+Select...
+
+How would you describe your racial/ethnic background?
+
+Select...
+
+How would you describe your sexual orientation?
+
+Select...
+
+Do you identify as transgender?
+
+Select...
+
+Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning?
+
+Select...
+
+Are you a veteran or active member of the United States Armed Forces?
+
+Select...
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in Kodiak’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+Submit application

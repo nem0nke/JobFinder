@@ -1,0 +1,393 @@
+Software Developer Intern — DV Trading
+NYC
+https://job-boards.greenhouse.io/dvtrading/jobs/4733138005
+Posted: 2026-09-11
+
+page_title
+
+Software Developer Intern - Summer 2027 (DV Equities)
+
+New York
+
+Apply Now
+
+About Us:
+Founded 20 years ago and headquartered in Chicago, the DV Group of financial services firms has grown to more than 600 people operating throughout North America, Europe and Asia. Since spinning out of a large brokerage firm in 2016, DV Trading has rapidly scaled as an independent proprietary trading firm utilizing its own capital, trading strategies, and risk management methodologies to provide liquidity to worldwide financial markets and hedging opportunities to commodity producers and users. Now, DV group affiliates include two broker dealers, a cryptocurrency market making firm, and a bourgeoning investment adviser.
+
+Overview:
+We are seeking a highly motivated, quick-learning student developer to join our equities desk for the 2027 Summer Internship. You will gain hands-on experience developing components of our cutting-edge, low-latency trading platform. Working alongside experienced developers and traders, you'll contribute to real projects—whether it's optimizing exchange connectivity in C++ or building research pipelines in Python, depending on your primary skills and interests—while learning how technology drives competitive advantage in global financial markets.
+
+Responsibilities:
+
+- Based on your primary language, you will focus on either low-latency system components (C++) or data/backtesting tooling (Python), with opportunities to learn both over time
+
+- Assist in the design, development, and maintenance of low-latency trading system components using C++
+
+- Build tools and scripts in Python for data analysis, backtesting, and strategy research
+
+- Work alongside senior traders, quantitative researchers, and software developers to understand the full trading technology stack
+
+- Optimize and refactor existing code for performance and reliability
+
+- Participate in code reviews and team discussions, contributing fresh ideas and learning industry best practices
+
+- Further responsibilities may be driven by the individual’s interests and specific skills
+
+Requirements:
+
+- Currently pursuing a Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field
+
+- Expected graduation date: 2027 or 2028
+
+- Strong proficiency in either C++ or Python (with some exposure to the other language through coursework, personal projects, or prior internships)
+
+- Solid understanding of data structures, algorithms, and object-oriented design
+
+- Familiarity with Linux/Unix environments and basic networking concepts
+
+- Detail-oriented with a strong work ethic and eagerness to learn quickly
+
+- Genuine interest in algorithmic trading and financial technology
+
+- Ability to work collaboratively in a fast-paced, team-oriented environment
+
+- Prior internship or project experience in low-latency systems, trading, or large-scale data processing is a plus but not required
+
+Compensation: $50.00 per hour
+
+DV is not accepting unsolicited resumes from search firms. Only search firms with valid, written agreements with DV should submit resumes in response to DV’s posted positions. All resumes submitted by search firms to DV via e-mail, the Internet, personal delivery, facsimile, or any other method without a valid written agreement shall be deemed the sole property of DV, and no fee will be paid in the event the candidate is hired by DV. DV is proud to be an equal opportunity employer and committed to creating an inclusive environment for all employees.
+
+Create a Job Alert
+
+Interested in building your career at DV Trading? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline*
+
+Select...
+
+Start date month*
+
+Select...
+
+Start date year*
+
+End date month*
+
+Select...
+
+End date year*
+
+Add another
+
+LinkedIn Profile
+
+Undergrad Discipline(s) *
+
+Mathematics
+
+Statistics
+
+Applied Mathematics
+
+Pure Mathematics
+
+Computational Mathematics
+
+Computer Science
+
+Software Engineering
+
+Computer Engineering
+
+Data Science
+
+Artificial Intelligence
+
+Machine Learning
+
+Cybersecurity
+
+Information Technology
+
+Information Systems
+
+Human-Computer Interaction
+
+Electrical Engineering
+
+Mechanical Engineering
+
+Chemical Engineering
+
+Civil Engineering
+
+Aerospace Engineering
+
+Biomedical Engineering
+
+Industrial Engineering
+
+Systems Engineering
+
+Financial Engineering
+
+Quantitative Finance
+
+Operations Research
+
+Environmental Engineering
+
+Materials Science
+
+Nuclear Engineering
+
+Physics
+
+Applied Physics
+
+Theoretical Physics
+
+Astrophysics
+
+Chemistry
+
+Biochemistry
+
+Biology
+
+Molecular Biology
+
+Neuroscience
+
+Bioinformatics
+
+Genetics
+
+Economics
+
+Econometrics
+
+Finance
+
+Accounting
+
+Business Administration
+
+Management
+
+Entrepreneurship
+
+Marketing
+
+Supply Chain Management
+
+Operations Management
+
+Human Resources
+
+Organizational Behavior
+
+International Business
+
+Real Estate
+
+Insurance
+
+Actuarial Science
+
+Risk Management
+
+Banking
+
+Investment Management
+
+Political Science
+
+International Relations
+
+Public Policy
+
+Public Administration
+
+Law
+
+Philosophy
+
+Psychology
+
+Cognitive Science
+
+Sociology
+
+Anthropology
+
+History
+
+Geography
+
+English Literature
+
+Linguistics
+
+Communications
+
+Journalism
+
+Media Studies
+
+Education
+
+Architecture
+
+Urban Planning
+
+Environmental Science
+
+Agriculture
+
+Nutrition
+
+Other
+
+If you have multiple disciplines, please select all that apply.
+
+Please re-confirm the university you currently attend
+*
+
+Select...
+
+Do you have relevant internship experience at a proprietary trading firm?*
+
+Select...
+
+If yes, select your most recent proprietary trading firm experience
+
+Select...
+
+If other, please specify
+
+What country do you currently reside in?*
+
+Select...
+
+If applicable, which US state do you reside in?
+
+Select...
+
+Are you legally authorized to work in the country where this role is based?*
+
+Select...
+
+Will you now or in the future require employer sponsorship for work authorization in this country?*
+
+Select...
+
+If yes, please provide your current visa type and expiration date
+
+What are your preferred pronouns?*
+
+Select...
+
+How did you hear about DV Trading?*
+
+Select...
+
+If other, please specify how you heard about us
+
+Terms and Conditions*
+
+Select...
+
+I confirm that I have read, understood and agree to DV Trading's privacy policy and I consent to DV Trading collecting, using, disclosing and holding my personal information.
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in DV Trading’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+Submit application

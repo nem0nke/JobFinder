@@ -1,0 +1,80 @@
+Software Engineer Internship (Summer 2027) — Gusto, Inc.
+New York, NY - Hybrid; San Francisco, CA - Hybrid
+https://job-boards.greenhouse.io/gusto/jobs/8415853
+Posted: 2026-11-30
+
+About Gusto
+
+At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.
+
+All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy.
+
+AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.
+
+About the Role:
+
+Our Software Engineering internship is a 12 week hybrid summer experience focused on making a significant impact on our customers by being embedded directly into our engineering teams. Each intern is paired with a dedicated mentor and a team manager, providing guidance and support as they make immediate contributions to the team’s roadmap, directly advancing Gusto’s mission.
+
+You will be given opportunities to participate in different aspects of the software development life cycle such as influencing technical specs, discussing architecture, working with cross-functional partners, and designing tests while also exploring multiple areas of our tech stack.
+
+About the Team:
+
+Our engineers work on both customer-facing and internal employee products, developing features and iterating across our platform to bring delightful experiences to our customers, aiding them in driving their business to be successful. You’ll close your laptop at the end of every day knowing your work is making a difference for hundreds of thousands of small businesses and their employees.. If you’re ready to hone your Software Engineering skills while creating software with far-reaching effects on our modern economy, we’d love for you to join Gusto this summer!
+
+Here’s what you’ll do day-to-day:
+
+- Contribute to project success through technical designing, writing, testing, and shipping code within expected timeframes.
+
+- Learn coding and testing best practices while applying both to the work you do.
+
+- Leverage AI tools to accelerate your development workflow, evaluate alternative technical approaches, and build sound engineering judgment on when to rely on AI versus manual implementation.
+
+- Collaborate and pair with others on the team and cross-functionally including working with Product and Design teams to understand customer pain points, ideate on solutions, and execute plans.
+
+- Understand the world of Gusto, our customers, and why we do what we do
+
+Here’s what we're looking for (and we'll support you so you're great at it):
+
+- Students pursuing a BS and/or MS degree in Computer Science, Software Engineering, or a related technical field with an expected graduation date between May 2028 and December 2028.
+
+- Passion for creating memorable customer experiences, regardless of which part of the tech stack you work in.
+
+- Curiosity about using AI tools as a thought partner to gather context and speed up learning, paired with the self-awareness to verify outputs and flag areas where human review is needed.
+
+- Interest in technologies such as Ruby/Rails, Typescript/React, GraphQL, Python, Golang, Java, Javascript, Kotlin and/or Swift.
+
+- Appreciation for an iterative, test-driven, pair-programming, and code-review culture.
+
+- Drive to create well-structured and maintainable code that balances beauty and pragmatism.
+
+- U.S. work authorization is required. This role is not available for sponsorship.
+
+- This is a hybrid role and will require you to be in the office at least twice a week in our San Francisco or New York office.. Relocation assistance will be provided during your internship.
+
+Learn more about the Gusto Engineering Organization:
+
+- Our Engineering Culture and Values
+
+- How We Built a Service-Driven Team
+
+- Our Diversity Goals and Efforts
+
+Our cash compensation range for this role is $58.65/hr for undergraduate students and $64.42/hr for graduate students in San Francisco and New York City. Final offer amounts are determined by multiple factors including candidate experience and expertise and may vary from the amounts listed above.
+
+At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like "Head of X" instead of a rank word like "Director" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.
+
+Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.
+
+Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas. 
+
+When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.
+
+Reliable, consistent presence: We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.
+
+Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto. 
+
+Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out this form and a member of our team will get in touch with you.
+
+Gusto takes security and protection of your personal information very seriously. Please review our Fraudulent Activity Disclaimer.
+
+Personal information collected and processed as part of your Gusto application will be subject to Gusto's Applicant Privacy Notice.

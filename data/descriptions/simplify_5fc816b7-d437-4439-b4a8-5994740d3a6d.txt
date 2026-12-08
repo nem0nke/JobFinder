@@ -1,0 +1,54 @@
+Software Engineering Intern - Subscriptions Team — Smartsheet
+Bellevue, WA
+https://job-boards.greenhouse.io/smartsheetur/jobs/8457811
+Posted: 2026-12-07
+
+The Subscriptions team is at the heart of Smartsheet’s growth engine. We are responsible for the critical systems that are responsible for purchasing and managing a plan. Our mission is to build a seamless purchasing experience that supports millions of users and enables the business to rapidly evolve its product and AI offerings at scale.
+
+Internship Details
+
+- Location and schedule: This internship is based at our Bellevue, Washington, office. Interns work on-site three days a week and remotely two days a week.
+
+- Start date: The internship begins in May or June 2027.
+
+- Duration: The program runs for 12 weeks. 40 hours a week.
+
+- Compensation: The hourly rate for this internship is $40.00. $45.00 for Master's students. This rate is fixed.
+
+- Work authorization: Applicants must be legally authorized to work in the US on an ongoing basis. 
+
+- Summer availability: Interns are expected to be available for the full 12 weeks, so please plan any summer travel or time away accordingly.
+
+You Will:
+
+- Participate in design and development of scalable backend services (Java) to support global payment processing and complex licensing logic.
+
+- Work closely with Engineering leaders, Product Managers, and other team members to drive impact on high value projects while gaining mentorship in a growth mindset environment. 
+
+- Help integrate and maintain modern cloud infrastructure (AWS) and participate in all phases of quality assurance and defect resolution.
+
+- Learn to utilize AI tools to improve the speed and quality of routine engineering tasks, such as design, coding, code reviews and testing.
+
+- Learn and leverage cutting edge AI technologies to solve real problems with active agents that improve the customer experience and add meaningful value.
+
+- Some sample projects:
+
+- Working on enabling new features to monetize.
+
+- Making key plan data realtime and moving away from batch processing of data.
+
+You Have:
+
+- Working towards a degree in Computer Science or other closely related areas, and with good standing.
+
+- Critical thinking capabilities. You can solve complex problems and work with a team to break down tasks.
+
+- Experience with Infrastructure as Code (IaC). Familiarity with tools such as Terraform.
+
+- Strong Java and Python skills; comfortable working in data-heavy environments (Databricks, Delta tables, or equivalent.
+
+- Strong communication skills. Comfortable explaining complex problems to both technical and non-technical stakeholders.
+
+- Recent experience that demonstrates a passion to work with AI technologies. 
+
+- Must be legally eligible to work in the US on an ongoing basis.

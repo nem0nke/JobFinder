@@ -1,0 +1,75 @@
+Data AI Engineer Intern — EP Wealth Advisors
+Austin, TX • Torrance, CA
+https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply
+Posted: 2026-11-20
+
+EP Wealth Advisors (EPWA) is a wealth management advisory firm with over $49.1 billion as of June 30, 2026, serving predominately high net worth individuals. EPWA fosters an inclusive environment that offers opportunities for our associates to learn, grow and enhance their skills to take on new challenges to progress in their professional careers.
+
+
+Summer Internship Program Summary:
+EP Wealth’s Summer Internship Program is a hands-on experience designed to give students a meaningful look at the wealth management industry. Interns contribute to real work alongside our teams, learn from executive leadership, and take part in professional development opportunities that build skills and support their growth. This paid internship will run for 10 weeks, up to 32 hours per week, for Summer 2027.
+
+Application Deadline: The deadline to apply is December 31, 2026. Interviews will take place in January – those that get selected will receive an invitation from our team.
+
+Summary:
+The Data & AI Engineering Intern will help design and build practical solutions across enterprise data, generative AI, and automation. During this 10-week internship, the intern will own a focused engineering prototype from concept through demonstration, working with the Data & AI team to solve meaningful business problems in wealth management. We seek a curious, resourceful builder who enjoys experimenting, writing code, and delivering working software.
+
+Duties & Responsibilities :
+Design, develop, and demonstrate a working data or AI application addressing a defined business use case. 
+
+- 
+
+Build Python-based services, APIs, data integrations, or lightweight user interfaces as needed. 
+
+- 
+
+Test, document, and present results, including a final demo and maintainable code handoff. 
+
+- 
+
+Collaborate with engineers and business partners to translate requirements into iterative deliverables. 
+
+- 
+
+Prototype automated data-quality checks, anomaly detection, or operational workflow improvements. 
+
+- 
+
+Work with Snowflake and SQL to prepare, analyze, validate, or monitor data. 
+
+- 
+
+Explore LLMs, retrieval-augmented generation, and agentic workflows using approved tools and test data.
+
+Qualifications:
+- 
+
+Currently pursuing a degree in Computer Science, Software Engineering, Data Science, or a related technical field. 
+
+- 
+
+Hands-on programming experience with Python and SQL; familiarity with APIs, Git, or cloud data platforms is a plus. 
+
+- 
+
+Interest in generative AI, LLMs, automation, and building end-to-end prototypes; able to learn new tools independently. 
+
+- 
+
+Enrolled in a university program with general interest in Finance  
+
+- 
+
+Ability to work up to 32 hours on-site at the listed location   
+
+- 
+
+A strong desire to learn about the Financial Services Industry and grow your career within it  
+
+- 
+
+Excellent written and verbal and communication skills  
+
+- 
+
+Capable of performing in a fast-paced and changing environment

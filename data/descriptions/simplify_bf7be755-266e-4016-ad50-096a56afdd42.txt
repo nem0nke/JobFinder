@@ -1,0 +1,50 @@
+Data Engineer Intern — DraftKings
+Boston, MA
+https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464
+Posted: 2026-11-19
+
+At DraftKings, AI is becoming an integral part of both our present and future, powering how work gets done today, guiding smarter decisions, and sparking bold ideas. It’s transforming how we enhance customer experiences, streamline operations, and unlock new possibilities. Our teams are energized by innovation and readily embrace emerging technology. We’re not waiting for the future to arrive. We’re shaping it, one bold step at a time. To those who see AI as a driver of progress, come build the future together.
+
+The Crown Is Yours
+
+About the internship
+
+Join Data Engineering at DraftKings as an intern and help turn business data into reliable datasets that people can use. You will work with experienced engineers and business partners to understand questions, write SQL, improve existing data models and pipelines, and check that the results are correct.You'll gain hands-on exposure to cutting-edge tools and see your work drive innovation across DraftKings.
+
+What you will do
+
+- Write and update SQL queries to answer business questions and transform data.
+
+- Make scoped changes to existing data models and extract, transform and load (ETL) pipelines, with support from experienced engineers.
+
+- Validate your work using expected results, sample records and checks for missing, duplicated or inconsistent data.
+
+- Investigate unexpected results, explain what you found and ask for help when the cause or impact is unclear.
+
+- Work with engineers and business partners to clarify requirements and understand how the data will be used.
+
+- Participate in code reviews, respond to feedback and document changes so others can understand and maintain them.
+
+- Learn to use approved AI-assisted tools responsibly, checking their outputs and protecting sensitive information.
+
+- Complete an intern project and share your work and learnings with the team. 
+
+What you will bring
+
+- Currently pursuing a Bachelor’s degree in Computer Science or a related field (or equivalent experience, education, and training). 
+
+- Foundational SQL skills, including filtering, joins and aggregations, and the ability to explain what a query does.
+
+- An understanding of tables, keys and basic data relationships, with experience reading and modifying an existing query, model or data transformation.
+
+- A practical approach to checking results and working through a problem step by step.
+
+- Clear communication, willingness to ask questions and examples of learning from feedback.
+
+- Interest in understanding the business and the people who use your work.
+
+- Exposure to Python, Git, cloud data warehouses, or tools such as Snowflake, Databricks, dbt or AIrflow is a plus, but not required.
+
+Join Our Team
+
+We’re a publicly traded (NASDAQ: DKNG) technology company headquartered in Boston. As a regulated gaming company, you may be required to obtain a gaming license issued by the appropriate state agency as a condition of employment. Don’t worry, we’ll guide you through the process if this is relevant to your role.

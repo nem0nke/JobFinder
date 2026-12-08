@@ -1,0 +1,106 @@
+Software Engineering Intern — Overland AI
+Seattle, WA
+https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e
+Posted: 2026-10-29
+
+Internship - Software Engineering
+
+Internship - Software Engineering
+
+About Overland AI 
+
+Founded in 2022 and headquartered in Seattle, Washington, Overland AI is transforming land operations for modern defense. The company leverages over a decade of advanced research in robotics and machine learning, as well as a field-test forward ethos, to deliver combined capabilities for unit commanders. Our OverDrive autonomy stack enables ground vehicles to navigate and operate off-road in any terrain without GPS or direct operator control. Our intuitive OverWatch C2 interface provides commanders with precise coordination capabilities essential for mission success. 
+
+Overland AI has secured funding from prominent defense tech investors including 8VC and Point 72, and built trusted partnerships with DARPA, the U.S. Army, Marine Corps, and Special Operations Command. Backed by eight-figure contracts across the Department of Defense, we are strengthening national security by iterating closely with end users engaged in tactical operations. 
+
+Role Summary
+
+At Overland AI, we believe the hardest problems demand exceptional teams. We're excited to offer software engineering internship opportunities for the Summer of 2027. As an intern, you will tackle real, open-ended problems that directly contribute to our mission of building autonomous systems for the most challenging environments. Working closely with a mentor and our engineering team, you will apply your knowledge and grow your skills through high-impact projects.
+
+You must be ready to stay focused, move fast, self-direct, and learn on the fly. Software internships are available across the company within different teams such as Mission Autonomy, Perception & Machine Learning, Platforms, Behaviors and Planning, C2 and Interfaces.
+
+Please note: these roles require you to work onsite at our Seattle location.
+
+Minimum Qualifications
+
+- Pursuing a Bachelor's or Master's degree in computer science, computer engineering, electrical engineering, robotics, or a similar STEM field
+
+- Project-level experience with Python, C++, or Rust
+
+- Exceptional command of engineering fundamentals
+
+- Hands-on engineering experience through internships, personal projects, work, or teams
+
+- Ability to manage a complex technical project and take it through execution
+
+- Ability to learn and apply state-of-the-art techniques to technical projects
+
+- Excellent written and verbal communication
+
+- Able to work full-time, onsite for a minimum of 10–14 consecutive weeks 
+
+Various Teams:
+
+Mission Autonomy - Builds the core autonomous mission execution capabilities that enable ground vehicles to independently navigate, adapt, and complete objectives in complex off-road environments without direct operator control.
+
+Perception/ML - Develops the machine learning models and sensor processing pipelines that allow vehicles to understand and interpret terrain, obstacles, and their surroundings in real time.
+
+Platforms - Owns the foundational software infrastructure, developer tooling, and systems that power the OverDrive autonomy stack and enable other engineering teams to build and deploy reliably.
+
+Behaviors and Planning - Designs the decision-making and path planning algorithms that determine how vehicles navigate terrain, react to dynamic conditions, and execute tactical maneuvers.
+
+C2 and Interfaces - Creates the intuitive OverWatch command-and-control interface that gives operators and commanders real-time situational awareness and precise coordination of autonomous vehicles.
+
+Internship Term Windows
+
+Spring (January – April)
+
+- Application Window: May – July
+
+Summer (May – August)
+
+- Application Window: September – November
+
+Fall (September – December)
+
+- Application Window: January – March
+
+Benefits & Compensation 
+
+- Direct ownership and impact
+
+- Mentorship from industry-leading engineers 
+
+- Complimentary snacks & refreshments available on-site 
+
+- Company events with Leadership team 
+
+Pay Range(s)
+
+- Freshman/Sophomore: $28.00/hour
+
+- Junior/Senior: $33.00/hour
+
+- Completed Bachelor's: $35.00/hour
+
+- Completed Master's: $40.00/hour
+
+Your pay will be determined by academic level. You may also be eligible for relocation support.
+
+Overland AI is an Equal Opportunity Employer. We do not discriminate on the basis of race, color, religion, creed, sex, sexual orientation, gender identity or expression, national origin, age, marital status, disability, genetic information, protected veteran or military status, or any other status protected by applicable law. 
+
+This position may involve access to export-controlled technology. Employment is contingent on the ability to comply with U.S. export control laws. 
+
+Overland AI provides reasonable accommodations for qualified individuals with disabilities and disabled veterans during the application process. Please contact peopleops@overland.ai to request an accommodation. 
+
+Apply now
+
+Software Engineering
+
+Seattle, WA
+
+Share on:
+
+Apply now
+
+Terms of servicePrivacyCookiesPowered by Rippling

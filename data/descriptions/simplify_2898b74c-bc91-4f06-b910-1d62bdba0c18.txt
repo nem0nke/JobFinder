@@ -1,0 +1,96 @@
+Campus Undergraduate Summer Internship Program - Software Engineer 2027 - Enterprise Technology Services — American Express
+Sunnyvale, CA
+https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015722
+Posted: 2026-11-03
+
+Business Unit/Role Specific Information 
+
+The Enterprise Technology Services organization partners with every part of the American Express business to power the company’s growth and innovation with trust and efficiency, and drive competitive differentiation with speed. We support the delivery and operations of technology, digital, and data capabilities, platforms, and services globally. Specifically, our team is responsible for the company’s technology engineering, architecture, and infrastructure, providing 24x7 support to ensure an uninterrupted, high-quality experience for customers and colleagues. We also provide product management for core enterprise platforms, and lead technology risk and information security, enterprise data governance and platforms, digital product and design, and enterprise AI platforms on behalf of the company.
+
+At American Express, we empower future technologists to learn, innovate, and make an impact from day one. As a Software Engineer Intern, you’ll join a 10-week Summer Internship Program and contribute to real-world technology projects that support seamless customer and colleague experiences. You’ll build software, collaborate with Agile teams, and learn how products are designed, developed, tested, and delivered in a global enterprise environment. These skills will give you the tools to accelerate in your studies and future career! 
+
+Enterprise Technology Services teams build and operate technology that helps American Express deliver trusted, secure, and customer first products and services. Interns may be aligned to scrum teams across backend engineering, frontend engineering, cloud engineering, mobile, AI/machine learning, data oriented engineering, or full-stack product development. The role family is Software Engineering which means designing, coding, testing, and improving applications and services that help customers, colleagues, and partners get work done reliably and securely.
+
+Responsibilities & What Type of Work to Expect? 
+
+• Discover and apply new technologies to solve real-world business challenges. 
+
+• Contribute to an Agile scrum team by developing, testing, and improving software applications. 
+
+• Write clean, maintainable code; participate in code reviews; and create unit tests with coaching from experienced engineers. 
+
+• Explore and experiment with emerging AI-powered developer tools, automation capabilities, and machine learning concepts while learning how to build software responsibly, securely, and at enterprise scale. 
+
+• Partner with Product Managers, Senior Engineers, Quality Engineers, and Architects to understand requirements, prioritize features, and deliver value. 
+
+• Build confidence working across different parts of the technology stack, such as APIs, services, microservices, user interfaces, mobile experiences, cloud platforms, or data driven solutions. 
+
+• Participate in social events, community service opportunities, learning sessions, and collaborative initiatives with fellow interns.
+
+What You’ll Learn 
+
+• How software is built and delivered “the Amex Way,” including structured onboarding, developer bootcamp concepts, code quality, testing, and secure engineering practices. 
+
+• How Product, Engineering, Quality, Security, and business partners collaborate from idea to production. 
+
+• How to translate customer or business needs into technical solutions while balancing quality, resilience, usability, and risk. 
+
+• How to communicate progress, ask effective questions, and share technical work with both technical and non-technical partners. 
+
+• How to grow your career through mentorship, feedback, community, and continuous learning.
+
+Minimum Qualifications 
+
+• Currently enrolled in a full-time bachelor’s degree program 
+
+• Bachelor’s degree candidates with an expected graduation date between December 2027 and June 2028. 
+
+• Demonstrated experience through coursework, projects, research, or extracurricular activities using one or more programming languages such as Java, JavaScript, Python, C#, Go, Kotlin, or similar technologies. 
+
+• Foundational understanding of computer science concepts including data structures, algorithms, object-oriented programming, debugging, and problem solving. 
+
+• Interest in building software applications across web, mobile, backend, cloud, API, or full-stack environments. 
+
+• Familiarity with modern software development practices such as version control, testing, code reviews, Agile methodologies, and collaborative development workflows. 
+
+• Curiosity and enthusiasm for emerging technologies, including artificial intelligence (AI), machine learning, intelligent automation, and AI-powered developer tools. 
+
+• Strong communication, teamwork, and collaboration skills with the ability to learn quickly, seek feedback, and work effectively in a diverse and inclusive environment. 
+
+Preferred Qualifications 
+
+• A curious, collaborative problem solver who enjoys learning new technologies and applying them to practical challenges. 
+
+• Understanding and experience leveraging AI powered development tools, generative AI, intelligent automation, responsible AI, and machine learning fundamentals. 
+
+• Ability to collaborate with Product, Engineering, Quality, Security, and business partners from idea through delivery. 
+
+• Ability to translate customer or business needs into technical solutions while balancing quality, resilience, usability, and risk. 
+
+• Strong communication skills, including the ability to share progress, ask effective questions, and explain technical work to technical and non-technical partners. 
+
+• A student who has built and programmed software through academic, personal, internship, open-source, hackathon, or project-based experiences. 
+
+• Someone who communicates clearly, welcomes feedback, and brings an inclusive, customer first mindset to team environments.
+
+Technology Areas for Software Engineers 
+
+American Express Software Engineering Interns may be aligned to different technology teams based on business needs, project requirements, and individual strengths. Experience in one or more of the following areas is beneficial: 
+
+• Back-End Engineering: Java, Python, Golang, APIs, microservices, Big Data, or Data Engineering concepts. 
+
+• Front-End Engineering: JavaScript, React, TypeScript, REST APIs, accessibility, and user experience principles. 
+
+• Cloud Engineering: Java, Python, cloud-native development, microservices, CI/CD, containerization, and DevOps practices. 
+
+• Site Reliability Engineer: Knowledge of observability tools and methodologies, including experience with logging, monitoring, tracing, and performance analysis platforms 
+
+• AI & Machine Learning Engineering: Java, Python, machine learning fundamentals, AI powered development tools, agentic workflows, AI agents, data processing, automation, and responsible AI concepts. 
+
+• Mobile Engineering: Swift, Kotlin, API integration, mobile testing frameworks, mobile architecture, and UI/UX fundamentals. 
+
+• Core Skills Across All Areas: Strong problem-solving abilities, computer science fundamentals, communication and collaboration skills, experience working in team environments, and curiosity for emerging technologies including Artificial Intelligence and Generative AI.
+
+Our team reviews applications on a rolling basis. We appreciate your patience while we consider your application and will contact qualified candidates regarding next steps. 
+
+Employment eligibility to work with American Express in the United States is required as the company will not pursue visa sponsorship for these positions.

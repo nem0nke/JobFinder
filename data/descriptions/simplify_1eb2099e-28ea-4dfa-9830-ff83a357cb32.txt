@@ -1,0 +1,77 @@
+Software Architecture Intern — Ralliant
+Beaverton, OR
+https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150
+Posted: 2026-12-01
+
+Software Architecture Intern
+
+Location: Beaverton, Oregon
+
+Work Arrangement: Hybrid
+
+Internship Term: Summer 2027
+
+About the Role
+
+We are seeking a highly motivated Computer Science, Computer Engineering, or Software Engineering student for a Summer 2027 internship with the Platform Software Architecture team in Beaverton, Oregon. This is a hybrid position, combining on-site collaboration with remote flexibility.
+
+The Platform Software Architecture team is responsible for the software platform that powers Tektronix oscilloscopes, a large, modular C++ software platform. The team is redesigning major portions of this platform and is using agentic AI tools to develop and evaluate multiple re-implementation options before selecting a direction.
+
+In this role, you will work alongside experienced software architects to analyze existing modules, use AI-assisted tools to prototype alternative designs, and evaluate those designs against the current implementation. You will gain direct experience with how architectural decisions are made for production software and with applying AI as a disciplined engineering tool.
+
+What Success Looks Like
+
+- Learn a major block of our system well enough to describe its responsibilities, interfaces, dependencies, threading model, and performance constraints, and capture that understanding in a written spec.
+
+- Use agentic AI coding tools to explore multiple re-implementation options for that block, steering the AI with clear specs, constraints, and acceptance criteria rather than ad-hoc prompts.
+
+- Build the evidence to compare options: characterization tests that pin down existing behavior, unit and integration tests, and benchmarks for throughput, latency, and memory.
+
+- Critically review AI-generated designs and code. Find the flaws, verify the claims, and know when the AI is confidently wrong.
+
+- Evaluate trade-offs between options (performance, testability, maintainability, coupling, and migration cost) and document them in architecture decision records the team can act on.
+
+- Turn the most promising option into a working prototype that runs against real oscilloscope data or hardware.
+
+- Capture what works and what doesn't in AI-assisted redesign (prompting patterns, spec structure, verification techniques) so the broader engineering organization can benefit.
+
+- Participate in design reviews and code reviews, and work within our team's Kanban flow.
+
+- Present your findings and recommendations to the architecture team and engineering stakeholders at the end of the internship.
+
+Required Qualifications
+
+- Currently pursuing a bachelor's or master's degree in Computer Science, Computer Engineering, or Software Engineering.
+
+- Solid programming experience in C++, including object-oriented design, through coursework or projects.
+
+- Completed coursework in data structures, algorithms, and software development fundamentals.
+
+- Genuine interest in software design: how systems are structured, why, and what makes one design better than another.
+
+- Strong analytical and problem-solving skills, with the curiosity to dig into unfamiliar code.
+
+- Clear written and verbal communication. Much of this role is explaining technical trade-offs to other engineers.
+
+Preferred Qualifications
+
+- Hands-on experience with agentic AI coding tools (e.g., Claude Code, Cursor, GitHub Copilot agent mode, or similar) beyond basic code completion.
+
+- Familiarity with modern C++ (C++17/20), design patterns, and interface/API design.
+
+- Exposure to multithreading and concurrency, performance profiling, or real-time / streaming data systems.
+
+- Experience with CMake, Git, debuggers, and unit testing frameworks (e.g., GoogleTest).
+
+- Exposure to Qt, embedded systems, or Linux/Windows application development.
+
+- Hands-on project experience through senior design, student clubs/teams, prior internships, or personal projects, especially projects where you made and defended design decisions.
+
+Why Join Tektronix?
+
+This internship puts you at the intersection of two things that will shape your career: software architecture and AI-driven engineering. You will work on industry-leading instrumentation products alongside experienced architects, get direct mentorship on how large systems are designed and evolved, and leave with real experience using AI to explore, build, and evaluate design alternatives on production software. Your work will directly inform how we build the next generation of electronic measurement technology.
+
+#LI-JW2
+
+
+

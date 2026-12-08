@@ -1,0 +1,73 @@
+Autonomy Engineering Intern - Summer 2027 — Oshkosh
+New Hudson, MI
+https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320
+Posted: 2026-09-14
+
+About Pratt Miller, an Oshkosh company
+
+Pratt Miller is a product development company in motorsports, defense, and mobility industries providing clients with product engineering and low-volume production solutions. Our range of research & development, engineering, prototype manufacturing, test & validation, and low-rate production capability help our customers bring their high-quality products to market faster.
+
+We are looking for an Autonomy Engineering intern to join our autonomy team in New Hudson, MI. You will be a full member of a small team, own real deliverables, and see your work run on real ground vehicles. You will get direct mentorship from the engineers you work alongside, and you will leave with experience across the full autonomy stack.
+
+Internship details: [Summer 2027, approximately 12 weeks, onsite in location]
+
+RESPONSIBILITIES:
+
+- Develop and test software across the autonomy stack for ground vehicles in localization, mapping, planning, or control.
+
+- Integrate sensors such as lidar, cameras, GPS, and IMU, and analyze the data to improve system performance.
+
+- Test your work in simulation and on vehicles, including occasional outdoor field testing.
+
+- Take part in sprint planning and team reviews, and present your progress to the engineering team.
+
+QUALIFICATIONS:
+
+At Pratt Miller, we believe diverse perspectives and backgrounds lead to better solutions. If you meet the required qualifications but not every preferred one, we still encourage you to apply.
+
+Required:
+
+- Currently pursuing a BS, MS, or PhD in Robotics, Computer Science, Electrical or Mechanical Engineering, or a related field. MS and PhD candidates are preferred.
+
+- Proficiency in C++.
+
+- Experience developing with ROS2 on Linux.
+
+- Hands-on experience building or significantly contributing to an autonomy or robotics project through research, coursework, competitions, or previous internships.
+
+- U.S. person status. This position requires access to information subject to U.S. export control regulations.
+
+Preferred:
+
+- Experience with ground robots or vehicles.
+
+- Exposure to more than one part of the autonomy stack, such as localization, mapping, planning, or control.
+
+- Experience with simulation tools such as Gazebo or Isaac Sim.
+
+- Python experience.
+
+HOW TO APPLY:
+
+Please include a cover letter with your application, no longer than one page. In it, describe one autonomy or robotics project you built or significantly contributed to, and answer these three questions:
+
+- What was the project, and what part of the autonomy stack did it cover?
+
+- What did you personally build or own? If it was a team project, tell us your specific role.
+
+- What is one technical decision you made, why did you make it, and what would you change now?
+
+Applications without a cover letter that answers these questions will not be considered.
+
+Pay Range: 
+$18.00 - $37.00
+
+The above pay range reflects the minimum and maximum target pay for the position across all U.S. locations. Within this range, individual pay is determined by various factors, including the scope and responsibilities of the role, the candidate's experience, education and skills, as well as the equity of pay among team members in similar positions. Beyond offering a competitive total rewards package, we prioritize a people-first culture and offer various opportunities to support team member growth and success.
+
+Oshkosh is committed to working with and offering reasonable accommodations to job applicants with disabilities. If you need assistance or an accommodation due to a disability for any part of the recruitment process, please contact our talent acquisition team by email corporatetalentacquisition@oshkoshcorp.com.
+
+Oshkosh Corporation is a merit-based Equal Opportunity Employer. Job opportunities are open for application to all qualified individuals and selection decisions are made without regard to race, color, religion, sex, national origin, age, disability, veteran status, or other protected characteristic. To the extent that information is provided or collected regarding categories as provided by law it will in no way affect the decision regarding an employment application.
+
+Oshkosh Corporation will not discharge or in any manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with Oshkosh Corporation's legal duty to furnish information.
+
+Certain positions with Oshkosh Corporation require access to controlled goods and technologies subject to the International Traffic in Arms Regulations or the Export Administration Regulations. Applicants for these positions may need to be "U.S. Persons," as defined in these regulations. Generally, a "U.S. Person" is a U.S. citizen, lawful permanent resident, or an individual who has been admitted as a refugee or granted asylum.

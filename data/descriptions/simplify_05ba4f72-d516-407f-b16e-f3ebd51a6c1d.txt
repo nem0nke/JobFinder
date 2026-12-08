@@ -1,0 +1,62 @@
+AWS Developer Intern — Signet Jewelers
+Dallas, TX
+https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1
+Posted: 2026-11-30
+
+We have many opportunities available on our other career site pages. Click here to link to our careers page!
+
+Signet Jewelers is the world's largest retailer of diamond jewelry, operating more than 2,800 stores worldwide under the iconic brands: Kay Jewelers, Zales, Jared, H.Samuel, Ernest Jones, Peoples, Banter by Piercing Pagoda, Rocksbox, JamesAllen.com and Diamonds Direct. We are a people-first company and this core value is at the heart of everything we do, from empowering our valued team members, to collaborating with our customers, to fostering the communities in which we live and serve. People – and the love their actions inspire – are what drive us. We’re not only proud of the love we inspire outside our walls, we’re especially proud of the diversity, inclusion and equity we’re inspiring inside. There are dynamic career paths awaiting you – rewarding opportunities to impact the lives of others and inspire love. Join us!
+
+AWS Developer Intern
+
+Responsibilities:
+
+- Develop integrations utilizing AWS services like Amazon Simple Notification Service (SNS), Amazon Simple Queue Service (SQS), and AWS Lambda, adhering to an asynchronous publish and subscribe model.
+
+- Implement established integration patterns.
+
+- Create and maintain event-driven solutions using Node.js.
+
+- Rigorously unit test all components developed.
+
+- Implement robust error handling and alerting in alignment with generalized development standards.
+
+- Troubleshoot and debug integration issues, implementing scalable solutions to enhance performance.
+
+- Implement data validation, transformation, and normalization processes to ensure conformity with the canonical data model and compatibility across integrated systems.
+
+Basic Qualifications:
+
+- Currently enrolled and pursuing a undergraduate degree in Computer Science, Computer Engineering, or a related field.
+
+- Anticipated graduation date: May 2027.
+
+- Development experience in building Java applications.
+
+- Proficiency in working within a team setting using agile methodologies.
+
+- Demonstrated diverse technical skills supporting the overall development lifecycle.
+
+- Strong background in math, science, or music.
+
+- Experience with Node.js or JavaScript
+
+- Familiarity with AWS services, especially SNS, SQS, and Lambda, is a plus.
+
+- Solid problem-solving skills and the ability to troubleshoot and debug integration issues.
+
+- Excellent communication and collaboration skills.
+
+- Eagerness to learn new technologies and pursue an AWS Developer Certification.
+
+Work Environment: 
+
+- Full-time summer hours (40 hours), start date May 2027. 
+
+- Part-time, year-round internship (20 hours/week)
+
+- Hybrid work environment, local to Dallas for summer 2027.
+
+The salary range for this opportunity is $18.00–$19.50/hour. Base pay offered may vary depending on geographic region, internal equity, job-related knowledge, skills, and experience, among other factors.
+
+ Signet Jewelers is an equal opportunity employer committed to promoting diversity of all levels of employees. Please know that while we appreciate every applicant's interest, we can only contact those selected for further consideration.

@@ -1,0 +1,326 @@
+Software Engineer Intern - Cybersecurity — Intuit
+Mountain View, CA
+https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616
+Posted: 2026-09-14
+
+Intuit®:-Careers-|-Benefits).-Pay-offered-is-based-on-factors-such-as-job-related-knowledge,-skills,-experience,-and-work-location.-To-drive-ongoing-fair-pay-for-employees,-Intuit-conducts-regular-comparisons-across-categories-of-ethnicity-and-gender. The-expected-base-pay-range-for-this-position-is: $35.50-$81.92 /hr.
+
+The-expected-base-pay-range-for-this-position-is:
+
+Mountain-View-$45.5---$82
+
+ custom_fields.testfooter-
+Intuit-provides-a-competitive-compensation-package-with-a-strong-pay-for-performance-rewards-approach.-This-position-may-be-eligible-for-a-cash-bonus,-equity-rewards-and-benefits,-in-accordance-with-our-applicable-plans-and-programs-(see-more-about-our-compensation-and-benefits-at-Intuit®:-Careers-|-Benefits).-Pay-offered-is-based-on-factors-such-as-job-related-knowledge,-skills,-experience,-and-work-location.-To-drive-ongoing-fair-pay-for-employees,-Intuit-conducts-regular-comparisons-across-categories-of-ethnicity-and-gender. The-expected-base-pay-range-for-this-position-is: $35.50-$81.92 /hr.
+ custom_fields.CareerTrack-Individual-Contributor custom_fields.recruiterid-nkaleem custom_fields.RecruiterURL-https://insight.app.intuit.com/profile/nkaleem custom_fields.salaryfooter-
+Intuit-provides-a-competitive-compensation-package-with-a-strong-pay-for-performance-rewards-approach.-This-position-may-be-eligible-for-a-cash-bonus,-equity-rewards-and-benefits,-in-accordance-with-our-applicable-plans-and-programs-(see-more-about-our-compensation-and-benefits-at-Intuit®:-Careers-|-Benefits).-Pay-offered-is-based-on-factors-such-as-job-related-knowledge,-skills,-experience,-and-work-location.-To-drive-ongoing-fair-pay-for-employees,-Intuit-conducts-regular-comparisons-across-categories-of-ethnicity-and-gender. The-expected-base-pay-range-for-this-position-is: $35.50-$81.92 /hr.
+
+The-expected-base-pay-range-for-this-position-is:
+
+Mountain-View-$45.5---$82
+
+ custom_fields.remote_status-Mountain-View,-CA custom_fields.testEducation-
+ - - 
+
+Design,-build,-and-test-features-across-front-end,-back-end,-or-full-stack-systems-that-support-Intuit's-cybersecurity-mission.
+Write-clean,-well-tested-code-and-participate-in-code-reviews-to-help-the-team-hold-a-high-bar.
+Use-AI-assisted-development-tools-(e.g.,-Claude,-Cursor,-Copilot)-to-accelerate-your-own-workflow,-and-share-what-you-learn-with-the-team.
+Debug-and-resolve-defects,-learning-to-trace-issues-across-the-stack.
+Partner-with-engineers,-security-specialists,-and-product-managers-to-turn-requirements-into-working-software.
+Support-the-deployment-and-ongoing-maintenance-of-features-you-help-ship.
+
+ custom_fields.recruiter87709-nkaleem custom_fields.LocationDisplay-Mountain-View,-California custom_fields.referencenumber-24119 custom_fields.DescriptionFIeld-To-qualify-for-US-internships,-you-must-be-currently-enrolled-in-a-degree-seeking-program-with-an-expected-graduation-date-after-the-internship/co-op-ends.-If-you-do-not-meet-this-requirement,-we-invite-you-to-explore-other-opportunities-available-on-our-careers-website.
+
+Intuit-internships-are-12-weeks-throughout-the-summer.-We-have-fixed-start-and-end-dates-that-are-designed-to-work-with-various-universities’-academic-calendars.
+
+Cohort-1:-Monday,-May-17---Friday,-August-6,-2027-(12-weeks)
+
+Cohort-2:-Monday,-June-14---Friday-September-3,-2027-(12-weeks)
+
+About-our-Emerging-Talent-Program: 
+Intuit-invests-in-Emerging-Talent-because-fresh-perspectives-strengthen-our-products-and-teams.-The-program-is-backed-by-a-culture-that-values-curiosity-and-collaboration,-and-you'll-be-supported-by-dedicated-managers-and-mentors-who-are-invested-in-your-growth.-As-an-intern-or-co-op,-you'll-work-on-meaningful-projects-with-business-impact,-many-centered-on-AI-and-emerging-technologies,-and-contribute-to-driving- decisions.-You'll-build-skills-through-function-specific-learning-opportunities,-connect-with-a-global-community-of-interns-and-co-ops-through-dedicated-programming-and-social-events,-and-get-exposure-to-senior-leadership-and-cross-functional-work-across-Intuit's-product-ecosystem.-Learn-more-about-our-Intern-and-Co-op-Program here.
+As-a-Software-Engineering-Intern-on-Intuit's-Cybersecurity-(CTREC)-team,-you'll-help-build-the-platforms,-tools,-and-services-that-protect-our-customers'-financial-data-across-TurboTax,-QuickBooks,-Credit-Karma,-and-Mailchimp.-Depending-on-your-team-placement,-you'll-work-on-areas-like-identity-and-authentication,-data-protection,-fraud-and-abuse-prevention,-secure-development-tooling,-or-threat-operations-—-writing-production-code-alongside-experienced-engineers-and-using-AI-tools-to-move-faster-and-think-bigger.-No-prior-security-domain-experience-is-required;-we'll-build-that-alongside-you.-We’re-cultivating-a-culture-that-values-innovators,-risk-takers,-and-imaginative-thinkers,-and-we-embrace-experimentation-and-rapid-prototyping-to-turn-ideas-into-real-impact.-Along-the-way,-you’ll-collaborate-with-peers-and-mentors,-gain-hands-on-experience-applying-best-practices-in-software-development,-and-build-the-skills-to-launch-a-rewarding-career-in-tech.
+
+Responsibilities
+
+ - - 
+
+Design,-build,-and-test-features-across-front-end,-back-end,-or-full-stack-systems-that-support-Intuit's-cybersecurity-mission.
+Write-clean,-well-tested-code-and-participate-in-code-reviews-to-help-the-team-hold-a-high-bar.
+Use-AI-assisted-development-tools-(e.g.,-Claude,-Cursor,-Copilot)-to-accelerate-your-own-workflow,-and-share-what-you-learn-with-the-team.
+Debug-and-resolve-defects,-learning-to-trace-issues-across-the-stack.
+Partner-with-engineers,-security-specialists,-and-product-managers-to-turn-requirements-into-working-software.
+Support-the-deployment-and-ongoing-maintenance-of-features-you-help-ship.
+
+Qualifications
+
+Current-enrollment-in-a-degree-seeking-program-(associate’s,-bachelor's,-master's,-MBA,-PhD,-or-the-equivalent)-with-an-expected-graduation-date-after-the-internship-ends
+Familiarity-with-AI-tools-and-a-curiosity-about-how-AI-can-be-applied-to-solve-real-world-problems
+Must-be-legally-authorized-to-work-in-the-United-States-on-a-full-time-basis-for-the-duration-of-the-internship
+Ability-to-work-in-a-hybrid-environment-at-an-Intuit-office-location-determined-by-your-team-and-role-(Relocation-stipend-will-be-provided)
+Comfort-with-Git-based-workflows-and-code-review.
+Exposure-to-front-end-frameworks-(e.g.,-React)-and/or-cloud-platforms-(AWS-or-GCP)-is-a-plus,-depending-on-team-placement.
+Security-domain-knowledge-is-a-plus-but-not-required-—-we'll-build-that-as-part-of-the-internship.
+Familiarity-with-Agile-development-methodologies-and-the-software-development-lifecycle
+A-"self-starter"-attitude-with-the-ability-to-take-initiative-and-make-independent-decisions.
+Strong-problem-solving-skills-and-a-history-of-successfully-delivering-on-assigned-tasks.
+Desire-to-learn-and-grow-within-a-technical-environment.
+Excellent-verbal-and-written-communication-skills.
+
+Intuit-provides-a-competitive-compensation-package-with-a-strong-pay-for-performance-rewards-approach.-This-position-may-be-eligible-for-a-cash-bonus,-equity-rewards-and-benefits,-in-accordance-with-our-applicable-plans-and-programs-(see-more-about-our-compensation-and-benefits-at-Intuit®:-Careers-|-Benefits).-Pay-offered-is-based-on-factors-such-as-job-related-knowledge,-skills,-experience,-and-work-location.-To-drive-ongoing-fair-pay-for-employees,-Intuit-conducts-regular-comparisons-across-categories-of-ethnicity-and-gender. The-expected-base-pay-range-for-this-position-is: $35.50-$81.92 /hr.
+
+The-expected-base-pay-range-for-this-position-is:
+
+Mountain-View-$45.5---$82
+
+ custom_fields.IsPrimaryLocRemote-Hybrid custom_fields.testQualifications-
+
+Current-enrollment-in-a-degree-seeking-program-(associate’s,-bachelor's,-master's,-MBA,-PhD,-or-the-equivalent)-with-an-expected-graduation-date-after-the-internship-ends
+Familiarity-with-AI-tools-and-a-curiosity-about-how-AI-can-be-applied-to-solve-real-world-problems
+Must-be-legally-authorized-to-work-in-the-United-States-on-a-full-time-basis-for-the-duration-of-the-internship
+Ability-to-work-in-a-hybrid-environment-at-an-Intuit-office-location-determined-by-your-team-and-role-(Relocation-stipend-will-be-provided)
+Comfort-with-Git-based-workflows-and-code-review.
+Exposure-to-front-end-frameworks-(e.g.,-React)-and/or-cloud-platforms-(AWS-or-GCP)-is-a-plus,-depending-on-team-placement.
+Security-domain-knowledge-is-a-plus-but-not-required-—-we'll-build-that-as-part-of-the-internship.
+Familiarity-with-Agile-development-methodologies-and-the-software-development-lifecycle
+A-"self-starter"-attitude-with-the-ability-to-take-initiative-and-make-independent-decisions.
+Strong-problem-solving-skills-and-a-history-of-successfully-delivering-on-assigned-tasks.
+Desire-to-learn-and-grow-within-a-technical-environment.
+Excellent-verbal-and-written-communication-skills.
+
+ custom_fields.TestLocationDisplay1-Mountain-View---California custom_fields.ExternalReferenceCodeFacet-24119 custom_fields.university_recruiting_job_type-Internship">
+
+ Summer 2027: Software Engineering Intern - Cybersecurity at Intuit
+
+ Skip to main content
+
+- 
+
+- 
+
+- 
+
+- 
+
+- Job Alerts
+
+- 
+
+ 0 Saved Jobs
+
+ Careers
+
+- 
+
+ Job Categories 
+
+ Back
+ 
+Job Categories
+
+Build your career at Intuit
+
+- Customer Experience
+
+- Data
+
+- Marketing
+
+- Product Management
+
+- Sales
+
+- Software Engineering
+
+- Tax & Bookkeeping
+
+Search and apply
+
+- Hiring Process
+
+- Administration
+
+- Communications
+
+- Corporate Strategy & Development
+
+- Customer Success 
+
+- Design & User Experience
+
+- Executive
+
+- Finance
+
+- Human Resources
+
+- Information Technology
+
+- Legal, Compliance, & Policy
+
+- Program Management & Business Operations
+
+- Real Estate & Workplace Services
+
+- Security, Risk & Fraud
+
+- Tax & Bookkeeping
+
+- 
+
+ Programs
+
+- Back
+
+Programs
+
+- Internships
+
+- Entry-Level Careers
+
+- Intuit Careers Pathways
+
+- 
+
+ Locations
+
+ Back
+ 
+Locations
+
+United States
+
+- Atlanta
+
+- New York
+
+International
+
+- Australia
+
+- Canada
+
+- India
+
+- Israel
+
+- United Kingdom
+
+- 
+
+ Intuit Life
+
+- Back
+
+Intuit Life
+
+- Working at Intuit
+
+- Diversity & Inclusion
+
+- Benefits
+
+- Hybrid Work
+
+- Stories & News
+
+- 
+
+ Technology
+
+- 
+
+- Job Alerts
+
+- 
+
+ 0 Saved Jobs
+
+- 
+
+- 
+
+- 
+
+- 
+
+ Job Search
+
+ Search Jobs by Keyword
+
+ Location
+
+ Search Jobs
+
+Summer 2027: Software Engineering Intern - Cybersecurity
+
+ Category Security, Risk & Fraud, Internship
+
+ Location
+Mountain View, California 
+ 
+ Job ID 24119 
+
+ Apply Now
+
+ Share Job
+ Save JobSaved Job
+
+Company Overview
+
+Intuit is the global financial technology platform that powers prosperity for the people and communities we serve. With tens of millions of customers worldwide using products such as TurboTax, Credit Karma, QuickBooks, and Mailchimp, we believe that everyone should have the opportunity to prosper. We never stop working to find new, innovative ways to make that possible.
+
+Job Overview
+
+To qualify for US internships, you must be currently enrolled in a degree-seeking program with an expected graduation date after the internship/co-op ends. If you do not meet this requirement, we invite you to explore other opportunities available on our careers website.
+
+Intuit internships are 12 weeks throughout the summer. We have fixed start and end dates that are designed to work with various universities’ academic calendars.
+
+- 
+Cohort 1: Monday, May 17 - Friday, August 6, 2027 (12 weeks)
+
+- 
+Cohort 2: Monday, June 14 - Friday September 3, 2027 (12 weeks)
+
+About our Emerging Talent Program: 
+
+Intuit invests in Emerging Talent because fresh perspectives strengthen our products and teams. The program is backed by a culture that values curiosity and collaboration, and you'll be supported by dedicated managers and mentors who are invested in your growth. As an intern or co-op, you'll work on meaningful projects with business impact, many centered on AI and emerging technologies, and contribute to driving decisions. You'll build skills through function-specific learning opportunities, connect with a global community of interns and co-ops through dedicated programming and social events, and get exposure to senior leadership and cross-functional work across Intuit's product ecosystem. Learn more about our Intern and Co-op Program here.
+
+As a Software Engineering Intern on Intuit's Cybersecurity (CTREC) team, you'll help build the platforms, tools, and services that protect our customers' financial data across TurboTax, QuickBooks, Credit Karma, and Mailchimp. Depending on your team placement, you'll work on areas like identity and authentication, data protection, fraud and abuse prevention, secure development tooling, or threat operations — writing production code alongside experienced engineers and using AI tools to move faster and think bigger. No prior security domain experience is required; we'll build that alongside you. We’re cultivating a culture that values innovators, risk-takers, and imaginative thinkers, and we embrace experimentation and rapid prototyping to turn ideas into real impact. Along the way, you’ll collaborate with peers and mentors, gain hands-on experience applying best practices in software development, and build the skills to launch a rewarding career in tech.
+
+Responsibilities
+
+- Design, build, and test features across front-end, back-end, or full-stack systems that support Intuit's cybersecurity mission.
+
+- Write clean, well-tested code and participate in code reviews to help the team hold a high bar.
+
+- Use AI-assisted development tools (e.g., Claude, Cursor, Copilot) to accelerate your own workflow, and share what you learn with the team.
+
+- Debug and resolve defects, learning to trace issues across the stack.
+
+- Partner with engineers, security specialists, and product managers to turn requirements into working software.
+
+- Support the deployment and ongoing maintenance of features you help ship.
+
+Qualifications
+
+- Current enrollment in a degree-seeking program (associate’s, bachelor's, master's, MBA, PhD, or the equivalent) with an expected graduation date after the internship ends
+
+- Familiarity with AI tools and a curiosity about how AI can be applied to solve real-world problems
+
+- Must be legally authorized to work in the United States on a full-time basis for the duration of the internship
+
+- Ability to work in a hybrid environment at an Intuit office location determined by your team and role (Relocation stipend will be provided)
+
+- Comfort with Git-based workflows and code review.
+
+- Exposure to front-end frameworks (e.g., React) and/or cloud platforms (AWS or GCP) is a plus, depending on team placement.
+
+- Security domain knowledge is a plus but not required — we'll build that as part of the internship.
+
+- Familiarity with Agile development methodologies and the software development lifecycle
+
+- A "self-starter" attitude with the ability to take initiative and make independent decisions.
+
+- Strong problem-solving skills and a history of successfully delivering on assigned tasks.
+
+- Des

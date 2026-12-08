@@ -1,0 +1,46 @@
+Robotics & Physical AI Intern — Exowatt
+Miami, FL
+https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c/apply
+Posted: 2026-11-17
+
+Exowatt is revolutionizing the energy landscape for the AI era with our groundbreaking P3 system that captures solar energy, stores it as heat, and generates electricity on demand. Founded in 2023 and backed by leading investors including Andreessen Horowitz, Sam Altman, and Felicis, we're committed to providing clean, modular, and scalable power that meets the rapidly growing demands of AI infrastructure. Our mission is to make sustainable renewable energy always available and almost free, enabling technological advancement while protecting our planet.
+We're looking for two Robotics & Physical AI Interns to join our Software team in Miami for the Spring 2027 term, January 12 to April 16, 2027. You'll work with the team building Exowatt's physical AI stack: robots, drones and AI agents that do real jobs on real energy sites, with Exowatt as the first customer.
+This isn't a sandbox. Last cohort's interns shipped drones, sensor hardware, CAD tools and agent platforms, and demoed them to the team every two weeks. You'll do the same, with AI tools as part of how you work every day.
+This role is in person at our Miami, FL office.
+
+
+What You'll Do:
+• Put robots to work. Get quadrupeds, drones and test rigs inspecting, scanning and measuring P3 hardware in the lab and in the field.
+• Give them a brain. Connect robots to vision models, LLMs and Exowatt's in-house agent stack so they can plan and act on their own.
+• Sim first, then real. Rehearse tasks in simulation (Isaac Sim, MuJoCo), then make them work on hardware and compare what the sim predicted with what happened.
+• Build the glue. Sensors, firmware, mounts you print or machine yourself, and the software that turns a robot run into data the engineering team uses.
+• Build with AI. Use AI coding agents (Claude Code, Codex, Cursor and our internal tools) daily to move fast, and help the rest of Exowatt learn to do the same.
+• Own a project. Write your own plan with your mentor, ship it, and demo the result to Software leadership in April.
+
+What You'll Bring:
+• Currently pursuing a degree in computer science, robotics, mechanical, electrical or computer engineering, or a related field.
+• Available to work on site in Miami, FL from January 12 to April 16, 2027.
+• Hands-on robotics experience: you've built, wired or programmed a robot that actually ran.
+• Comfort with both hardware and software: code (Python, C++ or similar) plus some CAD, electronics or fabrication.
+• You love AI. You already build with AI coding tools and have opinions about which ones work.
+• A builder's mindset: you ship rough versions early, break things, and fix them.
+
+Nice to Have:
+• FIRST Robotics Competition (FRC) experience is strongly encouraged. FTC, VEX or a college robotics team counts too. Tell us your team number.
+• ROS 2, WPILib, computer vision (OpenCV, YOLO), SLAM or path planning.
+• Drones (PX4/ArduPilot) or legged robots (e.g. Unitree).
+• 3D printing, PCB design, or machine shop experience.
+• Experience with simulation (Isaac Sim, MuJoCo, Gazebo) or training/finetuning models.
+• A side project you're proud of. Send us one link: a repo, a video, or a CAD model.
+• Interest in energy, solar or hardware at scale.
+
+How we Work:
+We’re a small team that builds a lot, and our interns ship real work.
+
+You’ll work with people across the company, from the manufacturing floor to finance and HR.
+
+We use AI agents across the company and build much of our own tooling for them.
+
+We build in-house when it beats buying.
+
+Changes are small and ship often.

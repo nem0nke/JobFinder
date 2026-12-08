@@ -1,0 +1,111 @@
+AI-Based Scale & Performance Test Automation Intern — Illumio
+Sunnyvale, California - HQ
+https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7
+Posted: 2026-11-24
+
+ONWARDS TOGETHER!
+
+Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud environments – stopping the spread of attacks before they become disasters.
+
+Recognized as a Leader in the Forrester Wave™ for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the infrastructure, systems, and organizations that keep the world running.
+
+
+THIS IS A 12 WEEK INTERNSHIP PROGRAM BEGINNING ON MAY 24TH 2027 OR JUNE 21ST 2027. 
+
+
+
+LOCATION: ONSITE AT HEADQUARTERS IN SUNNYVALE, CA
+
+
+
+OUR TEAM'S VISION:
+
+Illumio's Quality Engineering team builds and maintains the automation that validates the Policy Compute Engine (PCE) at scale — from individual REST API correctness to multi-thousand-rule policy regressions, RBAC enforcement, and traffic-simulation-driven load testing across large, distributed environments. Our framework drives real PCE clusters through thousands of generated test scenarios, simulates network traffic and VEN workloads at scale, and verifies that policy decisions, traffic reporting, and system performance all hold up under production-scale conditions.
+
+About the Role
+
+We're looking for an intern to help modernize how we approach scale and performance testing by applying AI-driven techniques to test analysis, generation, and infrastructure management. You'll work directly with our existing large-scale test suites and tooling, with the opportunity to materially improve both test quality and the efficiency of the infrastructure that runs it.
+
+
+
+
+
+YOUR IMPACT:
+
+ - Develop AI-driven automation to improve scale and performance testing across large-scale environments.
+
+ - Analyze existing test suites to identify coverage gaps, redundant tests, and opportunities for improvement, and implement additional scenarios to address those gaps.
+
+ - Explore the use of AI for intelligent test generation, execution, analysis, and optimization of scale-testing workflows.
+
+ - Design and implement automatic scaling of cloud test infrastructure based on workload and testing requirements, improving cloud resource utilization.
+
+ - Optimize infrastructure usage to reduce unnecessary cloud consumption and associated costs while maintaining the capacity required for scale and performance testing.
+
+ - Refactor and optimize existing test suites and automation to improve efficiency, maintainability, repeatability, and overall testing effectiveness.
+
+
+
+
+YOUR TOOLKIT:
+
+ - Currently pursuing a degree in Computer Science, Software Engineering, or a related field.
+
+ - Programming experience in Ruby, Python, or a similar language; comfort reading and modifying existing codebases.
+
+ - Familiarity with REST APIs and automated testing concepts (unit, integration, or end-to-end testing).
+
+ - Interest in applying AI/ML techniques (e.g., LLM-based tooling, test generation, anomaly detection) to real engineering problems.
+
+ - Exposure to cloud infrastructure (AWS, GCP, or similar) and infrastructure-as-code concepts is a plus.
+
+ - Strong analytical skills and comfort working with large, complex systems.
+
+ - Clear written communication and a collaborative approach to working with an established engineering team.
+
+Nice to Have
+
+ - Experience with load/performance testing tools (e.g., Gatling, JMeter, Locust).
+
+ - Familiarity with network security, policy-based access control, or firewall/segmentation concepts.
+
+ - Prior exposure to CI/CD pipelines and test infrastructure automation.
+
+
+
+
+EXTRA PERKS!
+
+To support you throughout your internship, Illumio interns can look forward to:
+
+ - Stipend: A stipend to help support you during your internship.
+
+ - Events & Experiences: Fun and meaningful events providing opportunities to connect with fellow Illumineers to build new skills and experience our culture.
+
+ - Giving Back: Opportunities to volunteer and make an impact in our community.
+
+ - Meals & Snacks: Stay fueled with a fully stocked office, snacks and beverages, plus catered lunch from local restaurants every day!
+   
+    
+
+#LI-PO1 #LI-ONSITE
+
+ 
+
+Candidates selected for an internship must have valid U.S. work authorization for the full duration of the internship. Illumio does not provide immigration sponsorship for internship positions; however, candidates who are independently eligible for employment authorization, including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered.
+
+ 
+
+Any required employment authorization must be in place before employment begins. If an intern is later considered for a full-time position, any need for future immigration sponsorship will be evaluated separately under Illumio’s immigration policy and the requirements of the position.
+
+Our Commitment
+
+
+
+Illumio believes that an environment of unique backgrounds, experiences, viewpoints, and individual contributions creates a culture of belonging, drives our future, and makes us stronger together in support of our customers and their success.
+
+
+
+All official job offers from our company are extended directly by our recruitment team and will be sent through an official E-Signature document for your review and signature. Please be aware that we do not ask for any personal information in the process of extending offers of employment, such as financial details or social security numbers. Upon acceptance of any offer, we will request such information as part of the onboarding process prior to or on your first day of employment, and only after completing a background check through an authorized third-party vendor. If you receive any communication asking for personal details outside of these processes, please contact us immediately to verify the authenticity of the request. Your security is important to us, and we are committed to a safe and transparent hiring experience.
+
+For roles in San Francisco and Los Angeles: Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Illumio will consider for employment qualified applicants with arrest and conviction records.

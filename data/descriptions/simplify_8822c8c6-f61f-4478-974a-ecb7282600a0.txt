@@ -1,0 +1,163 @@
+Software Engineer Intern - CIS — ByteDance
+San Jose, CA
+https://jobs.bytedance.com/en/position/7713877957139810613/detail
+Posted: 2026-12-01
+
+Software Engineer - Intern (CIS) - 2027 Start
+
+Life at ByteDance
+
+Our CultureOur Philosophy
+
+Teams
+
+Advertising & SalesCorporate FunctionsDesignE-CommerceGlobal OperationsMarketing & CommunicationsProductTechnology
+
+How We Hire
+
+Applying to ByteDanceInterview TipsFrequently Asked Questions
+
+Locations
+
+Early Careers
+
+Early Careers at ByteDanceAmericasAsia PacificEurope, the UK and the Middle EastGlobal Frontier Tech Recruitment ProgramPhD OpportunitiesFAQs
+
+Blog
+
+Jobs
+
+Apply
+
+EN日本語
+
+Join us as we work together to inspire creativity and enrich life around the globe.
+
+Life at ByteDance
+
+Early Careers
+AmericasAsia PacificEurope and Middle EastEarly Careers FAQ
+
+Teams
+TechnologyProductDesignMarketing & CommunicationsCorporate FunctionsGlobal OperationsAdvertising & Sales
+
+How We Hire
+FAQInterview Tips
+
+Locations
+
+Blog
+
+Legal
+Privacy PolicyCookie Policy
+
+Other Open Roles
+Careers @ TikTokCareers in China
+
+Privacy Policy © 2012-2025 ByteDance
+
+Software Engineer - Intern (CIS) - 2027 Start
+
+Location:
+
+San Jose
+
+Team:
+
+Backend
+
+Employment Type:
+
+Intern
+
+Job Code:
+
+A128392
+
+Apply to this job
+
+Share this listing:
+
+Responsibilities
+
+The Corporate Information System (CIS) department plans and develops ByteDance's internal enterprise systems, tools, and AI-driven applications. We serve employees and business units worldwide across domains including workplace productivity, HR, finance, legal, procurement, approvals, and workplace services.
+
+We are working to change how the organization operates, adding AI capabilities to our system tools and building an enterprise-grade agent ecosystem that turns systems into intelligent assistants for global teams. By investing deeply in enterprise context, we enable intelligent upgrades and process reengineering across business workflows, while continually strengthening governance in security, privacy, and compliance.
+
+We also lead ByteDance's AI transformation, building the environments and agent tooling behind it, along with the organizational change that real adoption demands. You will have a rare vantage point on how AI rebuilds the productivity of one of the world's largest technology companies, and you will build the products behind that change.
+
+Program Intern (Conversion-Oriented): for graduating students who are looking for full-time conversion as the primary objective.
+
+The CIS Knowledge Bank team builds Prism and OneContext, the knowledge and context infrastructure that helps ByteDance business agents access reliable, fresh, and permission-aware enterprise context.
+We work on Personal Profile, Personal Knowledge Bank, and Group Knowledge Bank. The team turns documents, meetings, messages, business systems, and user feedback into structured, searchable, and continuously improving knowledge. Our systems support Lark document ingestion, knowledge extraction, retrieval, permission enforcement, evaluation, and agent workflows for scenarios such as PMO weekly reports, business Q&A, and enterprise AI assistants.
+
+We are looking for talented individuals to join us for an internship. Our internship program offers students hands-on experience, industry exposure, and opportunities to apply their knowledge to real-world challenges while building a strong foundation for personal and professional growth.
+Interns will gain practical experience, explore potential career paths, and participate in social events, learning programs, and development workshops alongside industry professionals.
+Candidates may apply to a maximum of two positions across Our Company and its affiliates globally. Applications will be considered in the order they are submitted.
+Applications are reviewed on a rolling basis, so we encourage you to apply early. Please clearly state your availability in your resume, including your start and end dates.
+
+Online Assessment
+Candidates who pass resume screening will be invited to participate in Our Company's technical online assessment.
+
+Responsibilities
+- Build and improve backend services for Prism and OneContext, supporting knowledge ingestion, extraction, indexing, retrieval, and updates.
+- Develop workflows that organize Lark documents, meeting notes, messages, and business information into structured Knowledge Bank topics, preserving source provenance and enforcing access controls.
+- Improve retrieval quality for retrieval-augmented generation (RAG) and AI agent workflows by developing evaluation pipelines, tracking retrieval recall and feature adoption, processing user feedback, and improving service observability.
+- Develop internal tools, command-line interfaces (CLIs), Model Context Protocol (MCP) interfaces, and service APIs that enable users and AI agents to query, import, and maintain knowledge securely and efficiently.
+- Collaborate with product managers and engineers to translate business use cases into reusable Knowledge Bank features and workflows.
+
+Qualifications
+
+Minimum Qualifications
+- Currently pursuing an undergraduate degree in Computer Science, Computer Engineering, Software Engineering, or a related technical discipline.
+- Available to commit to a full-time internship for at least 12 weeks.
+- Understanding of computer science fundamentals, including data structures, algorithms, operating systems, databases, and basic distributed systems concepts.
+- Ability to write, test, and debug code in at least one general-purpose programming language, such as Go, Python, TypeScript, Java, or C++.
+- Ability to clarify product requirements, break down engineering problems into actionable tasks, and communicate technical ideas clearly with cross-functional partners.
+
+Preferred Qualifications
+- Currently pursuing a Master's degree in Computer Science, Computer Engineering, Software Engineering, or a related technical discipline.
+- Interest in developing reliable backend systems for large language model (LLM) applications, retrieval-augmented generation (RAG), information retrieval, data pipelines, or AI agent platforms.
+- Hands-on experience with evaluation, monitoring, experimentation, or feedback-loop infrastructure for AI applications, gained through coursework, personal projects, research, or internships.
+- Hands-on experience with developer tools, command-line interfaces (CLIs), Model Context Protocol (MCP) tools, workflow automation, or AI agent frameworks.
+- Interest in enterprise AI and the ability to translate incomplete or unstructured real-world information into practical software functionality.
+
+Job Information
+
+【For Pay Transparency】Compensation Description (Hourly) - Campus Intern
+
+The hourly rate range for this position in the selected city is $45- $45. ​
+
+Benefits may vary depending on the nature of employment and the country work location. Interns have day one access to health insurance, life insurance, wellbeing benefits and more. Interns also receive 10 paid holidays per year and paid sick time (56 hours if hired in first half of year, 40 if hired in second half of year). Interns who are not working 100% remote may also be eligible for housing allowance.​
+
+The Company reserves the right to modify or change these benefits programs at any time, with or without notice.​
+
+For Los Angeles County (unincorporated) Candidates:​
+
+Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:​
+
+1. Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;​
+
+2. Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and​
+
+3. Exercising sound judgment.​
+
+About Us
+
+Founded in 2012, ByteDance's mission is to inspire creativity and enrich life. With a suite of more than a dozen products, including TikTok, Lemon8, CapCut and Pico as well as platforms specific to the China market, including Toutiao, Douyin, and Xigua, ByteDance has made it easier and more fun for people to connect with, consume, and create content.​
+
+Why Join ByteDance
+
+Inspiring creativity is at the core of ByteDance's mission. Our innovative products are built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and enrich life - a mission we work towards every day.​
+
+As ByteDancers, we strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our Company, and our users. When we create and grow together, the possibilities are limitless. Join us.​
+
+Diversity & Inclusion​
+
+ByteDance is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At ByteDance, our mission is to inspire creativity and enrich life. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.​
+
+Reasonable Accommodation
+
+ByteDance is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/RA-request​
+
+Apply to this job

@@ -1,0 +1,240 @@
+Data Science Intern - Strategy, Execution, & Analytics - Platform — Coinbase
+SF
+https://boards.greenhouse.io/embed/job_app?token=8175462
+Posted: 2026-09-09
+
+Job Application for Data Science Intern at Coinbase
+
+Back to jobs
+
+Data Science Intern
+
+Hybrid - New York, NY
+
+Apply
+
+Ready to do the most impactful work of your career? At Coinbase, we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for "good enough," you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.” Learn more about working at Coinbase.
+
+This is a 12-week internship during summer 2027.
+
+As a Data Science Intern on the Strategy, Execution, & Analytics team within the Platform group, you'll partner with product and engineering teams to turn data into decisions that drive real business impact. This team builds analytics models and systems that scale insights across Coinbase and directly into the product. You'll collaborate with senior data scientists and business partners to design experiments, build models, and deliver data-driven recommendations that shape how millions of customers experience crypto. You will gain hands-on experience at a publicly traded crypto-native company, with mentorship from senior data scientists and direct exposure to how data shapes the company.
+
+What you'll do:
+
+- Collaborate with product teams to create analyses and build models that drive measurable business outcomes.
+
+- Support the design and execution of experiments, including A/B tests and causal inference methods.
+
+- Build and maintain analytical datasets and pipelines that ensure data integrity and power your analyses and models.
+
+- Distill complex analyses into clear, actionable insights through data-driven storytelling for technical and non-technical audiences.
+
+- Partner with senior team members on analytical deep dives to diagnose and address complex business problems.
+
+Required Skills and Experience:
+
+- Coursework or project experience in statistical modeling, data analysis, or a related quantitative field (e.g., mathematics, economics, physics, computer science).
+
+- Familiarity with SQL for data analysis and Python for programming or modeling.
+
+- Demonstrated interest in experimentation (A/B testing), causal inference, or machine learning through coursework or projects.
+
+- Currently pursuing a BA/BS or graduate degree in a quantitative discipline (e.g., Math, Statistics, Physics, Computer Science, Economics) or equivalent experience.
+
+- Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.
+
+Req ID: P78149
+
+#LI-Hybrid
+
+Pay Transparency Notice: Depending on your work location, the target hourly rate for this position can range as detailed below.
+
+Hourly Rate:
+
+$50 - $50 USD
+
+- Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.
+
+- Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.
+
+- US Applicants: View Employee Rights, Know Your Rights, and E-Verify Notice of Participation.
+
+- Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial.
+
+- Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice. US applicants: By submitting your application, you agree to Arbitration of Disputes.
+
+Apply for this job
+
+*
+
+indicates a required field
+
+First Name*
+
+Last Name*
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Employment
+
+Company name*
+
+Title*
+
+Start date month*
+
+Select...
+
+Start date year*
+
+End date month*
+
+Select...
+
+End date year*
+
+Current role
+
+Add another
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline*
+
+Select...
+
+Add another
+
+Linkedin Profile URL*
+
+I am available to begin a potential full-time role before September 2028.*
+
+Select...
+
+Are you at least 18 years of age?*
+
+Select...
+
+Have you previously been employed by Coinbase in any capacity?*
+
+Select...
+
+How did you hear about this job?*
+
+Select...
+
+Please confirm receipt of the above linked Global Data Privacy Notice and US Arbitration Agreement.*
+
+Select...
+
+I understand that Coinbase may use AI tools to assist in the application and interview process. 
+*
+
+Select...
+
+Which of the following best describes how you use AI tools today?*
+
+Select...
+
+Are you legally authorized to work in the country where this position is located?*
+
+Select...
+
+Will you require sponsorship for employment visa status now or in the future?*
+
+Select...
+
+Are you a current government official or were you a government official in the last five years (e.g., employee of a government agency or a government owned/controlled company, holder of public office or a civil service position)?*
+
+Select...
+
+Are you a close relative of a government official (i.e., child/step-child, spouse/partner, parent/guardian, aunt/uncle, first cousin, in-law)?*
+
+Select...
+
+To your knowledge, do you or a close relative currently hold a role, have a significant financial interest in, or maintain a close personal relationship with a senior leader at a company connected to Coinbase that could create an actual or perceived conflict of interest?*
+
+Select...
+
+To your knowledge, were you referred to this position by a senior leader or decision‑maker at a current or prospective institutional client, business partner, or vendor of Coinbase?*
+
+Select...
+
+(Note: Personal use of the Coinbase or Base app as a regular retail customer does not qualify as a client relationship for this question) 
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in Coinbase’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+
+Veteran Status
+
+Select...
+
+Submit application

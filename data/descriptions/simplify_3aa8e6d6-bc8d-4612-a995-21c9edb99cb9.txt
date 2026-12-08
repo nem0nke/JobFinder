@@ -1,0 +1,115 @@
+Middleware Software Intern — Figure
+San Jose, CA
+https://job-boards.greenhouse.io/figureai/jobs/4605724006
+Posted: 2026-10-07
+
+Job Application for Middleware Intern [Winter 2027] at Figure
+
+Back to jobs
+
+Middleware Intern [Winter 2027]
+
+San Jose, CA
+
+Apply
+
+Figure is an AI robotics company developing autonomous general-purpose humanoid robots. The goal of the company is to ship humanoid robots with human level intelligence. Its robots are engineered to perform a variety of tasks in the home and commercial markets. Figure is headquartered in San Jose, CA.
+
+The Middleware team builds the frameworks and infrastructure that every piece of software on the robot runs on: the messaging layer, the service lifecycle, and the tooling that keeps our entire fleet reliable and observable through every operation. Code written here runs on every robot we ship.
+
+We are looking for a Software Engineering Intern to help us rebuild the core services that start, supervise, and monitor the robot's software modules, with real ownership of the design and the result deployed on hardware.
+
+Responsibilities:
+
+- 
+
+Build a system service that manages the lifecycle of the robot's software modules with a keen focus on reliability, efficiency, testability, and maintainability.
+
+- 
+
+Create fast, responsive C++ CLI/TUI tooling for operating that service.
+
+- 
+
+Build end-to-end tests covering the service and its tooling so they stay dependable across releases.
+
+- 
+
+Work from an existing high-level design with the Middleware team, and contribute to the detailed design, code review, and deployment of the result on real robots.
+
+Requirements:
+
+- Rising senior or recent graduate in Computer Science, Computer Engineering or a related field; must be graduating within one year[Internship length, e.g., minimum 10 weeks]
+
+- 
+
+Fluent with modern C++ (>20)
+
+- 
+
+Familiarity with Python.
+
+- 
+
+Deep understanding of Linux.
+
+- 
+
+Passion for developing well tested frameworks and infrastructure that just works day in and day out for years to come.
+
+Bonus Qualifications:
+
+- Experience working on embedded systems and timing sensitive environments.
+
+The US base pay range for this full-time position is $40.00 to $45.00 per hour.
+
+The pay offered for this position may vary based on several individual factors, including job-related knowledge, skills, and experience. The total compensation package may also include additional components/benefits depending on the specific role. This information will be shared if an employment offer is extended.
+
+Create a Job Alert
+
+Interested in building your career at Figure? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+LinkedIn Profile
+
+Website
+
+We use Greenhouse’s AI-powered Talent Matching tool to compare your application against our job requirements.
+
+Learn more
+
+Submit application

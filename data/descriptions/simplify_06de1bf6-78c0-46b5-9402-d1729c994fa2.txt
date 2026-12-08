@@ -1,0 +1,159 @@
+Digital Twin Developer Intern — TerraPower
+Bellevue, WA
+https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009
+Posted: 2026-12-04
+
+TerraPower is a nuclear technology company based in Bellevue, Washington. At its core, the company is working to raise living standards globally through a more affordable, secure and environmentally friendly form of nuclear energy along with innovations in medical isotopes to improve human health. In 2006, TerraPower originated with Bill Gates and a group of like-minded visionaries who evaluated the fundamental challenges to raising living standards around the world. They recognized energy access was crucial to the health and economic well-being of communities and decided that the private sector needed to take action and create energy sources that would advance global energy deployment. TerraPower’s mission is to be a world leader in new nuclear technologies, while developing innovators and future leaders in the nuclear field. As a result, the company’s activities in the fields of nuclear energy and related sciences are yielding significant innovations in the safety and economics of nuclear power, hybrid energy and medical applications – all for significant human health benefits.
+
+TerraPower is seeking to hire highly motivated and forward-thinking professionals who are interested in focusing on advanced nuclear reactor research and development and influencing change within the nuclear power landscape and bringing forward the critical production of medical isotopes. TerraPower is an Equal Opportunity Employer. We do not discriminate in hiring on the basis of sex, gender identity, sexual orientation, race, color, religious creed, national origin, physical or mental disability, protected Veteran status, or any other characteristic protected by federal, state, or local law..
+
+Digital Twin Developer Intern 
+
+Overview
+The Digital Twin Developer Intern will play a key role in advancing the Natrium Reactor Design organization’s digital transformation by prototyping digital representations of the Natrium reactor that improve design insights, streamline Natrium Reactor Design operations, and enhance staff experience. This role is ideal for a technically curious intern who is eager to build real-world digital twin solutions using platforms such as NVIDIA Omniverse, Ansys Twin Builder and other applications/frameworks.
+
+Responsibilities will potentially include
+
+- Collaborate with Natrium Reactor Design stakeholders to understand business needs and translate them into digital twin-driven prototypes and solutions.
+
+- Develop modular digital twin solutions that support Natrium Reactor Design workflows, including policy validation and task automation.
+
+- Support the design, testing, and improvement of digital twin solutions that support project design efforts and compliance review.
+
+- Prototype pipeline solutions that reduce manual Natrium Reactor Design tasks such as model updates, project task updates, design review, etc.
+
+- Document technical designs, workflows, and models to ensure smooth handoff and continued development by Natrium Reactor Design and IT teams.
+
+Required Skills & Qualifications
+
+- Pursuing a degree in Engineering, Computer Science, or a related technical field. Students in final year of school will get preference in selection.
+
+- Preferred, an understanding at some level of thermal hydraulics or energy systems design, advanced modeling tools like CFD/FEA, controls systems or systems engineering.
+
+- Familiarity with building digital twin solutions, workflow orchestration, or multi-agent frameworks.
+
+- Strong programming skills in Python, React.js, cypher, NoSQL or a similar language.
+
+- Ability to communicate technical concepts clearly with non-technical stakeholders.
+
+- Curiosity, creativity, and a willingness to prototype rapidly.
+
+Preferred Qualifications
+
+- Preference for students in their final year of school.
+
+- Experience with digital twin systems including Omniverse and Twin Builder.
+
+- Exposure to reactor design systems and user experience tools (helpful but not required).
+
+- Understanding of modeling engineering and evaluation.
+
+Business Impact
+
+This intern will contribute directly to Natrium Reactor Design’s mission of creating a more efficient, data-driven, and digital enabled organization. By presenting design with a variety of tools, improving access to information, and enabling design strategies, the intern’s work will help Natrium Reactor Design scale its capabilities and focus on high-value strategic initiatives.
+
+Job Functions 
+
+Job Functions are physical actions and/or working conditions associated with the position. These functions may also constitute essential functions for the job which the employee must be able to fulfill, with or without accommodation. Information provided below is to help describe the job so that the applicant has a reasonable understanding of the job duties/expectations. An applicant's ability to perform and/or tolerate these actions and conditions will be discussed and workplace accommodations may be made on a case-by-case basis following an individualized assessment of the applicant and other considerations, including but not limited to any governing safety standards.
+
+- Motor Abilities: Sitting and/or standing for extended periods, bending/stooping, grasping/gripping, fine motor control (hands)
+
+- Physical exertion and/or requirements: Minimal, with ability to safely lift up to 25 pounds
+
+- Repetitive work: Prolonged
+
+- Special Senses: Visual and audio focused work
+
+- Work Conditions: Stairs, typing/keyboard, standard and/or sitting working environment of >8 hrs./day
+
+- Travel required: 0-5%
+
+TerraPower’s technology is controlled for export by various agencies of the U.S. Government. TerraPower must evaluate applicants who are foreign nationals (other than asylees, refugees, or lawful permanent residents) in accordance with U.S. Government export control requirements. To facilitate TerraPower’s export control reviews, you will be asked as part of the application process to identify whether you are a U.S. Citizen or national, asylee, refugee, or lawful permanent resident of the United States. Government export authorization approval times vary. Based on the business needs for a particular position, TerraPower may not consider a foreign national from a country if it is impracticable to obtain timely Government export approval. 
+
+Job details
+
+Hourly rate range*
+
+Undergraduate: $23.15-$29.18
+
+Graduate: $39.07 - $40.22
+
+Job Type: Intern
+
+Benefits:
+
+- Competitive Compensation
+
+- Hourly pay rate
+
+- Weekly stipend for out of area Interns
+
+- Weekly commuter stipend for local area Interns
+
+- Paid Time Off (PTO)
+
+- Interns accrue 1 hour of PTO for every 30 hours worked
+
+- Holiday Schedule
+
+- Paid holidays commensurate with Internship period and TerraPower Holiday Schedule
+
+- Relocation Assistance for out of area Interns
+
+- **Intern pay rate will be commensurate with degree path and academic year completed at start of Internship.
+
+Internship Details: 
+
+Our internships typically run between 12 and 15 weeks, depending on your availability. Please see the details below for start dates and duration.
+
+Start Date
+
+End Date 12 Weeks
+
+End Date 13 Weeks
+
+End Date 14 Weeks
+
+End Date 15 Weeks
+
+10-May
+
+30-Jul
+
+6-Aug
+
+13-Aug
+
+20-Aug
+
+24-May
+
+13-Aug
+
+20-Aug
+
+27-Aug
+
+3-Sep
+
+7-Jun
+
+27-Aug
+
+3-Sep
+
+10-Sep
+
+17-Sep
+
+21-Jun
+
+10-Sep
+
+17-Sep
+
+24-Sep
+
+1-Oct
+
+Please visit www.terrapower.com to apply

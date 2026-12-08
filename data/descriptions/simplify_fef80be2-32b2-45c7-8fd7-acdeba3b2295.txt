@@ -1,0 +1,200 @@
+Software Developer Intern — Quantiq
+Austin, TX
+https://job-boards.greenhouse.io/quantiq/jobs/4287936009
+Posted: 2026-06-17
+
+Job Application for Software Developer Internship (Summer 2027) at Quantiq
+
+Back to jobs
+
+Software Developer Internship (Summer 2027)
+
+Austin, TX
+
+Apply
+
+Quantiq specializes in high frequency derivatives trading in the largest markets worldwide. Our approach is rigorous and pragmatic, driven by technological expertise and analytics informed by real-world experience. We value employees who love to learn and have the tenacity, curiosity and willpower to contribute to our continuing success.
+
+We are a small but passionate team, dedicated to enhancing and refining our tried and true methods as we commit to our ongoing growth and performance.
+
+Job Description:
+
+As a Software Developer Intern at Quantiq, you will work in our Austin office, both independently and collaboratively, to fuel the continuous advancement of our production trading environment. Your responsibilities will span a range of projects, involving topics such as network packet processing, messaging specifications, and financial data processing, among others. You will own each project you work on and deliver thoughtful and articulate insights with regular updates. If the following resonates with you, we would love to welcome you to our team.
+
+Job Responsibilities:
+
+- Maintain and enhance existing infrastructure and other software systems
+
+- Collaborate with the Operations and Technical teams to develop solutions to meet business needs
+
+- Evaluate the performance of existing systems and streamline technical operations
+
+- Write quality, highly performant code (C++ or Python)
+
+- Effectively monitor and communicate project releases across the organization
+
+- Perform deep dive analysis and debugging of new and existing code
+
+- Conduct comprehensive analysis and testing on extensive datasets
+
+- Other duties as assigned or needed
+
+Qualifications:
+
+- Adept in Python and/or C++
+
+- Familiar with networking protocols such as TCP/IP and UDP
+
+- Interest in writing highly performant code
+
+- Excellent communication skills within a collaborative environment
+
+- Expected graduation date between December 2027 and June 2028, with junior standing or higher
+
+- A degree in a field such as computer engineering, computer science, mathematics or a related field, is preferred
+
+Please Apply If:
+
+- You own your projects from beginning to end
+
+- You thrive without direct guidance and prefer autonomy
+
+- Speaking up and expressing your ideas comes naturally to you
+
+- You're ready to embrace discussions and constructive feedback
+
+- You go to bed thinking of ways to solve hard problems
+
+- You have an inquisitive nature, open mind, and passion for learning
+
+- You enjoy working through puzzles and solving math problems
+
+Please note: The use of AI tools during applications, assessments, and interviews is strictly prohibited. Quantiq utilizes various methods to determine candidate authenticity. Use of these tools at any time may result in the disqualification of your candidacy.
+
+Apply for this job
+
+*
+
+indicates a required field
+
+First Name*
+
+Last Name*
+
+Preferred First Name
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline*
+
+Select...
+
+Start date month*
+
+Select...
+
+Start date year*
+
+End date month*
+
+Select...
+
+End date year*
+
+Add another
+
+What are your preferred pronouns?*
+
+Select...
+
+LinkedIn Profile
+
+Website
+
+How did you hear about Quantiq?*
+
+Select...
+
+Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?*
+
+Select...
+
+Application Requirement: Write a program in C++ that takes in a file as input and reverses every line and puts it in a different file. Try to do this with as little memory footprint as possible and as fast as possible.
+
+Attach the file as a .txt below.*
+
+AttachAttach
+
+Dropbox
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+U.S. Standard Demographic Questions
+
+We invite applicants to share their demographic background. If you choose to complete this survey, your responses may be used to identify areas of improvement in our hiring process.
+
+How would you describe your gender identity?
+
+Select...
+
+How would you describe your racial/ethnic background?
+
+Select...
+
+How would you describe your sexual orientation?
+
+Select...
+
+Do you identify as transgender?
+
+Select...
+
+Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning?
+
+Select...
+
+Are you a veteran or active member of the United States Armed Forces?
+
+Select...
+
+Submit application

@@ -1,0 +1,96 @@
+Backend Engineer Intern — The New York Times
+NYC
+https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751973005
+Posted: 2026-11-06
+
+The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It’s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It’s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app destination. And it’s why our business strategy centers on making journalism so good that it’s worth paying for. 
+
+About Us 
+
+Every day, journalists at The New York Times report more than 200 stories from dozens of countries around the world on topics ranging from major international events to the best way to roast a chicken. Those stories are read, listened to, and watched by more than 100 million digital readers each month across our web and mobile products. 
+
+All engineers at The New York Times take great pride in building products that live up to the quality and reputation of our journalism. 
+
+About the Team 
+
+We are looking for backend engineers on a variety of teams to join our organization in impactful, hands-on roles. We value transparency and openness, diversity, learning, community, and continuous improvement. Check out some of our Times Open blog posts, written by engineers and other technical team members: on working remotely, on developing your career, and working with next gen technology. Come be a part of the digital revolution of a 175-year-old institution with a “mission worth believing in.” 
+
+About Our Summer Internships: 
+
+- The duration is 10 weeks long, starting on June 7, 2027. 
+
+- The rate of pay for this role is $40.00 per hour. 
+
+- Interns work 35 hours per week. 
+
+- This is a hybrid role based in New York City. 
+
+Responsibilities: 
+
+- Write high-quality code with best practices and design patterns in mind. 
+
+- Work with current technologies
+
+- Have empathy for existing solutions and issues. 
+
+- Be able to work in a collegial environment with peers from diverse backgrounds and skills. 
+
+- Be a committed bug hunter. 
+
+- Enjoy commenting on your code. 
+
+- Demonstrates support and understanding of our value of journalistic independence and a strong commitment to our mission to seek the truth and help people understand the world. 
+
+Have interest to learn: 
+
+- System design and architecture, with an emphasis on building for scale 
+
+- Docker/Kubernetes 
+
+- Public cloud platform services: Amazon Web Services (AWS) or Google Cloud Platform (GCP). 
+
+- Continuous Integration and Continuous Delivery techniques and tooling 
+
+- Multi-tier application architecture & concepts of networking, load balancing, monitoring and *nix OS 
+
+Basic Qualifications: 
+
+- You have at least 6 months of educational or professional experience with backend engineering 
+
+Preferred Qualifications: 
+
+- Have programming and syntax knowledge in Go, Python, Java, Scala, or other similar backend programming languages 
+
+- You understand data modeling in both SQL based and NoSQL database systems 
+
+- You understand version control using Git and Github.com 
+
+REQ-020949
+
+Additional Compensation and Benefits:
+
+For roles in the U.S., dependent on your role, you may be eligible for variable pay, such as an annual bonus and restricted stock. Benefits may include medical, dental and vision benefits, Flexible Spending Accounts (F.S.A.s), a company-matching 401(k) plan, employee stock purchase plan, paid vacation, paid sick days, paid parental leave, tuition reimbursement and professional development programs.
+
+For roles outside of the U.S., information on benefits will be provided during the interview process.
+
+The hourly rate of base pay for this role is:
+
+$40—$40 USD
+
+Candidate Use of GenAI Tools:
+
+We’re excited to learn more about you and your experience. To keep our hiring process as fair and authentic as possible, we ask that you submit your own work and not use GenAI tools to generate substantive content during the application and interview process.
+
+If you’re an engineering candidate, we’ll let you know what specific GenAI tools you are permitted to use for your technical assessment.
+
+The New York Times Company is committed to being the world’s best source of independent, reliable and quality journalism. To do so, we embrace a diverse workforce that has a broad range of backgrounds and experiences across our ranks, at all levels of the organization. We encourage people from all backgrounds to apply.
+
+We are an Equal Opportunity Employer and do not discriminate on the basis of an individual's sex, age, race, color, creed, national origin, alienage, religion, marital status, pregnancy, sexual orientation or affectional preference, gender identity and expression, disability, genetic trait or predisposition, carrier status, citizenship, veteran or military status and other personal characteristics protected by law. All applications will receive consideration for employment without regard to legally protected characteristics. The U.S. Equal Employment Opportunity Commission (EEOC)’s Know Your Rights Poster is available here. 
+
+The New York Times Company will provide reasonable accommodations as required by applicable federal, state, and/or local laws. Individuals seeking an accommodation for the application or interview process should email reasonable.accommodations@nytimes.com. Emails sent for unrelated issues, such as following up on an application, will not receive a response.
+
+For information about The New York Times' privacy practices for job applicants, click here.
+
+Please beware of fraudulent job postings. Scammers may post fraudulent job opportunities, and they may even make fraudulent employment offers. This is done by bad actors to collect personal information and money from victims. All legitimate job opportunities from The New York Times will be accessible through The New York Times careers site. The New York Times will not ask job applicants for financial information or for payment, and will not refer you to a third party to do so. You should never send money to anyone who suggests they can provide employment with The New York Times.
+
+If you see a fake or fraudulent job posting, or if you suspect you have received a fraudulent offer, you can report it to The New York Times at NYTapplicants@nytimes.com. You can also file a report with the Federal Trade Commission or your state attorney general.

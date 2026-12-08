@@ -1,0 +1,84 @@
+Automation Developer Intern — APEX Analytix
+Greensboro, NC
+https://ats.rippling.com/apexanalytix-careers/jobs/40e4727d-e132-4de0-89ba-b4fdbd5860a7
+Posted: 2026-09-15
+
+Automation Developer Intern (Summer 2027)
+
+Automation Developer Intern (Summer 2027)
+
+Position Title: Internship – Automation Developer
+
+Reports to: Manager- Automation Developer
+
+Work Location: Greensboro, N.C.
+
+About Us:
+
+At apexanalytix, we’re lifelong innovators! Since the date of our founding nearly four decades ago we’ve been consistently growing, profitable, and delivering the best procure-to-pay solutions to the world. We’re the perfect balance of established company and start-up. You will find a unique home here.
+
+And you’ll recognize the names of our clients. Most of them are on The Global 2000. They trust us to give them the latest in controls, audit and analytics software every day. Industry analysts consistently rank us as a top supplier management solution, and you’ll be helping build that reputation.
+
+Read more about apexanalytix - https://www.apexanalytix.com/about/
+
+Quick Take:
+
+We are seeking a skilled and innovative Automation Developer intern to join our dynamic team. As an Automation Developer intern, your primary responsibility will be to design, develop, and implement Robotic Process Automation (RPA) solutions and automation scripts using Python. Your work will play a pivotal role in enhancing business operations by improving efficiency, reducing cycle times, and achieving cost savings. 
+
+The Work 
+
+· Design and develop RPA solutions to automate repetitive business processes, increasing operational efficiency.
+
+· Collaborate with cross-functional teams to identify and prioritize processes suitable for automation.
+
+· Develop automation scripts using Python to streamline business workflows.
+
+· Leverage Python libraries and frameworks to create efficient and robust automation solutions.
+
+· Build APIs using python (Django) to enable seamless integration between automation solutions and various business applications, as well as legacy systems.
+
+· Design and implement user-friendly interfaces for automation processes to facilitate easy consumption by business users.
+
+· Work closely with business stakeholders to understand user requirements and incorporate feedback into UI designs.
+
+The Must Haves 
+
+· Experience in RPA development and implementation.
+
+· Proficiency in Python programming and automation scripting.
+
+· Understanding of API development and integration methodologies.
+
+· Experience in designing intuitive and user-friendly UIs for automation processes.
+
+· Excellent problem-solving and analytical skills.
+
+· Onsite if local and remote if out of state. Possible team collaboration to Greensboro office if remote. 
+
+Knowledge, Skills, and Attributes 
+
+· Hands-on experience with the Django web framework for building robust and scalable web applications.
+
+· Familiarity with containerization using Docker to package and deploy applications.
+
+· Proficiency in developing and implementing automation solutions using UiPath.
+
+ Over the years, we’ve discovered that the most effective and successful associates at apexanalytix are people who have a specific combination of values, skills, and behaviors that we call “The apex Way”. Read more about The apex Way - https://www.apexanalytix.com/careers/
+
+Benefits
+
+At apexanalytix we know that our associates are the reason behind our successes. We truly value you as an associate and part of our professional family. Our goal is to offer the very best benefits possible to you and your loved ones. When it comes to benefits, whether for yourself or your family the most important aspect is choice. And we get that. apexanalytix offers competitive benefits for the countries that we serve, in addition to our BeWell@apex initiative that encourages employees’ growth in six key wellness areas: Emotional, Physical, Community, Financial, Social, and Intelligence.”
+
+With resources such as a strong Mentor Program, Internal Training Portal, plus Education, Tuition, and Certification Assistance, we provide tools for our associates to grow and develop.
+
+Apply now
+
+R&D - Archimedes
+
+Greensboro, NC
+
+Share on:
+
+Apply now
+
+Terms of servicePrivacyCookiesPowered by Rippling

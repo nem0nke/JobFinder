@@ -1,0 +1,112 @@
+Security Associate - Internship — Alan
+Paris • Remote
+https://jobs.ashbyhq.com/alan/a725479a-de87-45d9-afe6-e3273dc6d704
+Posted: 2026-11-04
+
+HEALTH CAN’T WAIT. 
+
+Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.
+
+Alan exists to end the wait.
+
+Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.
+
+So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.
+
+We are on an incredible journey to build a global leading company, with a unique culture https://alan.com/en/careers. We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.
+
+Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.
+
+⭐ SECURITY ASSOCIATE INTERNSHIP ⭐
+
+Six-month end-of-studies internship in Paris.
+
+Looking for an end-of-studies internship where you do real cybersecurity work, not a side project nobody uses? Alan protects the health data of more than 1M members, and keeping it safe is part of everyday work here.
+
+You join the Security team as a full member for six months. Topics span from compliance and certifications to vulnerabilities, detection and incident response, and you have room to pick the ones where you can have the most impact. A dedicated coach guides you and supervises your thesis. The goal at the end is a full-time job at Alan.
+
+
+
+⭐ DETAILED MISSIONS ⭐
+
+Alan is opening new countries, and each one brings more audits, certifications and customer security reviews. Possible topics span from governance and compliance to hands-on technical work. You won't do all of them: with your coach, you choose the ones that matter most for Alan and for you.
+
+ - Governance, risk and compliance: ISO 27001 and HDS (French health data hosting) certifications, statutory IT audit, customer security reviews, risk management
+
+ - Vulnerability management: triage reports and scanner findings, drive fixes with engineering teams, improve our tooling
+
+ - Detection and response: write detection rules, investigate alerts, support the team on incidents
+
+ - Build: technical projects you own from framing to adoption. Past projects: an internal pentest for an audit, code scanning and remediation, an HDS internal audit, tooling proofs of concept
+
+ - Automate what repeats, so the team spends its time where the risk is
+
+
+
+⭐ KEY OUTCOMES ⭐
+
+By the end of the internship, you will have:
+
+ - Owned a recurring security campaign end to end and left it cheaper for the next round
+
+ - Shipped one technical project to real users
+
+ - Written your end-of-studies thesis on a real security subject
+
+ - Worked with engineers and senior people across the company
+
+
+
+⭐ PROFILE & COMPETENCIES ⭐
+
+ - End of studies: engineering or security track, looking for a six-month internship
+
+ - Security foundations: solid basics in security and IT, and you can apply them to a concrete case
+
+ - You code: Python at least, and you automate the repetitive part
+
+ - Curiosity: you dig into topics you don't master yet, and you are curious about compliance, not only offensive security
+
+ - Risk sense: you know not every risk is equal, and some trade-offs are worth taking
+
+ - Collaboration: you work with engineers, not against them, and look for solutions that work for both sides
+
+ - Clear communication: structured and written, in English (French is a plus)
+
+ - Bonus: CTFs, personal security projects, a previous security internship, cloud or SaaS experience
+
+
+
+
+🙌   PERKS & BENEFITS https://alan.com/about/life-at-alan/a/perks
+
+
+At Alan, we believe that being in good health is a basic need, and it starts with our employees. This is why Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers. 
+Therefore, we offer:
+
+ - Flexible Office. Amazing office space at our HQ, sponsored co-working hubs or a full-remote experience with home office equipment sponsorship, we want you to live where you’re the happiest.
+
+ - All the tools you need. Top of the range equipment: Macbook Pro, keyboard, laptop stand, monitor, and Bose noise-canceling headphones.
+
+ - Flexible vacation policy and flexible working hours. Organize your time as you wish.
+
+ - Transport. Country-specific commuter benefits.
+
+ - Learning & Training opportunities. A highly flexible Training policy free books and budget to attend and speak at conferences if the opportunity arises.
+
+ - Personal growth through coaching: At Alan, coaching isn't just a perk - it's core to who we are. Every Alaner is paired with a dedicated coach from day one, who helps maximize their impact, nurture engagement, and navigate Alan's values to develop their full potential. Learn more about our coaching culture https://alan.com/en/blog/discover-alan/a/alan-culture-excellence-through-coaching.
+   
+    
+
+
+IMPORTANT NOTE: WE HIRE PEOPLE, NOT ROLES.
+
+If you're excited about this opportunity but don't check every box, we'd love to hear from you. Everyone, no matter how underrepresented, should feel free to apply as it can only bring learnings or success.
+
+If you identify yourself as a woman: Did you know that research shows women often apply only when meeting 100% of requirements?
+
+Remember, this is just a guide, not a checklist.
+
+We'll be thrilled to receive your application!
+
+🔖 Check out our About Alan https://alan.com/about and Career https://alan.com/careers pages, as well as our Medium https://medium.com/alan, blog https://blog.alan.com/ and Glassdoor page https://www.glassdoor.com/Overview/Working-at-Alan-EI_IE1696043.11,15.htm for more info.

@@ -1,0 +1,108 @@
+Software Engineer Intern — Kira Learning
+SF
+https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe/application?embed=true
+Posted: 2026-11-18
+
+Kira is building the AI-native platform for education. We’re rethinking how teaching works by pairing educators with AI systems that can generate content, evaluate student work, and provide personalized feedback at scale. Our products are used by schools, districts, and universities. We’re an early-stage company with real customers, real usage, and a small, high-ownership team.
+
+
+
+We’re looking for exceptional fullstack engineering interns to join us for Winter 2027. You’ll work on production systems used by students and teachers, not isolated intern projects. Over 12 weeks, you’ll own and ship a meaningful piece of the product, from initial design through deployment. This role is best suited for candidates who already build things independently and want to operate at a high bar.
+
+
+
+What You’ll Work On
+
+
+
+Intern projects typically sit directly on critical product paths, such as:
+
+ - AI-powered grading and feedback systems
+
+ - Student and teacher-facing product surfaces (dashboards, workflows)
+
+ - Internal tools used by curriculum and operations teams
+
+ - Infrastructure supporting LLM-based features (evals, prompt iteration, reliability)
+
+You’ll work across the stack:
+
+ - Frontend: TypeScript, React, Next.js
+
+ - Backend: Node, Python
+
+ - Data: APIs, databases, system integrations
+
+
+
+What You’ll Do
+
+ - Own a scoped project with a clear user outcome and ship it end-to-end
+
+ - Write production-quality code that is reviewed, tested, and deployed
+
+ - Participate in design discussions and code reviews with the team
+
+ - Work directly with product and design to clarify requirements and tradeoffs
+
+ - Debug real issues and improve system reliability and performance
+
+ - Contribute to AI-powered features where relevant to your project
+   
+
+What We’re Looking For
+
+ - Candidates who already operate at a high level of independence and technical maturity
+
+ - Currently pursuing an undergraduate degree in Computer Science or a related field
+
+ - Strong fundamentals in data structures, algorithms, and systems
+
+ - Experience building and shipping non-trivial projects end-to-end
+
+ - Comfortable working across the stack (not just frontend or backend in isolation)
+
+ - Clear, structured thinking and strong written communication
+
+ - Experience building fullstack applications or APIs from scratch
+
+ - Exposure to LLMs or interest in building AI-powered systems
+
+ - Evidence of initiative (open source, research, side projects, technical writing)
+   
+
+What You’ll Get
+
+ - Ownership: You will ship meaningful product work used by real users
+
+ - Mentorship in a high-signal environment -- small team, high standards, fast iteration
+
+ - Exposure to product, design, and how real systems evolve
+
+ - Return offer consideration for top-performing interns
+
+
+
+Logistics
+
+ - Start date: Jan 2027 (flexible ±2 weeks)
+
+ - Duration: 12 weeks, part-time
+
+ - Location: San Francisco (in-person 2 days per wk﻿)
+
+ - Compensation: Competitive (discussed during process)
+
+ - Must be authorized to work in the U.S. for the duration of the internship
+
+
+
+Equal Employment Opportunity Employer
+
+At Kira, we are committed to providing an environment of mutual respect where equal employment opportunities are available to all applicants without regard to race, color, religion, sex, pregnancy (including childbirth, lactation and related medical conditions), national origin, age, physical and mental disability, marital status, sexual orientation, gender identity, gender expression, genetic information (including characteristics and testing), military and veteran status, and any other characteristic protected by applicable law. Kira believes that diversity and inclusion among our employees are critical to our success as a company, and we seek to recruit, develop and retain the most talented people from a diverse candidate pool. Selection for employment is decided on the basis of qualifications, merit, and business need.
+
+ 
+
+Background Check
+
+Kira will make a conditional job offer in line with local, state and federal laws, and a subsequent criminal, education, and employment history background check will then be issued.

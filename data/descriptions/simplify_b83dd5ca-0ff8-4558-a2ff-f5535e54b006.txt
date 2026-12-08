@@ -1,0 +1,72 @@
+Software Engineer Intern — Bandwidth
+Raleigh, NC
+https://job-boards.greenhouse.io/bandwidth/jobs/8414452
+Posted: 2026-11-25
+
+Who We Are:
+
+At Bandwidth, we shape how the world connects. We're the global communications software company and Tier 1 network operator with global reach. The voice, messaging, and emergency services infrastructure behind the brands and apps you use every day.
+
+Because we own the network we build on, the problems you'll solve here are bigger, more complex, and more impactful. And as communications shifts to AI, we're the infrastructure layer making it possible.
+
+We call ourselves BANDmates because building something this big takes collaboration, different perspectives, and the freedom to bring your authentic self to the table.
+
+We're experts who speak like humans. Ready to build what's next? #JoinTheBand
+
+What We Are Looking For:
+
+As a Software Engineering Intern on our Billing Development team during Summer 2027, you’ll get to build and expand on our company’s billing infrastructure. The team enables Bandwidth to charge our customers for all of the global communication services we offer at a large and growing scale. We’re looking for people who get excited about building highly performant and maintainable services and infrastructure.
+
+What You'll Do:
+
+- Design, implement, and operate flexible and accurate financial systems that support our global communication services.
+
+- Work closely with product managers, engineers, and other stakeholders to define and deliver solutions that meet customer needs.
+
+- Identify and resolve bottlenecks and inefficiencies in billing processes, ensuring high availability and scalability.
+
+- Participate in code reviews, design discussions, and architecture decisions to uphold high-quality software development practices.
+
+- Provide guidance and support to less experienced team members, fostering a culture of continuous learning and improvement.
+
+What You Need:
+
+- You’re working towards a Bachelors degree in Computer Science, Computer Engineering or an equivalent course of study
+
+- Any engineering experience building and maintaining software systems/applications.
+
+- Ability to learn quickly and apply new knowledge on practice
+
+- Experience with Java, SQL, and any databases; familiarity with AWS or any other cloud providers.
+
+- Ability to analyze issues and develop solutions.
+
+- Maintain good standards of code quality, testing, and documentation.
+
+- Ability to work effectively in a team environment and communicate technical concepts to both technical and non-technical stakeholders.
+
+- Good communication skills to express your ideas and proposed solutions, be able to articulate pros and cons of the proposed approach.
+
+- SI Proficiency: SI is woven into your entire development lifecycle, from code generation and tests to debugging, refactoring, docs, and code review prep. You review SI-generated code with the same security, style, and compliance rigor as human-written code. You choose models based on their relative strengths and actively optimize token efficiency.
+
+Bonus Points:
+
+- Startup experience, or generally work in an environment with independent work and less defined requirements.
+
+- Experience with tools for monitoring and observability (such as Datadog).
+
+- Practical knowledge of infrastructure as code (specifically Terraform) will be beneficial.
+
+- Understanding of modern CI/CD (ideally GitHub Actions) best practices and implementing strategies to enhance it.
+
+The Whole Person Promise:
+
+At Bandwidth, we’re pretty proud of our corporate culture, which is rooted in our “Whole Person Promise.” We promise all employees that they can have meaningful work AND a full life, and we provide a work environment geared toward enriching your body, mind, and spirit. How do we do that? Well…
+
+Are you ready for an awesome internship experience? At Bandwidth we’re all about making your time with us fun and fulfilling! Take a break with our 90-minute workout lunch to energize your day, or roll up your sleeves for some cool volunteer activities that give back to our community. You'll also get to meet and connect with our leaders who can share their wisdom and advice. And let’s not forget the fun social activities to bond with your fellow interns!
+
+Join us for a summer full of learning, laughter, and new experiences—let’s make some great memories together!
+
+Are you excited about the position and its responsibilities, but not sure if you’re 100% qualified? Do you feel you can work to help us crush the mission? If you answered ‘yes’ to both of these questions, we encourage you to apply! You won’t want to miss the opportunity to be a part of the BAND.
+
+Applicant Privacy Notice

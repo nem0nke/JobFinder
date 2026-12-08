@@ -1,0 +1,304 @@
+IT Application Development Intern — National Life
+Montpelier, VT • Addison, TX
+https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4402184009
+Posted: 2026-09-14
+
+Job Application for IT Application Development Intern (Inforce) – Summer 2027 at National Life Insurance Company
+
+Back to jobs
+
+IT Application Development Intern (Inforce) – Summer 2027
+
+Addison, TX; Montpelier, VT
+
+Apply
+
+Come join one of America’s fastest-growing insurance companies. Since 1848, National Life Group has aimed to keep our promises, providing families with stability in good times and in bad. Throughout that history, we have provided peace of mind to those families as they plan their futures.
+
+Our mission extends beyond the insurance and annuities policies that we offer. We strive to make the world a better place through our grants from our charitable foundation, paid volunteer time for our employees, environmentally sustainable and healthy workplaces, and events that promote the work of nonprofits in our own backyard.
+
+We foster a collaborative environment with opportunities for growth and encourage our associates to live our values: Do good. Be good. Make good.
+
+Please note that we do not offer visa sponsorship for this position.
+
+POSITION SUMMARY:
+
+At National Life Group, we are modernizing our business and evolving our customer experience through digital-first technology solutions. Our technology teams play a critical role in building, enhancing, and supporting the applications and platforms that enable our customers, agents, and employees to do business more effectively.
+
+The IT Applications Development Intern will work within our Inforce Applications team and partner with developers, business analysts, product owners, and other technology professionals to develop, enhance, test, and support business applications. Depending on project needs, the intern may contribute to application development, system integrations, troubleshooting, production support, automation, and technical documentation.
+
+This role provides hands-on exposure to enterprise application development and support within a large-scale technology environment. The intern will work with stakeholder teams across National Life Group in an Agile environment, gain experience with modern development practices and tools, and participate in the full application lifecycle—from requirements and design through development, testing, deployment, and ongoing support.
+
+The ideal candidate is curious, analytical, and interested in applying software development and problem-solving skills to real business challenges while gaining practical experience working with enterprise technology platforms.
+
+This position currently offers an onsite work schedule, with the expectation that you will be in the office four (4) days per week during onsite core days. Our current onsite core days are Monday, Tuesday, Wednesday, and Thursday. The work schedule type and core days are subject to change with advance notification and manager discretion.
+
+RESPONSIBILITIES: 
+
+In this role, you will collaborate with cross-functional teammates to document and analyze digital customer experiences. You will develop metrics, reporting, visualization, analysis, and recommendations that help program leaders guide strategy and change initiatives.
+
+- Work with technical teams to develop and support web applications, APIs, and solutions for internal and external users.
+
+- Build and enhance applications using technologies such as Angular, Java, REST APIs, and cloud-based platforms.
+
+- Participate in Agile/Scrum meetings and work with the team to deliver assigned development and support tasks.
+
+- Use DevOps tools such as GitHub, Jenkins, SonarQube, and JFrog to support code management, testing, and automated deployments.
+
+- Use approved AI tools for coding, research, troubleshooting, and documentation, including basic prompt engineering and validation of AI-generated results.
+
+QUALIFICATIONS: 
+
+- Currently enrolled in a degree program related to Computer Science, Information Systems, Information Technology, Mathematics, Data Science, Engineering, or a similar technical field.
+
+- Enthusiastic, curious, and eager to learn new technologies.
+
+- Strong communication, problem-solving, and collaboration skills.
+
+- Basic understanding of software development concepts, web applications, APIs, or programming.
+
+- Exposure to technologies such as Angular, Java, GitHub, DevOps tools, or cloud platforms is a plus.
+
+- Familiarity with AI tools, prompt engineering, or using AI to support coding and troubleshooting is a plus.
+
+- Previous coursework, personal projects, internships, or hands-on technical experience is a plus.
+
+AI Proficiency Expectations
+
+At National Life Group, we view AI as an enabler of human potential. We use AI to help us work smarter, serve more clients, and keep our promises, while remaining in a relationship-driven business where our people are our greatest strength.
+
+All associates are expected to:
+
+- Leverage approved AI tools, where appropriate, to improve the efficiency, quality, and impact of their work.
+
+- Stay curious and open to new AI-enabled ways of working.
+
+- Exercise sound judgment by reviewing and validating AI-generated content.
+
+- Maintain accountability for the accuracy, quality, fairness, and integrity of work products by adhering to National Life's AI guiding principles.
+
+- Use AI responsibly and in accordance with company policies related to confidentiality, data privacy, security, compliance, retention, and intellectual property.
+
+Core Competencies
+
+- Service Focus - Demonstrates a client centric focus for satisfying one’s external and/or internal customers; establishes and maintains effective relationships with customers and gains their trust and respect.
+
+- Decision Making - Makes a sense of complex information, critically evaluates, and creates solutions.
+
+- Results Oriented - Sets performance and personal goals; Driven to meet or exceed goals and objectives.
+
+- Plans and Aligns - Plans and prioritizes work to meet commitments aligned with organizational goals; Aligns people and skills to tasks and assignments; Evaluates results of work.
+
+- Demonstrates Learning Agility - Enhances skills and knowledge through continuous learning; Focuses on personal results by establishing stretch goals; Seeks feedback and changes accordingly.
+
+- Establishes Relationships - Builds partnerships with others to instill trust, collaborate, and meet shared objectives.
+
+- Communicates Effectively - Actively listens, conveys messages to meet different audience needs, and remains open to new ideas and opinions.
+
+- Fosters Diversity - Values diversity and difference in thought, experience, and perspective; Promotes an environment that embraces diversity, equity, and inclusion; Supports equal and fair treatment for all.
+
+HOW YOU SHOW UP: 
+
+- Highly reliable, engaged and possess a customer service attitude
+
+- Demonstrate effective communication to various areas of the organization (technical and non-technical)
+
+- Bring creativity, thought leadership, and curiosity to the table; actively participate in forums to contribute and learn
+
+- Strong analytical and critical thinking skills, i.e. a problem solver’s mindset
+
+- Eager to learn, ask relevant questions, seek new knowledge, and make connections
+
+- Enjoy taking on challenges and working towards solutions both collaboratively and independently 
+
+PROGRAM HIGHLIGHTS: 
+
+- 10-week paid internship (June 1 - August 6) with formal orientation and onboarding
+
+- Networking opportunities with peers and leaders throughout the summer
+
+- Cross-Departmental group project focused on an enterprise-wide solution presented at company-wide event
+
+- Presentation skills coaching sessions
+
+- Learning opportunities throughout program
+
+- Access to mentors (former program participants)
+
+Base Pay Range. The base pay range for this position is the range National Life reasonably and in good faith expects to pay for the position taking into account the wide variety of factors, including: prior experience and job-related knowledge; education, training and certificates; current business needs; and market factors. The final salary or hourly wages offered may be outside of this range based on other reasons and individual circumstances.
+
+Additional Compensation and Benefits. The total compensation package for this position may also include a full range of medical, financial, and/or other benefits (including 401(k) eligibility and various paid time off benefits, such as vacation, sick time, and parental leave), dependent on the position offered. The successful candidate may also be eligible to participate in National Life’s discretionary annual incentive programs, subject to the rules governing such programs. If hired, the employee will be in an "at-will position" and National Life reserves the right to modify base salary (as well as any other discretionary payment or compensation or benefit program) at any time, including for reasons related to individual performance, company or individual department/team performance, and market factors.
+
+National Life is accepting applications for this role on an ongoing basis and the role remains open until filled.
+
+Hourly Pay Range
+
+$19 - $28 USD
+
+National Life Group® is a trade name of National Life Insurance Company, Montpelier, VT – founded in 1848, Life Insurance Company of the Southwest, Addison, TX – chartered in 1955, and their affiliates. Each company of National Life Group is solely responsible for its own financial condition and contractual obligations. Life Insurance Company of the Southwest is not an authorized insurer in New York and does not conduct insurance business in New York. Equity Services, Inc., Member FINRA/SIPC, is a Broker/Dealer and Registered Investment Adviser affiliate of National Life Insurance Company. All other entities are independent of the companies of National Life Group.
+
+Fortune 1000 status is based on the consolidated financial results of all National Life Group companies.
+
+Social Media Policy
+
+Site Disclosure and Privacy Policy
+
+National Life Group
+
+1 National Life Dr
+
+Montpelier, VT 05604
+
+Create a Job Alert
+
+Interested in building your career at National Life Insurance Company? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline
+
+Select...
+
+End date year
+
+Add another
+
+Preferred First Name
+
+LinkedIn Profile
+
+How did you hear about this opportunity?*
+
+Select...
+
+Please provide any additional details related to your selected source, if applicable (e.g. referrer name, job board, event name, etc.).
+
+What is your desired salary?*
+
+When can you start?*
+
+Do you have lawful authorization to work in the U.S.?*
+
+Select...
+
+Do you now or will you in the future require any visa sponsorship by National Life Group (e.g., H-1B visa) to work at the company?*
+
+Select...
+
+If your current employment eligibility is based on F-1 student visa optional practical training (OPT) or another nonimmigrant status (e.g., TN, E-3, etc.), will you be seeking Company support for either STEM OPT eligibility or maintenance (once your current OPT expires) or H-1B lottery registration?*
+
+Select...
+
+Have you previously been employed by or engaged as a contractor/consultant for National Life Group?*
+
+Select...
+
+Are you open to relocating to Montpelier, VT or Dallas, TX area(s) if you don’t currently reside there? *
+
+Texas
+
+Vermont
+
+Not willing to relocate
+
+Are you licensed with a broker dealer or have a current FINRA/SEC license?*
+
+Select...
+
+How many years of experience do you have in the Life & Annuity insurance industry?*
+
+Select...
+
+Do you currently work for an organization that does business with National Life Group or an organization that sells National Life Group or Life Insurance Company of the Southwest products? If yes, please identify the organization. If no, type N/A.*
+
+Are you involved in any business activity that you would expect to continue during your employment with National Life Group? If yes, please explain in the space provided here. If no or not applicable, type N/A.*
+
+Have you executed any agreement with your current or prior employer which imposes any restriction, limitation or condition on your work activities or employment (e.g. non-compete, non-solicitation, confidentiality)? If yes, please explain in the space provided here. If no or not applicable, type N/A.*
+
+Are you named in any pending investment-related civil action that could result in a yes answer to any part of the prior question? If yes, please explain in the space provided here. If no or not applicable, type N/A.*
+
+Voluntary Self-Identification
+
+For government reporting purposes, we ask candidates to respond to the below self-identification survey.
+Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring
+process or thereafter. Any information that you do provide will be recorded and maintained in a
+confidential file.
+
+As set forth in National Life Insurance Company’s Equal Employment Opportunity policy,
+we do not discriminate on the basis of any protected group status under any applicable law.
+
+Gender
+
+Select...
+
+Are you Hispanic/Latino?
+
+Select...
+
+Race & Ethnicity Definitions
+
+ If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection.
+ As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure
+ the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories
+ is as follows:
+
+A "disabled veteran" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability.
+
+A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+
+An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+
+An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air serv

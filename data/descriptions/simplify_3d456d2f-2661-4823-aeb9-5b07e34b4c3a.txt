@@ -1,0 +1,95 @@
+AI Engineer Intern — Proofpoint
+Sunnyvale, CA
+https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099
+Posted: 2026-12-07
+
+About Us:
+
+Proofpoint is a global leader in human- and agent-centric cybersecurity. We protect how people, data, and AI agents connect across email, cloud, and collaboration tools. Over 80 of the Fortune 100, 10,000 large enterprises, and millions of smaller organizations trust Proofpoint to stop threats, prevent data loss, and build resilience across their people and AI workflows. Our mission is simple: safeguard the digital world and empower people to work securely and confidently. Join us in our pursuit to defend data and protect people.
+
+How We Work:
+
+At Proofpoint you’ll be part of a global team that breaks barriers to redefine cybersecurity guided by our BRAVE core values: 
+
+Bold in how we dream and innovate
+
+Responsive to feedback, challenges and opportunities
+
+Accountable for results and best in class outcomes
+
+Visionary in future focused problem-solving
+
+Exceptional in execution and impact
+
+About the Role
+
+Proofpoint is building the next generation of AI-powered security systems to protect organizations from rapidly evolving threats. We are looking for a highly skilled AI Engineer Intern to help design and build production-grade agentic AI systems that power intelligent security workflows at scale.
+
+This role is focused on developing and deploying autonomous agents that are reliable, composable, cost-efficient, and capable of operating in real-world, high-throughput security environments. You will work closely with security researchers, platform engineers, and product teams to turn cutting-edge agentic AI techniques into robust, automated detection and response capabilities used in production.
+
+If you enjoy architecting multi-agent systems, optimizing for reliability and cost, orchestrating tool-using LLMs, and building observable pipelines — while solving difficult security problems — we'd love to talk to you.
+
+This is a 12-week full-time internship opportunity for Summer 2027, based at Proofpoint’s Sunnyvale, CA office.
+
+What You'll Do
+
+- Design, build, evaluate, and deploy autonomous AI agents and multi-agent systems for security detection and response use cases.
+
+- Build reliable, cost-efficient agentic pipelines optimized for latency, accuracy, operational stability, and tool-use fidelity.
+
+- Develop orchestration frameworks for LLM-based agents with tool use, memory, planning, and multi-step reasoning.
+
+- Experiment with techniques such as ReAct, chain-of-thought prompting, structured output, retrieval-augmented generation (RAG), and agentic memory architectures.
+
+Qualifications
+
+- Currently pursuing a Bachelor's degree in Computer Science or a related field.
+
+- Experience building AI agents through coursework, research, or a personal project.
+
+- Foundational knowledge of AI gained through coursework or hands-on projects.
+
+- Curiosity and the ability to learn new concepts quickly.
+
+- Interest in contributing to meaningful projects and developing new skills.
+
+Nice to Haves
+
+- Cybersecurity-related coursework, projects, or other experience.
+
+- Familiarity with AI applications in security.
+
+Why Proofpoint?
+
+At Proofpoint, we believe that an exceptional career experience includes a comprehensive compensation and benefits package. Here are just a few reasons you’ll love working with us:
+
+- 
+Competitive compensation
+
+- 
+Comprehensive benefits
+
+- 
+Career success on your terms
+
+- 
+Flexible work environment
+
+- 
+Annual wellness and community outreach days
+
+- 
+Always on recognition for your contributions
+
+- 
+Global collaboration and networking opportunities
+
+Our Culture:
+
+Our culture is rooted in values that inspire belonging, empower purpose and drive success-every day, for everyone.
+
+We encourage applications from individuals of all backgrounds, experiences, and perspectives. If you need accommodation during the application or interview process, please reach out to accessibility@proofpoint.com.
+
+How to Apply
+
+Interested? Submit your application along with any supporting information- we can’t wait to hear from you!

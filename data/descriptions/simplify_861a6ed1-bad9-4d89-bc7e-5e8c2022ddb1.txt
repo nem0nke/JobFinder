@@ -1,0 +1,95 @@
+Engine Diagnostics Analytics and Data Engineer Intern — RTX
+Connecticut • East Hartford, CT
+https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654
+Posted: 2026-12-06
+
+Date Posted:
+2026-12-06
+
+Country:
+United States of America
+
+Location:
+US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC
+
+Position Role Type:
+Remote
+
+U.S. Citizen, U.S. Person, or Immigration Status Requirements: 
+U.S. citizenship is required, as only U.S. citizens are authorized to access information under this program/contract.
+
+Security Clearance Type: 
+None/Not Required
+
+Security Clearance Status: 
+Not Required
+
+Are you ready to explore the world of aerospace and defense? Do you want to learn from and collaborate with some of the greatest minds in the industry? At RTX, our internships, co-ops and full-time careers provide an exceptional foundation to work on complex problems, advance your skills and create a safer, more connected world. Discover opportunities to make a difference at RTX.
+
+What You Will Do:
+
+Join our team as a Diagnostics Analytics and Data Engineer Intern and contribute to the development of cutting-edge data solutions that support the analysis of aircraft engine flight data. In this role, you will gain hands-on experience with modern data engineering, cloud computing, and analytics practices while working on real-world aerospace applications. Your contributions will help enhance engine health monitoring and fleet operations for military programs. 
+
+- Develop and maintain data pipelines, APIs, and cloud-based applications for processing and analyzing aircraft engine flight data.
+
+- Assist in creating user-friendly tools and interfaces for engineers and analysts to access, explore, and visualize complex datasets.
+
+- Collaborate with software engineers, data engineers, data scientists, and end users to gather requirements and translate them into technical solutions.
+
+- Support the development, testing, and deployment of analytics for monitoring engine health and fleet operations.
+
+- Participate in Agile development activities, including sprint planning, code reviews, testing, and demonstrations of completed work.
+
+- Learn and apply modern technologies such as cloud platforms, data processing tools, and web application frameworks.
+
+Qualifications You Must Have:
+
+- Currently pursuing a Bachelor’s degree in Science, Technology, Engineering, or Mathematics (STEM) and actively enrolled through the completion of the internship/co-op session.
+
+- Experience with programming in Python or a similar language.
+
+- Minimum 3.0 GPA
+
+Qualifications We Prefer:
+
+- Coursework, project experience, or personal interest in data engineering, data analytics, software engineering, or cloud technologies.
+
+- Familiarity with cloud platforms such as AWS, Azure, or Google Cloud.
+
+- Experience developing web applications using frameworks such as React, JavaScript, or TypeScript.
+
+- Familiarity with data processing and analytics tools such as Databricks, Spark, SQL, or related technologies.
+
+- Experience using version control systems such as Git.
+
+- Exposure to Agile software development practices through coursework, projects, or internships.
+
+What We Offer
+
+- Our values drive our actions, behaviors, and performance with a vision for a safer, more connected world. At RTX we value: Trust, Respect, Accountability, Collaboration, and Innovation.
+
+- Relocation Eligibility
+
+Learn More & Apply Now!
+
+Please consider the following role type definition as you apply for this role.
+
+Onsite: Employees who are working in Onsite roles will work primarily onsite. This includes all production and maintenance employees, as they are essential to the development of our products.
+
+As part of our commitment to maintaining a secure hiring process, candidates may be asked to attend select steps of the interview process in-person at one of our office locations, regardless of whether the role is designated as on-site, hybrid or remote.
+
+The salary range for this role is 37,000 USD - 82,000 USD. The salary range provided is a good faith estimate representative of all experience levels. RTX considers several factors when extending an offer, including but not limited to, the role, function and associated responsibilities, a candidate’s work experience, location, education/training, and key skills.
+
+Hired applicants may be eligible for benefits, including but not limited to, medical, dental, vision, life insurance, short-term disability, long-term disability, 401(k) match, flexible spending accounts, flexible work schedules, employee assistance program, Employee Scholar Program, parental leave, paid time off, and holidays. Specific benefits are dependent upon the specific business unit as well as whether or not the position is covered by a collective-bargaining agreement.
+
+Hired applicants may be eligible for annual short-term and/or long-term incentive compensation programs depending on the level of the position and whether or not it is covered by a collective-bargaining agreement. Payments under these annual programs are not guaranteed and are dependent upon a variety of factors including, but not limited to, individual performance, business unit performance, and/or the company’s performance.
+
+This role is a U.S.-based role. If the successful candidate resides in a U.S. territory, the appropriate pay structure and benefits will apply.
+
+RTX anticipates the application window closing approximately 40 days from the date the notice was posted. However, factors such as candidate flow and business necessity may require RTX to shorten or extend the application window.
+
+RTX is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability or veteran status, or any other applicable state or federal protected class. RTX provides affirmative action in employment for qualified Individuals with a Disability and Protected Veterans in compliance with Section 503 of the Rehabilitation Act and the Vietnam Era Veterans’ Readjustment Assistance Act. 
+
+Privacy Policy and Terms:
+
+Click on this link to read the Policy and Terms

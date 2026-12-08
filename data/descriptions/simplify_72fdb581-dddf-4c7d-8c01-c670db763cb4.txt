@@ -1,0 +1,261 @@
+Agentic Mixed-Signal Verification Platform Co-op — Skyworks
+United States
+https://careers.skyworksinc.com/job/Irvine-Agentic-Mixed-Signal-Verification-Platform-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1433417400/?ats=successfactors
+Posted: 2026-09-24
+
+Agentic Mixed-Signal Verification Platform Winter/Spring Co-Op (Jan-June '27) Job Details | Skyworks
+
+This website uses cookies and other tracking technologies to enhance user experience and to analyze performance and traffic on our website. Further information is available in our Cookies Policy and our Privacy Policy.
+
+ Modify Cookie Preferences
+
+ Accept All Cookies
+
+ Skip to main content
+
+- CAREER HOME
+
+- 
+ 
+ ABOUT US 
+
+- Culture
+
+- Benefits
+
+- Awards
+
+- Community
+
+- University Relations
+
+- Our Hiring Process
+
+- 
+ 
+ FEATURED JOBS 
+
+- Engineering
+
+- Information Technology
+
+- Manufacturing Operations
+
+- Sales and Marketing
+
+- Corporate
+
+- Internships and Recent College Grads
+
+- LOCATIONS
+
+- 
+ 
+ NOT FINDING A JOB? 
+
+- Join Talent Community
+
+- View All Jobs
+
+ Search Jobs
+
+- CAREER HOME
+
+- 
+ 
+ ABOUT US 
+
+- Culture
+
+- Benefits
+
+- Awards
+
+- Community
+
+- University Relations
+
+- Our Hiring Process
+
+- 
+ 
+ FEATURED JOBS 
+
+- Engineering
+
+- Information Technology
+
+- Manufacturing Operations
+
+- Sales and Marketing
+
+- Corporate
+
+- Internships and Recent College Grads
+
+- LOCATIONS
+
+- 
+ 
+ NOT FINDING A JOB? 
+
+- Join Talent Community
+
+- View All Jobs
+
+ Language 
+
+- 
+ English (United States)
+
+- 
+ Español (México)
+
+- 
+ 日本語 (日本)
+
+ Sign in / Create Account
+
+ Search Jobs
+
+ Job Description
+
+ Apply now
+
+ Job Title: 
+
+ Agentic Mixed-Signal Verification Platform Winter/Spring Co-Op (Jan-June '27)
+
+ Posting Start Date: 
+
+ 9/24/26
+
+ Job Location(s): 
+
+ Irvine
+
+If you are looking for a challenging and exciting career in the world of technology, then look no further. Skyworks is an innovator of high-performance analog semiconductors whose solutions are powering the wireless networking revolution. Through our broad technology expertise and one of the most extensive product portfolios in the industry, we are Connecting Everyone and Everything, All the Time.
+
+At Skyworks, you will find a fast-paced environment with a strong focus on global collaboration, minimal layers of management, and the freedom to make meaningful contributions in a setting that encourages creative thinking. We are excited about the opportunity to work with you and glad you want to be part of a team of talented individuals who together are changing the way the world communicates.
+
+Requisition ID: 78496 
+
+ Job Description: 
+
+Agentic Mixed-Signal Verification Platform
+
+We are building an agentic platform that helps engineers debug and close mixed-signal (analog + digital) verification. The intern will work with the platform team on agent workflows, tooling, and evaluation against real verification data.
+
+Responsibilities
+
+- Implement and evaluate agent workflows (tool use, retrieval, and evals) for verification tasks
+
+- Connect agents to mixed-signal artifacts such as testbenches, sim logs, waveforms, and coverage
+
+- Build scripts, APIs, or UI pieces used by the team
+
+- Track quality and report results
+
+Required Experience and Skills
+
+Educational Requirements
+
+- Enrolled in a BS or MS program in computer science, electrical or computer engineering, or a related field
+
+Required Skills
+
+- Programming experience (Python preferred)
+
+- Interest in LLMs/agents and/or chip design and verification
+
+- Ability to debug code and communicate results clearly
+
+Desired Experience and Skills
+
+- Coursework or projects in circuits, digital design, or verification
+
+- Git and Linux
+
+- Exposure to SystemVerilog, Verilog-AMS, UVM, or analog simulation
+
+- Experience with LLM tooling, RAG, or agent frameworks
+
+The typical pay range for an Engineering intern across the U.S. is currently USD $29.00 - $49.00 per hour and for a Non-Engineering intern across the U.S. is currently USD $23.00 - $42.00 per hour. Starting pay will depend on level of education, the ultimate job duties and requirements, and work location. Skyworks has different pay ranges for different work locations in the U.S.
+
+Skyworks is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, age, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law. Skyworks strives to create an accessible workplace; if you need an accommodation due to a disability, please contact us at accommodations@skyworks.com.
+
+ Apply now
+
+- Skyworks is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national origin, gender, sexual orientation, gender identity, age, physical or mental disability, genetic factors, military/veteran status or other characteristic protected by law.
+
+- CAREERS HOME
+
+- SKYWORKSINC.COM
+
+- TOP JOB SEARCHES
+
+- VIEW ALL JOBS
+
+- PRIVACY POLICY
+
+- COOKIE CONSENT MANAGER
+
+Copyright 2026 Skyworks Solutions, Inc.
+
+ ×
+ 
+Cookie Consent Manager
+
+This website uses cookies and other tracking technologies to enhance user experience and to analyze performance and traffic on our website. Further information is available in our Cookies Policy and our Privacy Policy.
+
+Required Cookies
+
+These cookies are required to use this website and can't be turned off.
+
+ Required Cookies
+
+ Show More Details
+
+ Required Cookies
+
+ Provider
+ Description
+ Enabled
+
+ SAP as service provider
+
+We use the following session cookies, which are all required to enable the website to function:
+
+- "route" is used for session stickiness
+
+- "careerSiteCompanyId" is used to send the request to the correct data center
+
+- "JSESSIONID" is placed on the visitor's device during the session so the server can identify the visitor
+
+- "Load balancer cookie" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another
+
+ Cookies from provider SAPasserviceprovider are required and cannot be turned off
+
+Functional Cookies
+
+These cookies provide a better customer experience on this site, such as by remembering your login details, optimizing video performance, or providing us with information about how our site is used. You may freely choose to accept or decline these cookies at any time. Note that certain functionalities that these third-parties make available may be impacted if you do not accept these cookies.
+
+ Consent to all Functional Cookies
+
+ Show More Details
+
+ Functional Cookies
+
+ Provider
+ Description
+ Enabled
+
+ Bowen Craggs
+
+"EnglishNo"/"EnglishYes" cookies are set to indicate the user rejected/accepted the invitation to take a visitor survey. "EnglishNo" would prevents the user from being asked to take the survey again for 90 days.
+
+ Consent to cookies from provider BowenCraggs
+
+ Confirm My Choices
+
+ Accept All Cookies

@@ -1,0 +1,237 @@
+Software Development Engineer Intern - Artificial General Intelligence — Amazon
+Boston, MA • Seattle, WA • Bellevue, WA • Sunnyvale, CA
+https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027
+Posted: 2026-11-23
+
+Software Development Engineer Intern - Artificial General Intelligence (Summer 2027) - Job ID: 10606968 | Amazon.jobs
+Skip to main content
+
+×
+
+- 
+Home
+
+- 
+Teams
+
+- 
+Locations
+
+- 
+Job categories
+
+- 
+My career
+
+- My applications
+
+- My profile
+
+- Account security
+
+- Settings
+
+- Sign out
+
+- 
+Resources
+
+- Accommodations
+
+- Benefits
+
+- Inclusive experiences
+
+- How We Hire
+
+- Leadership principles
+
+- Working at Amazon
+
+- FAQ
+
+Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)
+
+Job ID: 10606968 | Amazon.com Services LLC
+
+Apply now
+
+View transcript
+
+Description
+
+There’s a universe of opportunity at Amazon.
+
+At Amazon, your career doesn’t follow a straight line. It accelerates, twists, and challenges you in ways you never expected. From the moment you join, you’re part of something big: building products or services that reach millions and shaping how people live, work, and connect every day. This is where your ideas turn into real impact.
+
+You’ll work with world class tools, global platforms, and systems built to operate at an extraordinary scale. You’ll move fast, experiment and launch solutions that matter. With endless opportunities to explore across teams and roles, you’ll learn quickly, apply what you know and discover skills you didn’t know existed. This is an environment designed for builders who want to see the impact of their work in the world. Ready to start your adventure?
+
+What’s in it for you?
+
+An internship at Amazon means real responsibility from day one. You’ll build, test, and learn alongside people who want to see you succeed, while making an impact that reaches far beyond campus.
+
+Do you want to solve real customer problems through innovative technology? Do you enjoy working on scalable services in a collaborative team environment? Do you want to see your code directly impact millions of customers worldwide?
+
+Our Software Development Engineer (SDE) interns use modern technology to solve complex problems while seeing their work's impact first-hand. The challenges SDE interns solve at Amazon are meaningful and influence millions of customers, sellers, and products globally. We seek individuals passionate about creating new products, features, and services while managing ambiguity in an environment where development cycles are measured in weeks, not years. 
+
+At Amazon, we believe in ownership at every level. As an SDE intern, you'll own the entire lifecycle of your code - from design through deployment and ongoing operations. This ownership mindset, combined with our commitment to operational excellence, ensures we deliver the highest quality solutions for our customers.
+
+We're looking for curious minds who think big and want to define tomorrow's technology. At Amazon, you'll grow into the high-impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth.
+
+By applying to this position, your application will be considered for Summer 2027 internship roles. All intern roles require in-person work and are 12 weeks in duration, starting in May/June and ending in August/September. 
+
+Amazon internships across all seasons are full-time positions, and interns should expect to work in office, Monday-Friday, up to 40 hours per week typically between 8am-5pm. Specific team norms around working hours will be communicated by your manager. Interns should not have conflicts such as classes or other employment during the Amazon work-day. Applicants should have a minimum of one quarter/semester/trimester remaining in their studies after their internship concludes.
+
+Key job responsibilities
+
+• Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services that delight our customers, while participating in technical discussions to drive solutions forward.
+
+• Design and develop scalable solutions using cloud-native architectures and microservices in a large distributed computing environment.
+
+• Participate in code reviews and contribute to technical documentation.
+
+• Build and maintain resilient distributed systems that are scalable, fault-tolerant, and cost-effective.
+
+• Leverage and contribute to the development of GenAI and AI-powered tools to enhance development productivity while staying current with emerging technologies. 
+
+• Write clean, maintainable code following best practices and design patterns.
+
+• Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties.
+
+• Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues.
+
+A day in the life
+
+As an intern, you will be matched to a manager and a mentor and will have the opportunity to influence the evolution of Amazon technology and lead critical projects early in your career.
+
+In addition to working on an impactful project, you will have the opportunity to engage with Amazonians for both personal and professional development, expand your network, and participate in activities with other interns throughout your internship. No matter the location of your internship, we give you the tools to own your project and learn in a real-world setting.
+
+Basic Qualifications
+
+- Are enrolled in a academic program that is physically located in the United States
+
+- Are enrolled in a Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Electrical Engineering, or majors relating to these fields
+
+- Knowledge of computer science fundamentals such as object-oriented design, operating systems, algorithms, data structures, and complexity analysis
+
+- Are 18 years of age or older
+
+- Experience with at least one modern language such as Java, Python, C++, or C# including object-oriented design
+
+- Work 40 hours/week minimum and commit to 12 week internship maximum
+
+- Experience using AI-assisted development tools in academic or professional settings
+
+Preferred Qualifications
+
+- Knowledge of programming languages such as C/C++, Python, Java or Perl
+
+- Experience with distributed, multi-tiered systems, algorithms, and relational databases
+
+- Experience in optimization mathematics such as linear programming and nonlinear optimization
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The starting pay for this position is listed below. Starting Day 1 of employment, Amazon offers EAP, Mental Health Support, Medical Advice Line, 401(k) matching. Learn more about our benefits at https://hiring.amazon.com/why-amazon/benefits. 
+
+Bellevue, WA, USA - 109,650.00 USD Annually
+
+Boston, MA, USA - 109,650.00 USD Annually
+
+Seattle, WA, USA - 109,650.00 USD Annually
+
+Sunnyvale, CA, USA - 126,140.00 USD Annually
+
+Job details
+
+- 
+
+- USA, MA, Boston
+
+- USA, CA, Sunnyvale
+
+- USA, WA, Bellevue
+
+- USA, WA, Seattle
+
+- 
+
+Internships for students
+
+- 
+
+Software Development
+
+Share this job
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+JOIN US ON
+
+- 
+
+- 
+
+- 
+
+- 
+
+DOWNLOAD OUR APP
+
+- 
+
+- 
+
+Find Careers
+
+- Job Categories
+
+- Teams
+
+- Locations
+
+- Military careers
+
+- Hourly
+
+Working At Amazon
+
+- Culture
+
+- Benefits
+
+- Amazon Newsletter
+
+- Inclusive experiences
+
+- Leadership Principles
+
+Help
+
+- FAQ
+
+- How We Hire
+
+- Application status
+
+- Accommodations
+
+- Legal disclosures and notices
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Veterans, military spouses, and people with disabilities are encouraged to apply.
+
+Privacy and DataImpressum
+
+© 1996-2026, Amazon.com, Inc. or its affiliates

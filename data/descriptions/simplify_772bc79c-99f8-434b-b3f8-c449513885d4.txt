@@ -1,0 +1,86 @@
+AI Product Intern — Brain Co.
+SF
+https://jobs.ashbyhq.com/brainco/28c6cd2f-b609-4ca6-a2f6-adfa3d679d0b/application?embed=true
+Posted: 2026-09-12
+
+OUR MISSION
+
+Rebuild how the world works, to make institutions work better for the people they serve.
+
+
+
+
+ABOUT BRAIN CO.
+
+Brain Co. builds AI-native operating systems for large, regulated institutions. Each system is built for a specific industry, powered by agents that push real workflows forward. Underneath it all is Atlas, our proprietary platform that keeps customers in control, secure by design, and never locked into one model.
+
+
+
+
+WHY NOW
+
+Brain Co. is entering its next phase of production deployments on a national scale with an elite team built from Palantir, Google, Meta, and Nvidia, and a growing footprint across government, insurance, health, and financial services.
+
+Joining now means shaping both the company and a new category of applied AI. Every project here ships to production and is expected to create measurable customer value and impact.
+
+You'll work alongside exceptional peers on some of the hardest problems in applied AI. It’s the kind of work you'll still be proud of in ten years from now.
+
+
+ABOUT THE ROLE
+
+As an AI Product Intern, you will work closely with engineers, researchers, and product leaders to help design, build, and deploy AI-powered software solving real-world problems. This is a highly hands-on role where you’ll gain exposure to the full product lifecycle, from understanding customer needs to shipping production-grade AI applications.
+
+You’ll contribute directly to live projects used by governments, healthcare systems, and industrial partners, while learning how cutting-edge AI is turned into real, scalable products.
+
+
+IN THIS ROLE, YOU WILL:
+
+Build & Ship Real Products: Support the design and development of AI-powered features across front-end, back-end, and data workflows. Help prototype and ship internal tools and customer-facing applications using modern web technologies
+
+Learn Product + Engineering in Practice: Work with product managers and engineers to translate customer problems into clear product requirements. Gain exposure to how AI models are integrated into real-world software systems
+
+Collaborate Closely: Partner with engineers, researchers, and operators to test, iterate, and improve AI-driven workflows. Participate in design discussions, sprint planning, and code reviews
+
+Optimize & Improve: Assist with improving performance, reliability, and usability of deployed applications. Help analyze data, evaluate AI outputs, and iterate based on real customer feedback
+
+Make a Real Impact: Contribute to projects modernizing government workflows, improving healthcare outcomes, or optimizing critical infrastructure. See your work deployed and used by real users — not just internal demos
+
+
+YOU WILL THRIVE IF YOU:
+
+ - Are a current undergraduate students, specifically juniors and seniors graduating no later than June 2028, pursuing a degree in Computer Science, Machine Learning, Data Science, or a related field
+
+ - Have experience with software development fundamentals (through coursework, internships, or personal projects).
+
+ - Are familiar with or excited to learn technologies like Python, TypeScript, React, REST APIs, and cloud platforms
+
+ - Are curious about AI systems, product thinking, and real-world applications of machine learning
+
+ - Enjoy solving ambiguous problems and learning quickly in fast-paced environments
+
+ - Communicate clearly, collaborate well, and take ownership of your work
+
+ - Are excited to work directly on impactful problems rather than purely theoretical projects
+
+
+INTERNSHIP DETAILS & BENEFITS
+
+ - Dates: May 31, 2027 - Aug 6, 2027 or July 5, 2027 - September 10, 2027
+
+ - Competitive internship compensation
+
+ - Hands-on mentorship from experienced AI engineers and researchers
+
+ - Opportunity to work on real production systems used globally
+
+ - Potential return-offer consideration for future internships or full-time roles
+
+ - Daily lunches (if onsite)
+
+
+COMPENSATION
+
+The base salary range for this internship role is $8,000-10,000 per month plus a stipend for housing. We publish this range for every internship role, as a matter of policy regardless of whether local law requires it. Actual pay will depend on scope, skills, experience.
+
+ 
+ 

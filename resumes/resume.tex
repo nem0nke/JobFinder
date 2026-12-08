@@ -1,0 +1,215 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+
+% Honestly Dk which one is better
+\begin{center}
+    \textbf{\LARGE \scshape Andy Wong} \\ \vspace{1pt}
+    \small 929-421-8413 $|$ \href{}{\underline{andywong12309@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/andy-wong-bu/}
+    {\underline{linkedin.com/in/andy-wong-bu/}} $|$
+    \href{https://github.com/nem0nke}{\underline{github.com/nem0nke}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+        {Binghamton University}{May 2029}
+        {Bachelor of Science in Computer Science}{}
+        \resumeItemListStart
+        \resumeItem{\textbf{Relevant Courses}: Data Structures and Algorithms, Operating Systems, Hardware Fundamentals}
+        \resumeItem{GPA: 3.8/4.0}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd %to be worked on
+
+%
+
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+    % {Software Engineer I}{Oct 2014 - Sep 2016}
+    % \resumeItemListStart
+    %     \resumeItem{Apache Beam}
+    %      {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+    % \resumeItemListEnd
+    % \resumeSubHeadingListEnd
+%-------------------------------------------
+
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+      \resumeSubheading
+      {PatternGeeks}{August 2026 - September 2026}
+      {Data Science Intern}{New York}
+      \resumeItemListStart
+        \resumeItem{Analyzed \textbf{700+} brainwave recordings testing either Random Forest models or Fourier transform utilizing \textbf{Pytorch} to combine brainwave data from three independent datasets using frequency-domain signal processing to assess performance between individual datasets and pooled datasets}
+        \resumeItem{Improved event-level seizure sensitivity from \textbf{2\% to 46\% and from 70\% to 72.5\%} across individual datasets by training a transformer model on pooled EEG data from three independent sources}
+        \resumeItem{Collaborated in a three person team to improve upon an existing \textbf{Github repo and Azure workflow}, developing code to display graphs comparing standalone and pooled model results to be implemented in a paper on seizure detection}
+    \resumeItemListEnd
+    
+    \resumeSubheading
+      {America on Tech}{June 2025 - June 2026}
+      {Program Participant}{New York}
+      \resumeItemListStart
+        \resumeItem{Developed AI-powered diet planning chatbot utilizing \textbf{ChatGPT API} for prompt engineering, incorporating machine learning concepts, AI ethics, and business requirements to ensure the application addressed potential risks of AI-generated recommendations}
+        \resumeItem{Built and presented a responsive website utilizing \textbf{HTML, CSS, and Bootstrap} in a team of five, and pitched in a shark-tank styled competition over an audience of \textbf{50+ participants}}
+    \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Personal Projects}
+
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\href{}{\textbf{E-Commerce Website}} $|$ \emph{HTML/CSS, Bootstrap}}{}
+          \resumeItemListStart
+            \resumeItem{Designed and refined website layouts to improve user experience with interactive UI components based on usability and layout consistency using bootstrap}
+            \resumeItem{Developed an online payment system integrating card transactions with PayPal to process and route customer payments through a secure checkout workflow }
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\href{}{\textbf{Autonomous Vehicle}} $|$ \emph{Arduino, C++, Fusion 360}}{}
+          \resumeItemListStart
+            \resumeItem{Developed an autonomous vehicle capable of rotational movement built on TETRIX kits and 3D printed components designed in Fusion 360, overcoming budgeting constraints by designing a vehicle from scratch over an existing kit}
+            \resumeItem{Programmed \textbf{Arduino-based control} system in C++ to control vehicle movement, servo motors, and camera based detection}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\href{}{\textbf{EEG Sleep Stage Analysis}} $|$ \emph{Python, MNE, YASA, PyTorch/Pandas}}{}
+          \resumeItemListStart
+            \resumeItem{Processed EEG recordings using \textbf{MNE} and Fast Fourier Transform analysis to visualize signals and quantify power across Delta, Theta, Alpha, Beta, and Gamma frequency bands}
+            \resumeItem{Extracted features from 30-second EEG intervals and used \textbf{YASA's LightGBM} classifier to predict sleep stages}
+            \resumeItem{Generated sleep-stage probability distributions and hypnograms to visualize predicted sleep patterns throughout EEG recordings}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+    
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills \& Activities} %maybe change to job skills
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Languages}{: Python, Java, JavaScript, Lua, HTML/CSS}\\
+      \textbf{Frameworks \& Libraries}{: PyTorch, Pandas, MNE, YASA, Bootstrap}\\
+      \textbf{Tools}{: Azure, Docker, Git, Arduino, Fusion 360}\\
+      \textbf{Activities}{: Binghamton StackHacks Project Team, Binghamton University Rover Team, America on Tech}\\
+    }}
+ \end{itemize} 
+
+
+\end{document}

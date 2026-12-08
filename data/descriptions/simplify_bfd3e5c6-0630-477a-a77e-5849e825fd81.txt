@@ -1,0 +1,59 @@
+Computer Science Intern - Summer Program — AnaVation
+San Antonio, TX
+https://jobs.lever.co/anavationllc/a5c70b6a-2d16-4774-9043-677456614b1b/apply
+Posted: 2026-09-08
+
+AnaVation is currently looking for hard working, bright, and energetic undergraduate students to join our 2027 Summer Internship Program. We have opportunities to support software design, coding, debugging, cyber security and data science focuses. 
+ 
+Overview of Internship Program: 
+The summer program offers a ten-week paid internship with AnaVation.  This will be a remote internship but the team will be local to San Antonio, TX so in person collaboration will be possible.  The internship program is a combination of mentoring, learning activities, and project work designed to give broad exposure to the inner workings of a government contracting small business and professional information technology development and support. The nature of the assignments will vary, allowing opportunity to exercise customization and creativity, while providing a practical and challenging business experience. 
+ 
+Lunch & Learn series with company management and technical leaders 
+Professional/Career development workshops and activities 
+ 
+
+
+Responsibilities include but not limited to: :
+- Cyber Security techniques for offensive and defensive missions 
+
+- Creating custom software applications; including, idea, development, and testing 
+
+- Developing technology demonstrations leveraging commercial cloud infrastructures (Amazon Web Services (AWS), Microsoft Azure, etc.) 
+
+- Assessment of new application ideas 
+
+- Research competitor offerings. 
+
+- Develop applications (coding, programming) as team and demonstrating a prototype at the end of the internship to company leadership.
+
+Qualifications: :
+- Must be a US citizen with ability to obtain a US Government security clearance. We will offer the opportunity to sponsor successful candidates for a Security Clearance 
+
+- Computer Science Major with targeted graduation date of May 2028. 
+
+- Applicants should have excellent analytical and math skills, with the ability to work in teams. 
+
+- Minimum 3.0 grade point average 
+
+- Computer literacy; proficient in the Microsoft Office Suite 
+
+- Demonstrated work ethic, goal-oriented, and history of academic success. 
+
+- Excellent written and verbal communication skills, critical thinker, leader, team player, and self-managed learner
+
+Preferred Qualifications: :
+- Experience with a group programing project. 
+
+- Experience with Agile Processes especially Scrum 
+
+- Proficient in Java and Python 
+
+- Experience with Front End and/or Back End development. 
+
+- Experience with NodeJS 
+
+- Experience with GIT 
+
+- Experience with Cloud Systems (AWS, Azure, Google Cloud) 
+
+- Developing software projects as a hobby.

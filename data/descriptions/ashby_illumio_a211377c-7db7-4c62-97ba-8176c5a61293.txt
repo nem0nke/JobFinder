@@ -1,0 +1,108 @@
+Engineering Intern, Architecture Platform — Illumio
+Sunnyvale, California - HQ
+https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293
+Posted: 2026-11-24
+
+ONWARDS TOGETHER!
+
+Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud environments – stopping the spread of attacks before they become disasters.
+
+Recognized as a Leader in the Forrester Wave™ for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the infrastructure, systems, and organizations that keep the world running.
+
+
+THIS IS A 12 WEEK INTERNSHIP PROGRAM BEGINNING ON MAY 24TH 2027 OR JUNE 21ST 2027. 
+
+
+
+LOCATION: ONSITE AT HEADQUARTERS IN SUNNYVALE, CA
+
+
+
+OUR TEAM'S VISION: 
+
+Illumio’s Architecture/Platform team designs the scalable, secure, and resilient systems that power our cloud-based cybersecurity platform. As an Architecture Platform Engineering Intern, you’ll work on foundational infrastructure, distributed systems and analytics, based on rules, statistics and ML/AI that support Illumio’s mission to empower organizations to contain breaches before they become cyber disasters. This internship offers hands-on experience with cloud-native technologies, architectural design patterns, applied AI and machine learning and distributed systems at scale. You’ll collaborate with senior architects and engineers to solve real-world challenges and contribute to the evolution of our platform.
+
+
+
+
+YOUR IMPACT:
+
+ - Investigate and implement distributed systems at scale aspects of the cloud-based analytics platform focusing on cybersecurity
+
+ - Investigate and implement AI/ML for analytics, and automating/simplifying workflows
+
+ - Help identify and solve scalability issues, ensuring the platform can handle increasing loads and larger customer bases.
+
+ - Tackle complex scalability challenges by proposing innovative and efficient technical solutions.
+
+ - Learn developing and deploying Applied AI/ML/Agentic solutions at scale.
+
+ - Develop a good understanding of full stack (front-end and back-end integration) development, especially in systems that handle large datasets.
+
+ - Strong communication and teamwork skills, with the ability to collaborate effectively across teams.
+
+ - Passion and interest in building efficient, highly scalable systems and improving user experience.
+
+ - Be empowered to take ownership of your own summer project where you provide technical solutions for real world problems. You will get to own the design, implementation, and quality of your work.
+
+ - Be an active participant of an existing engineering scrum team. Here you’ll learn Agile development and have daily interactions with your peers.
+
+
+YOUR TOOLKIT:
+
+ - Currently enrolled in a full-time bachelors or masters Computer Science, Software Engineering, or a related field degree-seeking program with an expected graduation date in Winter 2026/Spring 2027.
+
+ - Proficiency in at least one programming language such as Java, Go, Python or Ruby .
+
+ - Familiarity with web development technologies (e.g., REST APIs, front-end frameworks) is a plus.
+
+ - Familiarity with applied AI/ML, scaling ML use of LLMs
+
+ - Familiarity with Git or other version control systems.
+
+ - Exposure to or knowledge of scalability, distributed systems, or cloud computing (could be a part of curriculum / coursework).
+
+ - Excellent problem-solving, analytical skills, and attention to detail.
+
+ - Ability to work independently and as part of a team.
+
+ - Strong communication and interpersonal skills.
+
+ - A passion for learning and continuous improvement.
+
+
+EXTRA PERKS!
+
+To support you throughout your internship, Illumio interns can look forward to:
+
+ - Stipend: A stipend to help support you during your internship.
+
+ - Events & Experiences: Fun and meaningful events providing opportunities to connect with fellow Illumineers to build new skills and experience our culture.
+
+ - Giving Back: Opportunities to volunteer and make an impact in our community.
+
+ - Meals & Snacks: Stay fueled with a fully stocked office, snacks and beverages, plus catered lunch from local restaurants every day!
+   
+    
+
+#LI-PO1 #LI-ONSITE
+
+ 
+
+Candidates selected for an internship must have valid U.S. work authorization for the full duration of the internship. Illumio does not provide immigration sponsorship for internship positions; however, candidates who are independently eligible for employment authorization, including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered.
+
+ 
+
+Any required employment authorization must be in place before employment begins. If an intern is later considered for a full-time position, any need for future immigration sponsorship will be evaluated separately under Illumio’s immigration policy and the requirements of the position.
+
+Our Commitment
+
+
+
+Illumio believes that an environment of unique backgrounds, experiences, viewpoints, and individual contributions creates a culture of belonging, drives our future, and makes us stronger together in support of our customers and their success.
+
+
+
+All official job offers from our company are extended directly by our recruitment team and will be sent through an official E-Signature document for your review and signature. Please be aware that we do not ask for any personal information in the process of extending offers of employment, such as financial details or social security numbers. Upon acceptance of any offer, we will request such information as part of the onboarding process prior to or on your first day of employment, and only after completing a background check through an authorized third-party vendor. If you receive any communication asking for personal details outside of these processes, please contact us immediately to verify the authenticity of the request. Your security is important to us, and we are committed to a safe and transparent hiring experience.
+
+For roles in San Francisco and Los Angeles: Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Illumio will consider for employment qualified applicants with arrest and conviction records.

@@ -1,0 +1,74 @@
+Software Engineer Intern - ASU — Uplinq
+Scottsdale, AZ
+https://ats.rippling.com/uplinq/jobs/db54b553-b172-4569-ac5f-933a5f8a8d8c
+Posted: 2026-11-19
+
+Software Engineer Intern - ASU
+
+Software Engineer Intern - ASU
+
+About Uplinq
+
+Uplinq is an AI-powered bookkeeping and tax company for small businesses. We built our own platform to handle the manual work, so our tax and accounting team can spend their time on the judgment calls, the accuracy, and the clients they actually like talking to. We're venture-backed and growing fast, and we're looking for good people to grow with us.
+
+On-site internship in Old Town Scottsdale. Open to ASU students and recent grads.
+
+About the role
+
+As a Software Engineer Intern at Uplinq, you'll build real software for the small businesses that use our AI Bookkeeper. You'll work alongside our engineers, ship code customers use, and learn how a small team moves fast with AI. This internship is built to lead to a full-time engineering role for the right person.
+
+What you'll do
+
+- Build and ship features in our web app using React, Next.js, and TypeScript
+
+- Help pull structured data from invoices, tax documents, and bank statements
+
+- Test and improve the AI workflows behind our AI Bookkeeper
+
+- Work with our PostgreSQL data to find patterns and fix problems
+
+- Use AI tools to write, test, and review code faster
+
+What we're looking for
+
+- ASU student or recent grad in computer science, software engineering, data science, or a related field
+
+- Coursework or projects in TypeScript, JavaScript, or Python
+
+- Something you built that you can show us (GitHub, portfolio, or a live link)
+
+- Everyday use of AI tools like ChatGPT or Claude
+
+- Curiosity about how small businesses run (no accounting background needed)
+
+- React, SQL, or AWS experience (a plus)
+
+What you get
+
+- Paid, hands-on engineering work on a product customers use every day
+
+- Mentorship from our engineering team
+
+- Real time in our stack: React, Next.js, TypeScript, PostgreSQL, and AWS
+
+- A path to a full-time engineering role
+
+Pay and schedule
+
+$24 to $40 per hour, depending on experience. 15 to 20 hours a week, with flexible hours between 8 AM and 5 PM. One semester, starting January 11, 2027.
+
+The pay range for this role is:
+
+24 - 40 USD per hour (Uplinq)
+
+Apply now
+
+Technology
+
+Scottsdale, AZ
+
+Share on:
+
+Apply now
+
+Terms of servicePrivacyCookiesPowered by Rippling

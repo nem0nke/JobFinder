@@ -1,0 +1,48 @@
+AI Intern — Vertiv
+Westerville, OH • Fort Lauderdale, FL • Huntsville, AL
+https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620
+Posted: 2026-11-19
+
+Position Summary
+
+Vertiv's MindOps team is looking for a motivated intern or recent graduate to help accelerate how our engineering organization builds, tests, and ships products using AI. Working alongside Core Engineering, you'll drive adoption of AI-powered tools across software, firmware, and hardware teams, build intelligent agents that automate repetitive engineering and business work, and measure the business impact of those tools for executive leadership.
+Responsibilities
+
+- Design AI agents that run multi-step workflows across email, Teams, GitLab, and SharePoint
+
+- Build agents that review code and merge requests
+
+- Automate test documentation and end-of-line test workflows with manufacturing and test engineering teams
+
+- Create reusable training content for AI tool adoption across the organization
+
+- Gather data on throughput, quality, and ROI for presentations to Vertiv's executive leadership
+
+- Support the growth of Cursor and Grok Bot agentic agents across engineering teams
+
+Qualifications
+
+Required:
+
+- Current student or recent graduate with a degree in Computer Science, Computer or Electrical Engineering, Information Systems Management, Data Science, or a related field
+
+- Curiosity about generative AI and agentic systems with eagerness to apply them to real engineering problems
+
+- Comfortable programming in Python or a similar language
+
+- Familiarity with Git and modern development tools
+
+- Ability to explain technical work clearly to both engineers and business leaders
+
+- Self-starter who learns fast and enjoys turning messy manual processes into reliable automated ones
+
+Preferred:
+
+- Experience with LLMs, prompt engineering, or AI agent frameworks
+
+- Data analysis experience
+
+#LI-RB1
+
+
+

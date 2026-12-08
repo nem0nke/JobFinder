@@ -1,0 +1,110 @@
+Salesforce Software Engineer Intern — Tactile Medical
+Minneapolis, MN
+https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009
+Posted: 2026-12-04
+
+At Tactile Medical, we specialize in developing at-home therapy devices to treat lymphedema, chronic venous insufficiency and respiratory illnesses.
+
+Tactile Medical is offering internship opportunities for students who are seeking to accelerate their professional experience and career trajectory. Join a driven organization that is a compassionate leader in helping people living with chronic illnesses live better lives with at home therapy devices. 
+
+In this 11-week internship program, our interns will start out in our corporate headquarters campus in Minneapolis, MN for the first three days to learn from leaders across the entire organization. Our leaders will walk through how each of Tactile Medical's collaborative teams identify patients, provide them with care, and ensure their lives are improved. We will provide an exclusively transparent view on how we at Tactile embrace change by proactively innovating our products, processes, and challenge each other. 
+
+After the first three days on campus, each intern is paired with a mentor and team to dive into everyone’s specialized internship focus. Our interns will be given an authentic experience by working through real professional scenarios and contributing to meaningful projects. On the final day, our interns will return to campus to celebrate their accomplishments and reflect on how they made a direct impact on helping people live a better quality of life. 
+
+Program Details 
+
+- 11-week program, first three days and the last day at our Minneapolis corporate office (weeks of 6/7/27-8/16/27) 
+
+- Full time during normal business hours (40 hours a week, Monday through Friday) 
+
+- Tours of different sites and departments (Manufacturing, Sales, Clinical, and others) 
+
+- One on one mentorship provided for each intern 
+
+- Social and community outreach events 
+
+- Team building and career development activities 
+
+- Gain industry knowledge from a leading medical device company 
+
+- Live our corporate values to help improve peoples' lives 
+
+- Networking with our interns and professionals from a variety of departments 
+
+- Learn from a personal internship to gain applicable professional skills and experience 
+
+- Present internship accomplishments on final day of internship program 
+
+- Competitive hourly pay rate ($24/hr. for Summer 2027) 
+
+- Possible contribution towards academic credits 
+
+- Responsibilities 
+
+- Develop, debug, and test software in support of the Salesforce CoE team 
+
+- Assist with developing, implementing workflow automation on our Salesforce.com platform using a combination of declarative and programmatic solutions on the platform. 
+
+- Create proof of concept code to evaluate ideas, explore new processes and technologies 
+
+- Support and participate in all phases of the software development life cycle, including requirements analysis, design, implementation, integration, and test of mobile and desktop applications. 
+
+- Assist in technical POCs to create innovative technical solutions 
+
+- Create, manage, and maintain documentation 
+
+- The internship will require you to: 
+
+- Work independently and collaboratively with a mentor and/or team 
+
+- Organize and manage assigned tasks in a timely manner 
+
+- Problem solve and critically think through obstacles 
+
+- Apply new knowledge and data to accurately complete assignments 
+
+- Embrace working toward the end goal of helping others live a better quality of life 
+
+Qualifications 
+
+Education & Experience 
+
+Required 
+
+- Enrollment in an accredited bachelor's degree program as a rising Sophomore, Junior, or Senior 
+
+- Enrolled in Computer Science, Engineering, or similar related degree 
+
+- Proficient with code development in a modern functional or object oriented programming language such as C#, Java, Javascript, Python, SQL, etc. 
+
+- Must be legally authorized to work in the United States without the need for employment sponsorship, now or at any time in the future 
+
+- Strong academic track record (GPA of 3.0 or above) 
+
+- Able to commit to the full 11-week internship program (weeks of 6/7/27-8/16/27) 
+
+- Able to work 40 hours per week on a hybrid schedule in Minneapolis, MN 
+
+Preferred 
+
+- Familiar with Agile and Scrum software development processes 
+
+- Work collaboratively and efficiently on a fast-paced international team in a virtual environment 
+
+- Relevant work or internship experience in a professional setting (e.g., internships, externships, co-ops, summer positions, school jobs, and others) 
+
+- Relevant course work or research experience relating to internship 
+
+- Experience using Microsoft Office Suite (e.g., Word, Excel, Outlook, PowerPoint, and others)
+
+Our total compensation package includes medical, dental and vision benefits, retirement benefits, employee stock purchase plan, paid time off, parental leave, family medical leave, volunteer time off and additional leave programs, life insurance, disability coverage, and other life and work wellness benefits and discounts. Benefits may be subject to generally applicable eligibility, waiting period, contributions, and other requirements and conditions.
+
+Below is the starting salary or hourly range for this position, although offers may differ based on the candidate's location, job-specific knowledge, skills and experience.
+
+US Pay Range
+
+$24—$24 USD
+
+To learn more about our Privacy Statement follow this link - https://tactilemedical.com/privacy-statement/
+
+To learn more about our California Privacy Notice follow this link - https://tactilemedical.com/california-privacy-notice/

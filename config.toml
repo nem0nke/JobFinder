@@ -1,0 +1,138 @@
+# JobFinder configuration. Edit freely — no code changes needed.
+#
+# ADDING A COMPANY: find its careers page and look at where "Apply" links go:
+#   boards.greenhouse.io/<token>  or job-boards.greenhouse.io/<token>  -> greenhouse
+#   jobs.lever.co/<token>                                              -> lever
+#   jobs.ashbyhq.com/<token>                                           -> ashby
+# Then add <token> to the matching list below. Workday / Oracle / Amazon / IBM boards come in
+# through jobwatch-engine (see [engine] at the bottom); other custom sites: track by hand.
+
+[companies]
+greenhouse = [
+  # big tech / consumer
+  "airbnb", "pinterest", "lyft", "reddit", "discord", "dropbox", "roblox", "duolingo",
+  "instacart", "squarespace", "spacex", "waymo", "nuro", "lucidmotors", "verkada", "samsara",
+  # dev tools / infra / AI
+  "stripe", "databricks", "figma", "cloudflare", "datadog", "mongodb", "elastic", "twilio",
+  "okta", "gitlab", "zscaler", "vercel", "anthropic", "scaleai", "sigmacomputing", "asana",
+  # fintech
+  "robinhood", "coinbase", "affirm", "brex", "gusto", "chime", "sofi", "block", "toast",
+  # quant / trading
+  "janestreet", "point72", "imc", "virtu", "akunacapital", "jumptrading", "towerresearchcapital",
+  # other
+  "flexport", "relativity",
+]
+lever = ["palantir", "shieldai", "zoox", "spotify", "wealthfront"]
+ashby = [
+  "openai", "notion", "ramp", "linear", "cohere", "perplexity", "replit", "vanta", "plaid",
+  "modal", "harvey",
+]
+
+# Pretty names for Lever/Ashby boards (Greenhouse supplies its own).
+[display_names]
+openai = "OpenAI"
+shieldai = "Shield AI"
+
+[filters]
+# The title must contain at least one of these (whole word, case-insensitive)…
+title_include = [
+  "software", "engineer", "engineering", "developer", "SWE", "SDE", "backend", "back-end",
+  "frontend", "front-end", "full stack", "full-stack", "fullstack", "infrastructure", "platform",
+  "data", "machine learning", "ML", "AI", "artificial intelligence", "research", "scientist",
+  "analytics", "quant", "quantitative", "trading", "trader", "security", "robotics", "embedded",
+  "firmware", "autonomy", "perception", "computer", "systems", "cloud", "devops", "technology",
+  "technical", "product",
+]
+# …and none of these.
+title_exclude = [
+  "PhD", "Ph.D", "MBA", "Masters", "Master's", "JD", "postdoc",
+  "legal", "counsel", "sales", "marketing", "recruiting", "recruiter", "talent", "people",
+  "human resources", "HR", "accounting", "tax", "audit", "procurement", "supply chain",
+  "business development", "account", "communications", "brand", "content", "graphic",
+  "real estate", "workplace", "facilities",
+  "high school", "graduate", "product design", "product designer", "designer", "UX", "technical writer",
+  "civil", "mechanical", "manufacturing", "supplier",
+  # Seasons that have already passed (today is late 2026). Update this each year.
+  "2026",
+]
+
+[location]
+enabled = true
+# A posting passes if its location mentions any `include` term (or a ", XX" US
+# state code). Otherwise it's dropped only if it mentions an `exclude` term.
+include = [
+  "United States", "USA", "US", "U.S.", "Remote", "New York", "NYC", "New Jersey",
+  "San Francisco", "Bay Area", "Seattle", "Boston", "Chicago", "Austin", "Los Angeles",
+  "Washington", "Pennsylvania", "Philadelphia", "Atlanta", "Denver", "Miami", "California",
+  "Texas", "Massachusetts", "Illinois", "Colorado", "Virginia", "New Mexico",
+]
+exclude = [
+  "London", "UK", "United Kingdom", "England", "Ireland", "Dublin", "Europe", "EMEA", "APAC", "LATAM",
+  "Canada", "Toronto", "Vancouver", "Montreal", "Ottawa", "Waterloo",
+  "India", "Bangalore", "Bengaluru", "Hyderabad", "Pune", "Mumbai", "Delhi", "Gurgaon", "Gurugram", "Chennai",
+  "Singapore", "Australia", "Sydney", "Melbourne", "Japan", "Tokyo", "China", "Shanghai", "Beijing",
+  "Hong Kong", "Taiwan", "Taipei", "Korea", "Seoul", "Philippines", "Manila", "Vietnam", "Indonesia",
+  "Malaysia", "UAE", "Dubai", "Israel", "Tel Aviv",
+  "Germany", "Berlin", "Munich", "France", "Paris", "Netherlands", "Amsterdam", "Spain", "Madrid",
+  "Barcelona", "Poland", "Warsaw", "Krakow", "Switzerland", "Zurich", "Sweden", "Stockholm",
+  "Denmark", "Copenhagen", "Italy", "Milan", "Portugal", "Lisbon", "Romania", "Czech", "Prague", "Estonia",
+  "Serbia", "Belgrade", "Bucharest", "Qatar", "Doha", "Ukraine", "Turkey", "Istanbul", "Egypt", "Nigeria",
+  "Brazil", "São Paulo", "Sao Paulo", "Mexico", "Argentina", "Colombia",
+  "outside US",  # added by the jobwatch-engine bridge for IBM's "City, XX" country codes
+]
+
+# Community-maintained internship list (github.com/SimplifyJobs/Summer2027-Internships).
+# Covers companies on Workday / Oracle / custom career sites that the boards above miss.
+# Every listing is verified as still open before it's added (see jobfinder/verify.py).
+[simplify]
+enabled = true
+url = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
+terms = ["Summer 2027", "Fall 2027", "Spring 2027", "Winter 2027"]   # listing must match one
+categories = ["Software", "AI/ML/Data", "Quant", "Software Engineering", "Data Science, AI & Machine Learning"]
+skip_grad_only = true    # drop Master's/PhD-only listings
+
+# Stricter title rules for this list (its categories are broad — e.g. "AI/ML/Data" includes
+# Power BI / business-analytics roles). The [filters] title_exclude above applies too.
+title_include = [
+  "software", "developer", "SWE", "SDE", "backend", "back-end", "frontend", "front-end",
+  "full stack", "full-stack", "fullstack", "web", "mobile", "iOS", "Android", "application development",
+  "machine learning", "ML", "AI", "AGI", "artificial intelligence", "deep learning", "computer vision",
+  "NLP", "LLM", "foundation model", "foundation models", "foundational models", "SLAM",
+  "data science", "data scientist", "data engineer", "data engineering",
+  "research engineer", "research scientist", "applied scientist", "quant", "quantitative",
+  "algorithm", "algorithms", "infrastructure", "platform", "devops", "cloud", "site reliability", "SRE",
+  "security engineer", "cybersecurity", "robotics", "autonomy", "autonomous", "perception",
+  "embedded software", "firmware", "systems engineer", "compiler", "distributed systems",
+  "computer science", "programming", "automation engineer",
+]
+title_exclude = [
+  "business analyst", "business analytics", "business intelligence", "BI", "Power BI", "analytics intern",
+  "data analyst", "data analytics", "financial", "finance", "underwriting", "actuarial", "IT support",
+  "help desk", "desktop support", "service desk", "operations analyst", "hardware", "electrical",
+  "analog", "RF", "process engineer", "test technician", "quality", "GIS", "BIM", "digital engineering",
+  "clinical", "biology", "chemistry",
+]
+# A title containing one of these is kept even if it hits title_exclude
+# (e.g. "Software Engineer Intern - Finance Programs").
+title_always = [
+  "software engineer", "software engineering", "software developer", "machine learning",
+  "data scientist", "data science", "ML engineer", "AI engineer", "research engineer",
+]
+
+[verify]
+# Jobs that didn't come from the boards above (community list, rows you added to the sheet)
+# get re-checked when their last check is at least this many days old.
+recheck_days = 2
+workers = 10
+
+[engine]
+# jobwatch-engine (a separate git clone). Adds its company list: Greenhouse/Lever/Ashby boards
+# are fetched by JobFinder itself; Workday, Oracle, Amazon, IBM, SmartRecruiters and Rippling run
+# through the engine's own venv (it needs: cd ../jobwatch-engine && python3 -m venv .venv &&
+# .venv/bin/pip install -r requirements.txt). Set enabled = false to turn it off.
+enabled = true
+path = "../jobwatch-engine"   # relative to this folder
+python = ".venv/bin/python"   # relative to the engine folder
+search = "intern"             # keyword search on boards that support it (Workday, Amazon, IBM…)
+max_pages = 10                # pages per company (Workday 20/page, Amazon & Oracle 100/page)
+timeout = 900                 # seconds for the whole engine run

@@ -1,0 +1,282 @@
+Software Engineer Co-op — Klaviyo
+Boston, MA
+https://job-boards.greenhouse.io/klaviyocampus/jobs/7989365003
+Posted: 2026-09-12
+
+Job Application for Software Engineer Co-op (Spring 2027) at Klaviyo Campus
+
+Software Engineer Co-op (Spring 2027)
+
+Boston, MA
+
+Apply
+
+At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job requirements. If you’re a close but not exact match with the description, we hope you’ll still consider applying.
+
+At Klaviyo, our Engineering teams build scalable, high-performance systems that power both our product and the infrastructure behind it. As a Software Engineering Co-op, you'll be part of a fast-paced, collaborative team whose work reaches thousands of customers worldwide. You won't just be writing code. You'll be solving hard problems, shaping how users experience our product, and learning from engineers who've been doing this for a while.
+
+This co-op is your shot to put your software development skills to work in production. You'll be embedded on one of our engineering teams (see overviews below), take on projects that matter to our customers, and build a technical foundation as you make connections across the business.
+
+Our co-ops come from all kinds of coding backgrounds, but they all share one thing: they're excited to build, own, and scale features end-to-end, from scratch. You'll work alongside experienced engineers, take on hard technical problems, and ship code that supports Klaviyo's mission. We're an AI-first company, so you'll be expected to use AI tools to support your work, learn faster, and do your best work here.
+
+How you'll make an impact
+
+- Own features that our 180K+ paying customers rely on daily to reach their consumers and grow their business.
+
+- Take responsibility for the mission, technical direction, and operation of projects with immediate impact.
+
+- Own the full lifecycle of your code: writing it, testing it, shipping it, and making it better over time. Ownership is expected here, not just encouraged.
+
+- Build and ship features that meet a high bar and grow your technical skills while you do it.
+
+- Get hands-on debugging real issues, both locally and in production.
+
+- Contribute to documentation and support your team during incidents (real-world problems teach you things a tutorial never will).
+
+- Work closely with your teammates: ask questions, share ideas, and get better by taking feedback seriously.
+
+- Learn to use the right tool for the job, lean into AI, and keep looking for ways to make things better.
+
+- Put AI at the center of how you work to move faster. Build smarter systems and better workflows from the ground up.
+
+Who you are
+
+- At least one previous software engineering internship or co-op, with hands-on software development experience
+
+- Currently pursuing a degree in Computer Science, Engineering, Data Science, Math/Statistics, or a related field
+
+- Graduating in December 2027 or May/June 2028
+
+- Experience with some of these technologies and languages:
+
+- Python, Django, Typescript, React, Go
+
+- MySQL, Cassandra, Clickhouse, Kafka, Redis
+
+- Amazon Web Services (EC2, RDS, Aurora, etc.), Terraform
+
+- You enjoy working across new technologies and you’re excited to work across the stack from back-end to front-end work
+
+- You love digging into performance and scalability issues to find breakthrough solutions: a slow-loading UI, too many clicks in a workflow, a database query timing out, a queue that won't drain. You believe every problem can be solved, and you'd rather run toward it than around it.
+
+- You enjoy shipping code early and often, working closely with products to build better software based on feedback from thousands of end users.
+
+- You embrace Klaviyo's "always learning" culture. We learn faster together, which is part of why this program happens in person.
+
+- You've already experimented with AI in work or personal projects, and you're excited to find ways to make your work smarter and more efficient.
+
+Co-op logistics
+
+- Our Spring Co-op Program is a paid experience [January 4–June 25] at our Boston, MA headquarters. Co-ops are in office 5 days a week.
+
+- Offers will be team agnostic. Co-ops are placed on a team approximately 30 days from the start of the program. Team placement can be on a full-stack, back-end, or front-end team within any of the pillars.
+
+- Before joining individual teams, all co-ops go through Klaviyo Base Camp, our onboarding experience built to get you up to speed on Klaviyo, our product, and the day-to-day of engineering here.
+
+- Our Boston office is genuinely fun. Lunch is on us 5 days a week, along with free snacks and drinks, ping pong, Nintendo Switch, a golf simulator, and a speakeasy to unwind in.
+
+- Throughout the program, co-ops get together for social events beyond team and project work: a Red Sox game, trips to Versus and Activate, ice cream socials, and Ask Me Anything sessions with Klaviyo's senior leadership.
+
+- Apply before October 7 if you can. We interview and hire on a rolling basis.
+
+Former co-op projects
+
+- Redesigned and refactored the email editor component architecture for performance and scalability, including reusable shared components and testing coverage improvements.
+
+- Developed and deployed a new invite management microservice handling multiple roles, statuses, and integrations with audit logs.
+
+- Built a real-time data ingestion and aggregation pipeline using kinesis and redshift, with monitoring and validation.
+
+- Designed and implemented an automated rollback system that detects new unhandled sentry errors and notifies deployers via Slack.
+
+- Own the WhatsApp double opt-in (DOI) feature end-to-end, integrating backend validation, frontend UI, and monitoring dashboards.
+
+- Integrated AI-assisted tools into build validation pipelines, measuring productivity impact and creating internal best practices guide.
+
+Engineering at Klaviyo
+
+Our engineering teams are organized into pillars to keep the work focused.
+
+- Data Infrastructure: Empower our internal teams and customers to get the best out of our data and agent platforms. underlying capabilities: Agent Platform, CDP revenue, Data Lake usage, Active API endpoints, Accounts with healthy API usage
+
+- MCMI: Own the growth, revenue, and reliability of our mobile channels and all messaging infrastructure.
+
+- Core Infrastructure: Empower our internal engineering, sales, and service teams to be as effective as possible by improving productivity of the eng, product, and design teams.
+
+- Growth Marketing Platform: Give marketers the tools they need to engage with their customers, be successful, and know where they stand.
+
+- AI & Analytics: Applies AI, data, and analytics to automate work, surface insights, and help customers make smarter decisions that maximize Klaviyo Attributed Value (KAV).
+
+- Autonomous Service: Builds AI-powered customer service experiences that help resolve issues, support transactions, and connect customers with human assistance when needed.
+
+- Product Security: Engineer the proactive defenses, detection systems, and response tooling that safeguard Klaviyo's customers and their data.
+
+If you're excited about this role but your background doesn't check every box, apply anyway. Some of the strongest Klaviyos didn't start with a perfect resume match.
+
+This role is not eligible for immigration sponsorship.
+
+Massachusetts Applicants:
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.
+
+Our salary range reflects the cost of labor across various U.S. geographic markets. The range displayed below reflects the minimum and maximum target salaries for the position across all our US locations. The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant experience, education or training, and work location.
+
+In addition to base salary, our total compensation package may include participation in the company’s annual cash bonus plan, variable compensation (OTE) for sales and customer success roles, equity, sign-on payments, and a comprehensive range of health, welfare, and wellbeing benefits based on eligibility. 
+
+Your recruiter can provide more details about the specific salary/OTE range for your preferred location during the hiring process.
+
+Base Pay Range For US Locations:
+
+$49.50 - $60.50 USD
+
+Get to Know Klaviyo
+
+We’re Klaviyo (pronounced clay-vee-oh). We empower creators to own their destiny by making first-party data accessible and actionable like never before. We see limitless potential for the technology we’re developing to nurture personalized experiences in ecommerce and beyond. To reach our goals, we need our own crew of remarkable creators—ambitious and collaborative teammates who stay focused on our north star: delighting our customers. If you’re ready to do the best work of your career, where you’ll be welcomed as your whole self from day one and supported with generous benefits, we hope you’ll join us.
+
+AI fluency at Klaviyo includes responsible use of AI (including privacy, security, bias awareness, and human-in-the-loop). We provide accommodations as needed. 
+
+Klaviyo is committed to a policy of equal opportunity and non-discrimination. We do not discriminate on the basis of race, ethnicity, citizenship, national origin, color, religion or religious creed, age, sex (including pregnancy), gender identity, sexual orientation, physical or mental disability, veteran or active military status, marital status, criminal record, genetics, retaliation, sexual harassment or any other characteristic protected by applicable law.
+
+IMPORTANT NOTICE: Our company takes the security and privacy of job applicants very seriously. We will never ask for payment, bank details, or personal financial information as part of the application process. All our legitimate job postings can be found on our official career site. Please be cautious of job offers that come from non-company email addresses (@klaviyo.com), instant messaging platforms, or unsolicited calls. You can find our Job Applicant Privacy Notice here.
+
+By clicking "Submit Application" you consent to Klaviyo processing your Personal Data in accordance with our Job Applicant Privacy Notice. If you do not wish for Klaviyo to process your Personal Data, please do not submit an application. You can find our Job Applicant Privacy Notice here.
+
+Create a Job Alert
+
+Interested in building your career at Klaviyo Campus? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+First Name*
+
+Last Name*
+
+Preferred First Name*
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Location (City)*
+
+Locate me
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Education
+
+School*
+
+Select...
+
+Degree*
+
+Select...
+
+Discipline*
+
+Select...
+
+Start date month
+
+Select...
+
+Start date year
+
+End date month*
+
+Select...
+
+End date year*
+
+Add another
+
+Preferred Name
+
+LinkedIn Profile
+
+We encourage you to share a link that showcases something you've built and shipped yourself.
+
+This role is located out of our Boston headquarters (located at 125 Summer St., Boston, MA 02111). Are you willing and able to work out out of our Boston office 5 days per week?*
+
+Select...
+
+Are you available for a full-time role (40 hours per week) for the entire duration of the dates listed in the job description? *
+
+Select...
+
+Do you currently have legal work authorization in the country where this position is based?*
+
+Select...
+
+Would you, now or in the future, require immigration sponsorship* for work authorization?*
+
+Select...
+
+*For purposes of these questions, please note that "sponsorship for employment visa status” means an F-1 Form I-983 Training Plan endorsement, F-1 I-20 endorsement, H-1B visa petition, H-1B visa transfer, O-1 visa petition, E-3 visa petition, TN status, and 'job flexibility benefits' (also known as I-140 portability or Adjustment of Status portability). Please ask us if you are uncertain whether you may need immigration sponsorship or desire clarification.
+
+What is your anticipated graduation month/year?*
+
+Select...
+
+What is your GPA?*
+
+Select...
+
+How many prior internship(s) and/or co-op(s) have you completed in software engineering, AI, machine learning or related fields?*
+
+Select...
+
+How did you hear about us?*
+
+Select...
+
+US Voluntary Demographic Questionnaire
+
+At Klaviyo, we strive to make the world more equitable - it's one of our core values. Klaviyos (our employees) believe that everyone deserves a fair shot at success. We strive to be a diverse company, where we seek opinions and experiences different from our own. Individuals seeking employment at Klaviyo are considered without regard to race, ethnicity, citizenship, national origin, color, religion or religious creed, age, sex (including pregnancy), gender identity, sexual orientation, physical or mental disability, veteran or active military status, marital status, criminal record, genetics, retaliation, sexual harassment or any other characteristic protected by applicable law.
+
+Please note that any information you provide in the following questions will be kept confidential, will not be associated with your application and will not impact your recruiting process. All information will be anonymized and reviewed quarterly, strictly in aggregate, to find ways to improve our recruiting processes. Self-identification is completely voluntary. To learn more about our job applicant privacy policy, please visit our website.
+
+Gender Identity*
+
+Select...
+
+Race/Ethnicity*
+
+Select...
+
+Pronoun*
+
+Select...
+
+Sexual Orientation*
+
+Select...
+
+Submit application

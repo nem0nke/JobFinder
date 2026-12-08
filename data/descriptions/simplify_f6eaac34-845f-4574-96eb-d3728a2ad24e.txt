@@ -1,0 +1,73 @@
+Data Acquisition Software Engineer Co-op — Zus Health
+Boston, MA
+https://jobs.ashbyhq.com/zus-health/985c43c5-3c2a-4174-831d-b53ef0d6308c/application?embed=true
+Posted: 2026-10-14
+
+WHO WE ARE
+
+Zus Health is an AI-native healthcare data platform that brings fragmented patient information together to make it complete, current, and actionable. Through our nationwide data network, platform, and intelligent workflows, we help providers, value-based care organizations, payers, life sciences, and digital health companies drive business results, strengthen provider trust, and improve operational efficiency. Founded in 2021 by Jonathan Bush, co-founder and former CEO of athenahealth, Zus is building the foundation for a more connected, precise, and effective healthcare system.
+
+
+
+ 
+
+
+WHAT WE’RE LOOKING FOR...
+
+We are looking for an eager software engineering co-op to help build the next generation of healthtech tools. This co-op will be part of the Data Acquisition team.  This team is responsible for collecting health data from a broad range of internal and external sources and making that data useful for users of the Zus platform.  The engineer joining this team will help build software that transforms, validates, and enriches data retrieved from healthcare data networks. The ideal candidate will be excited to take on the challenge of unifying diverse health care data sources to bring a clear picture of patient needs to our customers in ways that the developers of said data sources never thought or cared about.
+
+ 
+
+You will work on data pipelines that operate on large scale data using a variety of AWS services ( Lambda, DynamoDB, S3, etc). Go is our language of choice, although we also have some components written in Python. The team is responsible for deploying, maintaining, and operating its pipelines and services.
+
+
+
+
+AS PART OF OUR TEAM, YOU WILL...
+
+ - Roll up your sleeves and build production-ready technology
+
+ - Collaborate with your colleagues to build high quality solutions that scale
+   
+
+
+YOU ARE A GOOD FIT BECAUSE YOU DEMONSTRATE...
+
+ - The ability to overcome challenging obstacles independently.
+
+ - The self-awareness to recognize when outside assistance is needed.
+
+ - The desire to learn about building software in a professional environment
+
+ - The willingness to incorporate feedback into your work
+
+ - A love of solving complex problems
+
+ - A self-starter attitude that shows that you are ready for the fast, and sometimes unstructured, nature of an early startup.
+
+ - Located in the Boston, MA area and willing to join us in the office on a hybrid basis
+   
+
+
+IT WOULD BE AWESOME IF YOU WERE…
+
+ - Interested in working with healthcare data and APIs
+
+ - Able to work on a co-op from January through end of May / early June.
+
+
+WE WILL OFFER YOU…
+
+ - Competitive compensation that reflects the value you bring to the team, and a combination of cash and equity
+
+ - For full-time permanent roles, robust benefits that include health insurance, wellness benefits, 401k with a match,  and unlimited PTO. 
+
+ - Opportunity to work alongside a passionate team that is determined to help change the world (and have fun doing it)
+
+
+
+Please Note: Research shows that candidates from underrepresented backgrounds often don’t apply unless they meet 100% of the job criteria. While we have worked to consolidate the minimum qualifications for each role, we aren’t looking for someone who checks each box on a page; we’re looking for active learners and people who care about disrupting the current healthcare system with their unique experiences.
+
+
+
+We do not conduct interviews by text nor will we send you a job offer unless you've interviewed with multiple people, including the Director of People & Talent, over video interviews. Job scams do exist so please be careful with your personal information.

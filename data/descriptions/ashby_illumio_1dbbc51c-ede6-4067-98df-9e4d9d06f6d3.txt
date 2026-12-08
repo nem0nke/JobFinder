@@ -1,0 +1,116 @@
+Product Manager Intern — Illumio
+Sunnyvale, California - HQ
+https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3
+Posted: 2026-11-23
+
+ONWARDS TOGETHER!
+
+Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud environments – stopping the spread of attacks before they become disasters.
+
+Recognized as a Leader in the Forrester Wave™ for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the infrastructure, systems, and organizations that keep the world running.
+
+
+THIS IS A 12 WEEK INTERNSHIP PROGRAM BEGINNING ON MAY 24TH 2027 OR JUNE 21ST 2027. 
+
+
+
+
+LOCATION: ONSITE (5 DAYS A WEEK) AT HEADQUARTERS IN SUNNYVALE, CA
+
+
+
+
+OUR TEAM'S VISION:
+
+Illumio's Product Management team shapes how enterprises contain breaches and secure their hybrid and multi-cloud environments. We take hard security problems, turn them into sharply defined product capabilities, and partner with engineering from first design through launch and beyond. The work sits at the intersection of strategy and technical depth: weighing capability against simplicity and scale, and keeping the roadmap anchored to what customers need. As an intern, you'll own real work, sharpen your product instincts, and build the habits that separate good PMs from great ones.
+
+
+
+
+YOUR IMPACT:
+
+ - Partner with product managers to shape, spec, and ship features that solve real security problems for enterprise customers
+
+ - Get deep on Illumio's platform, including cloud segmentation and Zero Trust, and see how customers across industries put it to work
+
+ - Synthesize customer input from field teams, support, and internal experts into clear takeaways that influence the roadmap
+
+ - Work across Product, Engineering, Marketing, and Sales to keep strategy and execution in sync
+
+ - Build core PM muscle: prioritization, technical reasoning, customer empathy, and getting things done
+
+
+
+
+YOUR TOOLKIT:
+
+ - Currently pursuing a full-time Bachelor's or Master's in Computer Science, Software Engineering, Information Technology, Network Security, or a related field, graduating Winter 2027 or Spring 2028
+
+ - Genuine curiosity about cloud security, network security, and AI
+
+ - Working familiarity with public cloud (AWS, Azure, GCP), containers, and cloud networking concepts
+
+ - Prior exposure to product management, security, or compliance is a bonus
+
+ - Ability to pick up complex technical topics fast and explain them simply
+
+ - Clear, concise writing and speaking
+
+ - Strong organization and the ability to juggle multiple priorities
+
+ - Comfortable working both on your own and as part of a team to hit deadlines with quality work
+
+
+
+
+WHAT YOU'LL GAIN:
+
+ - Hands-on product management experience at a leading cybersecurity company
+
+ - A view across the full product lifecycle, from idea to launch to iteration
+
+ - Work that ships and helps customers adopt and succeed with the product
+
+ - Mentorship from senior product managers and technical leaders
+
+ - A practical understanding of how technical capabilities become customer value
+
+
+
+EXTRA PERKS!
+
+To support you throughout your internship, Illumio interns can look forward to:
+
+ - Stipend: A stipend to help support you during your internship.
+
+ - Events & Experiences: Fun and meaningful events providing opportunities to connect with fellow Illumineers to build new skills and experience our culture.
+
+ - Giving Back: Opportunities to volunteer and make an impact in our community.
+
+ - Meals & Snacks: Stay fueled with a fully stocked office, snacks and beverages, plus catered lunch from local restaurants every day!
+   
+    
+
+#LI-PO1 #LI-ONSITE
+
+ 
+
+Candidates selected for an internship must have valid U.S. work authorization for the full duration of the internship. Illumio does not provide immigration sponsorship for internship positions; however, candidates who are independently eligible for employment authorization, including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered.
+
+ 
+
+Any required employment authorization must be in place before employment begins. If an intern is later considered for a full-time position, any need for future immigration sponsorship will be evaluated separately under Illumio’s immigration policy and the requirements of the position.
+
+
+
+Our Commitment
+
+
+
+Illumio believes that an environment of unique backgrounds, experiences, viewpoints, and individual contributions creates a culture of belonging, drives our future, and makes us stronger together in support of our customers and their success.
+
+
+
+All official job offers from our company are extended directly by our recruitment team and will be sent through an official E-Signature document for your review and signature. Please be aware that we do not ask for any personal information in the process of extending offers of employment, such as financial details or social security numbers. Upon acceptance of any offer, we will request such information as part of the onboarding process prior to or on your first day of employment, and only after completing a background check through an authorized third-party vendor. If you receive any communication asking for personal details outside of these processes, please contact us immediately to verify the authenticity of the request. Your security is important to us, and we are committed to a safe and transparent hiring experience.
+
+For roles in San Francisco and Los Angeles: Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Illumio will consider for employment qualified applicants with arrest and conviction records.

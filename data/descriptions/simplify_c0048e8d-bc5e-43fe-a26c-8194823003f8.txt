@@ -1,0 +1,231 @@
+Software Development Intern — National Information Solutions Cooperative
+Lake St Louis, MO
+https://job-boards.greenhouse.io/testnisc/jobs/8174090
+Posted: 2026-09-03
+
+Job Application for Intern - Software Development at NISC
+
+Back to jobs
+
+Intern - Software Development
+
+Lake Saint Louis, MO
+
+Apply
+
+About NISC
+
+NISC develops and implements enterprise-level and customer-facing software solutions for over 1200+ energy cooperatives and communication organizations across North America. Our mission is to deliver technology solutions and services that are Member-focused, quality-driven and valued-priced. We exist to serve our Members and help them serve their communities through our innovative software products, services and outstanding customer support. We are an AI-forward company committed to being a technology leader in our industry.
+
+Position Overview: 
+
+This position reports to a Software Engineering Team Lead and will collaborate with other software developers. May work with support staff assigned to design business requirements and with quality assurance personnel. This position is responsible for software development and assisting with the maintenance of NISC’s Utility, Broadband, Financials, Operations software and/or mobile applications.
+
+To Learn more about NISC's internships, click HERE. 
+
+ **Current applications submitted will be under consideration for Summer 2027 (May - August)**
+
+Work Schedule:  
+
+- Hybrid from one of our office locations: 
+
+- Cedar Rapids, IA
+
+- Lake Saint Louis, MO
+
+- Mandan, ND 
+
+- Requirement: Minimum of working 3 days per week out of an office location and ability to work up to all 5 days a week from an office location.
+
+Essential Functions:
+
+- Performs basic research, design and development of software systems.
+
+- Researches, analyzes, and resolves basic software maintenance.
+
+- Assists in the enhancement and/or maintenance of application programs in the business areas listed above within our Application Development Division.
+
+- Follows all established software development methodologies and procedures. 
+
+- Performs quality testing as it relates to both unit and system integration dependent on the tasks assigned.
+
+- Reviews and prioritizes assigned change requests.
+
+- Ensures that all information is appropriately entered and utilized in Confluence and/or the iVUE Support tool.
+
+Desired Job Experience:
+
+- Strong customer orientation.
+
+- Familiarity with Object Oriented Concepts & Languages (Java and it's frameworks, preferred).
+
+- Familiarity with Javascript and it's frameworks (newer Angular versions or Typescript preferred).
+
+- Familiarity with HTLML/CSS/SCSS and enterprise design patterns.
+
+- Familiarity with relational and non relational databases (e.g. Postgres, Oracle, MongoDB, Cassandra)
+
+- Familiarity with Linux and Microsoft Windows.
+
+- Familiarity with cloud technologies (preferably AWS)
+
+- Strong problem solving skills and attention to detail.
+
+- Strong verbal and written, interpersonal, and communication skills.
+
+- Ability to work independently, as well as in a team environment.
+
+- Ability to effectively adapt to change.
+
+- Ability to interact in a positive manner with internal and external contacts.
+
+- Ability to maintain the highest level of professionalism, ethical behavior, and confidentiality.
+
+- Commitment to NISC's Statement of Shared Values.
+
+NISC’s Shared Values & Competencies: 
+
+We’re a cooperative, which means we’re owned by the Members we serve. It also means that our focus is on taking care of our Members and our employees, rather than having a big bottom line. Quality service and innovative technology starts with happy and dedicated employees. Join our team and learn for yourself what sets NISC apart. 
+
+- Integrity – We are committed to doing the right thing – always.
+
+- Relationships – We are committed to building and preserving lasting relationships.
+
+- Innovation – We promote the spirit of creativity and champion new ideas.
+
+- Teamwork – We exemplify the cooperative spirit by working together.
+
+- Empowerment – We believe individuals have the power to make a difference.
+
+- Personal Development – We believe the free exchange of knowledge and information is absolutely necessary to the success of each individual and the organization. 
+
+Desired Education and/or Certification(s):
+
+- ​​High School diploma or equivalency required
+
+- Pursuing Bachelor’s Degree in a computer science related field
+
+Minimum Physical Requirements:
+
+The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. While performing the essential functions of this position, employees must be able to see and communicate. Employees are regularly required to maintain a stationary position, move, and operate computer keyboards or office equipment.
+
+Disclaimer:
+
+Management may modify this job description by assigning or reassigning duties and responsibilities at any time.
+
+Create a Job Alert
+
+Interested in building your career at NISC? Get future opportunities sent straight to your email.
+Create alert
+
+Apply for this job
+
+*
+
+indicates a required field
+
+Autofill my application
+
+First Name*
+
+Last Name*
+
+Preferred First Name*
+
+Email*
+
+Phone
+
+Country*
+
+Phone*
+
+Resume/CV*
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+
+AttachAttach
+
+Dropbox
+
+Enter manuallyEnter manually
+
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Your LinkedIn Profile URL
+
+What is your preferred first name?*
+
+Have you previously worked at NISC or any of its subsidiaries in the past?*
+
+Select...
+
+Are you currently employed at an NISC Member site?*
+
+Select...
+
+How did you hear about this job?*
+
+Select...
+
+If referred to apply, who referred you?
+
+If you have a relative working at NISC, what is their name and relationship?
+
+Why are you interested in this opportunity?*
+
+What locations are you interested in working from? (Select all that apply) *
+
+Atlanta, GA
+
+Cedar Rapids, IA
+
+Lake St. Louis, MO
+
+Mandan, ND
+
+I want to work remotely
+
+If you selected working remotely above, which state would you plan to work remotely from? *
+
+Select...
+
+What percentage of the time are you willing to travel?*
+
+Select...
+
+Target Compensation*
+
+Select...
+
+What is your most recently completed form of education?*
+
+Select...
+
+Are you legally authorized to work in the United States?*
+
+Select...
+
+Do you currently require immigration sponsorship for work authorization? *
+
+Select...
+
+Will you require immigration sponsorship within the next 3-7 years for work authorization? (for example: F1, H1B, H4)*
+
+Select...
+
+If selected for hire, would you like to receive information regarding your first day via text message/SMS? You may receive up to three messages via text by opting in. Message and data rates may apply depending on your mobile plan. You can opt out at any time. *
+
+Select...
+
+If you wish to receive information via text/SMS, please indicate the cell number below. 
+
+Submit application

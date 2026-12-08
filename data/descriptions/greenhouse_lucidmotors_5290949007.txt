@@ -1,0 +1,94 @@
+Power Electronics Control Engineer Intern, Summer 2027 — Lucid Motors
+Newark, CA
+https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007
+Posted: 2026-11-20
+
+About Lucid
+
+At Lucid, we are creating exceptional mobility experiences through innovation to drive the world forward. Built on Lucid’s proprietary technology and software-defined vehicle architecture, our award-winning vehicles bring our “Compromise Nothing™” approach to the global automotive market. That means refusing to choose between performance and sustainability, design and engineering, ambition and integrity. In Lucid Air and Lucid Gravity, we have designed and built vehicles that have redefined their segments, combining exceptional range, performance, design, and expansive space in a single experience. 
+
+We achieve this through deep vertical integration, with design, engineering, and production happening in-house across our global offices and manufacturing facilities. Our teams come from industries around the world, united by a shared commitment to excellence. By refusing to settle, you can help redefine what’s possible and shape the future of mobility.
+
+We are seeking an intern to join our Charging Software team! The Charging Software team at Lucid develops the control strategies, control algorithms, and embedded software for Lucid’s in-house on-board chargers (OBC) and Energy Eco-System, including bidirectional charging/V2X.
+
+This intern will help develop, simulate, and validate power electronics control algorithms for the in-house on-board charger (e.g., PFC and DC/DC stages), from Simulink/PLECS simulation through embedded C implementation and bench testing.
+
+Responsibilities: 
+
+- Support development of control strategies and control algorithms for the in-house on-board charger and Energy Eco-System.
+
+- Build and simulate control models using Simulink and PLECS.
+
+- Support HIL (hardware-in-the-loop) system development and modelling performance optimization.
+
+- Conduct theoretical analysis of power converters and control loops using state-of-the-art techniques and research outcomes.
+
+- Translate control algorithms into embedded C software implementation.
+
+- Test, validate, and troubleshoot controller implementation on the test bench, following high voltage safety practices.
+
+Must Have Skills (Tools/Technologies):
+
+- Coursework/knowledge in power electronics and control theory
+
+- Power electronics topologies for AC/DC and DC/DC conversion (e.g., PFC, DAB, LLC)
+
+- Control design: PID tuning, feedforward control, lead compensators, cascade control
+
+- MATLAB/Simulink and PLECS simulation
+
+- Embedded C programming; familiarity with microcontroller peripherals (ADC, PWM, SPI)
+
+- Ability to read hardware schematics
+
+Nice to Have Skills: 
+
+- Interleaved and phase-shifted PWM techniques
+
+- HIL system experience
+
+- MATLAB code generation and coding guidelines
+
+- Converter efficiency optimization (theory and experiments)
+
+- Product safety concepts and high voltage safety awareness 
+
+Education Preferences:
+
+- Currently enrolled in a Master's or PhD program at an accredited university
+
+- Field(s) of study: Electrical Engineering, Power Electronics, Control Systems or related fields 
+
+Program Information: 
+
+- Timing: May-August, or June-September pending class schedules. 
+
+- Duration of Internship: Our internship program is 12 weeks; the end date is flexible based on individual needs.
+
+- Work Location & Environment: This position will be in Newark, CA, and is fully in-person. You must be prepared to start onsite for your first day of employment. The working environment will be a mix of lab & office work.
+
+- Compensation: Student compensation is based on location and current degree level, non-negotiable ranging from $53 to $72 (subject to changes).
+
+- Relocation: May be provided on a case-to-case basis.
+
+- Housing/Transportation: You must provide your own living arrangements and transportation in the local area.
+
+- Background Check: All offers of employment are contingent on clearing a background check.
+
+- Drug Screening: All offers of employment are contingent on passing a drug screen.
+
+- Medical benefits: Dental, vision, and medical on day 1 for all interns working full-time.
+
+- Visa Sponsorship: Lucid may but is not obligated to sponsor foreign national employees requiring company sponsorship for U.S employment authorization. 
+
+At Lucid, we don’t just welcome diversity - we celebrate it! Lucid Motors is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, national or ethnic origin, age, religion, disability, sexual orientation, gender, gender identity and expression, marital status, and any other characteristic protected under applicable State or Federal laws and regulations.
+
+Compensation & Benefits: Lucid offers a comprehensive and competitive benefits package including medical, dental, and vision insurance; life and disability coverage; paid time off; paid holidays, paid sick leave; and a 401(k) retirement plan. Hourly/non-exempt employees accrue up to 120 hours paid time off, and salaried/exempt employee accrue up to 160 hours paid time off. Eligible employees may also participate in Lucid’s equity program and/or a discretionary annual cash incentive program. Incentive and equity awards, if applicable, are determined based on individual performance, role scope, market considerations, and overall company results, in accordance with the terms of the applicable plans. 
+
+Equal Opportunity: At Lucid, we believe diversity strengthens everything we build. Lucid Motors is proud to be an equal opportunity employer and is committed to providing an inclusive workplace for all. We consider all qualified applicants without regard to race, color, national or ethnic origin, age, religion, disability, sexual orientation, gender, gender identity or expression, marital status, or any other characteristic protected by applicable state or federal laws and regulations. 
+
+Accessibility: Lucid Motors is committed to providing reasonable accommodations for qualified individuals with disabilities. If you need any accommodation to participate in the application process, please contact us at TA-Operations <@> lucidmotors.com. This email address is designated solely for accommodation requests and is not monitored for job applications or resume submissions. To be considered for employment, all applications must be submitted through the Lucid Motors Careers website.
+
+Candidate Data Privacy: By submitting your application, you understand and agree that your personal data will be processed in accordance with our Candidate Privacy Notice. 
+
+To all recruitment agencies: Lucid Motors does not accept agency resumes. Please do not forward resumes to Lucid Motors. Lucid Motors is not responsible for any fees related to unsolicited resumes.

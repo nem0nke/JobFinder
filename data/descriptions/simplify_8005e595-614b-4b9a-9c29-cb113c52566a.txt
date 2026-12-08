@@ -1,0 +1,60 @@
+Software Engineer Intern — PTC
+Boston, MA
+https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943
+Posted: 2026-10-26
+
+Our world is transforming, and PTC is leading the way. Our software brings the physical and digital worlds together, enabling companies to improve operations, create better products, and empower people in all aspects of their business. 
+
+Our people make all the difference in our success. Today, we are a global team of nearly 7,000 and our main objective is to create opportunities for our team members to explore, learn, and grow – all while seeing their ideas come to life and celebrating the differences that make us who we are and the work we do possible. 
+
+Our 10-week US Summer Internship Program offers students an immersive learning experience with hands-on work in areas across the organization. Interning with PTC provides students with the opportunity to work on high-visibility and high impact projects.
+
+Onshape is a next-generation Software-as-a-Service (SaaS) product development platform that helps businesses of all sizes modernize and accelerate their design and manufacturing processes. The cloud-native platform is the only all-in-one system that combines robust computer-aided design (CAD) with powerful data management and collaboration tools. Onshape helps extended design teams work together faster from any location and helps executives make better decisions with real-time business analytics and unprecedented visibility into their company’s operations.
+
+We’re hiring software engineering interns across multiple teams within Onshape. Specific projects and responsibilities will vary by team.
+
+Your Impact
+
+Contribute to the development of Onshape through hands-on software engineering projects. Depending on your team, your work may focus on user-facing functionality, infrastructure, or performance improvements.
+
+Your Team
+
+You’ll join one of Onshape’s engineering teams and collaborate with developers on projects that support and enhance our cloud-native product development platform.
+
+Your Day-to-Day:
+
+- Develop and improve software features and functionality within Onshape.
+
+- Collaborate with engineers and cross-functional partners to design and implement solutions.
+
+- Participate in code reviews and incorporate feedback.
+
+- Troubleshoot issues and fix bugs in new and existing code.
+
+Basic Qualifications:
+
+- Currently pursuing a degree in Computer Science, Software Engineering, Computer Engineering, Engineering, or a related field.
+
+- Strong problem-solving and communication skills.
+
+- Familiarity with programming languages such as JavaScript/TypeScript, Java, or C++. (Specific language requirements may vary by team.)
+
+- Ability to learn new technologies and work within a large codebase.
+
+- Experience with geometric computation is a plus for certain teams.
+
+PTC carefully considers a wide range of compensation factors, which include a candidate’s background and experience, in determining salary for a position. Compensation will vary based on these factors, but PTC anticipates the hourly range for this position to be between $32-$36. The actual pay may vary based on a candidate's skills, qualifications, experience, and location.
+
+This position is not eligible for employment-based immigration sponsorship. Applicants must be authorized to work in the United States without requiring current or future sponsorship from PTC.
+
+At PTC, we believe in the power of diverse ideas and perspectives. As a global company that values and respects all identities, cultures, and perspectives, we strive to create an inclusive PTC for ALL through an environment where everyone feels like they belong and are empowered to bring their true, authentic selves to work. Proud to be an Equal Opportunity Employer, we welcome applicants from all backgrounds and hire without regard to race, national origin, religion, age, color, ethnicity, ancestry, marital status, sex (including pregnancy), sexual orientation, gender identity, gender expression, genetic information, disability, veteran status, or any other characteristic protected by local, state, or federal laws, rules, or regulations. It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.
+ 
+For more information about PTC’s comprehensive benefits and our AI usage, please visit our Careers Page (https://www.ptc.com/en/careers/united-states-careers). Applications will be accepted on an on-going basis until the opportunity is filled.
+ 
+PTC endeavors to make ptc.com/careers accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please contact PTC's Talent Acquisition team at TalentAcquisition@ptc.com. This contact information is for accommodation requests only and cannot be used to inquire about the status of applications.
+
+Life at PTC is about more than working with today’s most cutting-edge technologies to transform the physical world. It’s about showing up as you are and working alongside some of today’s most talented industry leaders to transform the world around you. 
+
+If you share our passion for problem-solving through innovation, you’ll likely become just as passionate about the PTC experience as we are. Are you ready to explore your next career move with us?
+
+We respect the privacy rights of individuals and are committed to handling Personal Information responsibly and in accordance with all applicable privacy and data protection laws. Review our Privacy Policy here."

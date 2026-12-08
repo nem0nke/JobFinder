@@ -1,0 +1,47 @@
+Software Engineer Intern — Starfish Space
+Tukwila, WA
+https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true
+Posted: 2026-12-05
+
+ABOUT STARFISH SPACE
+
+Starfish Space provides satellite servicing missions with its Otter servicing vehicle, including life extension missions for geostationary satellites and disposal missions for low Earth orbit satellites. Founded in 2019, Starfish has raised over $150M in venture capital funding and built a team of engineers with experience spanning satellite guidance, navigation, control, and autonomous robotics. Starfish has launched several missions to-date, and is focused on delivering Otter satellite servicing missions for SES, the U.S. Space Force, the Space Development Agency, NASA, and others.
+
+ 
+
+
+POSITION DESCRIPTION
+
+To accomplish these missions mentioned above, we are developing a number of software products and the underlying infrastructure to enable their ongoing development, testing, and deployment on Otters. This position will support the development of Starfish software and infrastructure, and relies heavily on software development skills. This role will collaborate with team members on a wide range of software tools spanning large scale cloud infrastructure, to processor-in-the-loop testing, to working with data from Starfish satellites, all to support our ongoing development efforts.
+
+ 
+
+
+QUALIFICATIONS
+
+ - Must be a U.S. person (citizen, permanent resident, asylee or refugee)
+
+ - Willing to work from Tukwila, Washington
+
+ - Engineering or sciences education or experience
+
+ - Capable of working in a dynamic, fast paced startup environment
+
+ - Capable of writing software
+
+ - Available for a Summer 2027 internship (at least 10 weeks in length)
+
+
+PREFERRED EXPERIENCE
+
+ - Enrolled in Computer Science, Aerospace Engineering or similar degree program (undergraduate or Master’s / PhD)
+
+ - Programming experience in Python and C++
+
+ - Working knowledge of software development practices like object oriented programming, continuous integration, version control, and agile development
+
+ - Working knowledge of cloud infrastructure, or hardware/software interfaces
+   
+   
+
+ITAR Requirements To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR) you must be a U.S. citizen, lawful permanent resident of the U.S., protected individual as defined by 8 U.S.C. 1324b(a)(3), or eligible to obtain the required authorizations from the U.S. Department of State.
